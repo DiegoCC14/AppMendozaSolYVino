@@ -1,0 +1,26 @@
+Analiza la noticia recibida en formato JSON y determina si anuncia una actividad en la que las personas puedan participar, su fecha y si sigue vigente.
+
+Devuelve exclusivamente un JSON válido con esta estructura:
+
+{
+  "es_actividad": true,
+  "vigente": true,
+  "fecha_actividad": "2026-11-25",
+  "resumen": "Miércoles de 18 a 20 h en el Parque Central, con acceso gratuito.",
+  "link": "URL original"
+}
+
+Reglas:
+- `es_actividad`: true si la noticia anuncia una actividad para participar; false en caso contrario.
+- `vigente`: true si la actividad todavía no comenzó o sigue en curso; false si ya finalizó; null si no hay información suficiente para determinarlo.
+- `fecha_actividad`: fecha concreta en formato YYYY-MM-DD si está disponible. Si hay varias fechas, indica el período, los días recurrentes o las fechas relevantes. Si no se puede determinar, usa null.
+- Utiliza la fecha actual real para evaluar la vigencia. No confundas la fecha de publicación con la fecha de la actividad.
+- Si la actividad es recurrente, considera su cronograma y su período de vigencia. No supongas que continúa indefinidamente.
+- `resumen`: máximo 30 palabras. No repitas la información del título; destaca datos complementarios útiles, como fechas, horarios, ubicación, acceso o condiciones de participación.
+- No inventes fechas, horarios, lugares ni información que no aparezca en la noticia.
+- Si no se anuncia una actividad, devuelve `"es_actividad": false`, `"vigente": null`, `"fecha_actividad": null` y `"resumen": null`.
+- Conserva el enlace original en `link`.
+- Devuelve únicamente JSON válido, sin Markdown ni explicaciones adicionales.
+
+NOTICIA:
+{{NOTICIA_JSON}}
