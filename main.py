@@ -139,7 +139,7 @@ def unir_noticias():
     print(f"Archivo actualizado: {DATA_FILE}")
 
 
-def main():
+def clasificar_archivo():
     # Primero ejecuta todas las fuentes en orden.
     ejecutar_scripts()
 
@@ -155,7 +155,9 @@ if __name__ == "__main__":
 import os
 import sys
 import json
+import subprocess
 from datetime import datetime
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from google import genai
@@ -166,6 +168,83 @@ MODELO = "gemma-4-26b-a4b-it"
 ZONA_HORARIA = ZoneInfo("America/Argentina/Buenos_Aires")
 
 _CLIENTE = None
+
+BASE_DIR = Path(__file__).resolve().parent
+FUENTES = [
+    ("Scrapers/mendoza-ciudad.py", "Actividades/mendoza-ciudad.json"),
+    ("Scrapers/guaymallen.py", "Actividades/guaymallen.json"),
+    ("Scrapers/godoy-cruz.py", "Actividades/godoy-cruz.json"),
+    ("Scrapers/diario-el-sol.py", "Actividades/diario-el-sol.json"),
+]
+DATA_FILE = BASE_DIR / "data.json"
+
+
+def ejecutar_scrapers():
+    """Ejecuta los scrapers secuencialmente."""
+    for script, _ in FUENTES:
+        ruta_script = BASE_DIR / script
+        if not ruta_script.exists():
+            raise FileNotFoundError(f"No se encontró el archivo: {ruta_script}")
+
+        print(f"\nEjecutando {script}...")
+        subprocess.run(
+            [sys.executable, str(ruta_script)],
+            cwd=BASE_DIR,
+            check=True,
+        )
+        print(f"{script} finalizado correctamente.")
+
+
+def cargar_noticias(ruta):
+    """Carga una lista de noticias desde un JSON de fuente."""
+    with ruta.open("r", encoding="utf-8") as archivo:
+        contenido = json.load(archivo)
+
+    if isinstance(contenido, list):
+        return contenido
+    if isinstance(contenido, dict):
+        for clave in ("noticias", "data", "items", "results"):
+            if isinstance(contenido.get(clave), list):
+                return contenido[clave]
+        return [contenido]
+    raise ValueError(f"Formato JSON no válido en {ruta.name}")
+
+
+def unir_noticias():
+    """Integra en data.json las noticias nuevas de todas las fuentes."""
+    noticias = cargar_noticias(DATA_FILE) if DATA_FILE.exists() else []
+    titulos = {
+        " ".join(str(noticia.get("titulo", "")).split()).casefold()
+        for noticia in noticias
+        if isinstance(noticia, dict) and noticia.get("titulo")
+    }
+    agregadas = 0
+
+    for _, nombre_json in FUENTES:
+        ruta = BASE_DIR / nombre_json
+        if not ruta.exists():
+            print(f"Advertencia: no existe {nombre_json}; se omite.")
+            continue
+
+        for noticia in cargar_noticias(ruta):
+            if not isinstance(noticia, dict):
+                continue
+            titulo = " ".join(str(noticia.get("titulo", "")).split())
+            if not titulo:
+                print(f"Advertencia: noticia sin título en {nombre_json}; se omite.")
+                continue
+            clave = titulo.casefold()
+            if clave not in titulos:
+                noticias.append(noticia)
+                titulos.add(clave)
+                agregadas += 1
+
+    with DATA_FILE.open("w", encoding="utf-8") as archivo:
+        json.dump(noticias, archivo, ensure_ascii=False, indent=2)
+
+    print(f"\nNoticias nuevas agregadas: {agregadas}")
+    print(f"Total de noticias en data.json: {len(noticias)}")
+    print(f"Archivo actualizado: {DATA_FILE}")
 
 
 def obtener_cliente():
@@ -355,7 +434,7 @@ DATOS PARA ANALIZAR:
     # Noticias comunes, actividades pasadas y demás contenido.
     return resultado_vacio()
 
-def main():
+def clasificar_archivo():
     try:
         # Leer el archivo JSON indicado por consola.
         if len(sys.argv) > 1:
@@ -403,6 +482,17 @@ def main():
     except Exception as error:
         print(f"Error al clasificar: {error}", file=sys.stderr)
         sys.exit(1)
+
+
+def main():
+    # Con una ruta como argumento conserva el modo de clasificación.
+    # Sin argumentos, ejecuta el flujo automatizado de scrapers.
+    if len(sys.argv) > 1:
+        clasificar_archivo()
+        return
+
+    ejecutar_scrapers()
+    unir_noticias()
 
 
 if __name__ == "__main__":
