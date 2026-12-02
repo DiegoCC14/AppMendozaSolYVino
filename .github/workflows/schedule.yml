@@ -9,6 +9,7 @@ permissions:
 jobs:
   run-script:
     runs-on: ubuntu-24.04
+    environment: env
 
     steps:
       - name: Checkout del código
