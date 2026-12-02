@@ -175,6 +175,7 @@ FUENTES = [
     ("Scrapers/guaymallen.py", "Actividades/guaymallen.json"),
     ("Scrapers/godoy-cruz.py", "Actividades/godoy-cruz.json"),
     ("Scrapers/diario-el-sol.py", "Actividades/diario-el-sol.json"),
+    ("Scrapers/diario-mendoza.py", "Actividades/diario-mendoza.json"),
 ]
 DATA_FILE = BASE_DIR / "data.json"
 
