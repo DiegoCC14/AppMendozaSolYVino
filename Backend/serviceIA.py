@@ -7,7 +7,6 @@ import json
 import os
 import re
 import sys
-from collections import deque
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -15,8 +14,7 @@ from zoneinfo import ZoneInfo
 
 MODEL_NAME = "gemma-4-26b-a4b-it"
 MAX_REGISTROS_POR_LLAMADA = 10
-MAX_LLAMADAS_CONCURRENTES = 5
-MAX_LLAMADAS_POR_MINUTO = 30
+ESPERA_REINTENTO_SEGUNDOS = 10
 TIMEZONE = ZoneInfo("America/Argentina/Buenos_Aires")
 PROMPT_FILE = Path(__file__).resolve().parent / "Promp Filtro Noticias.txt"
 CONFIG_FILE = Path(__file__).resolve().parent / "config.json"
@@ -27,6 +25,7 @@ CAMPOS_CLASIFICACION = (
     "fecha_actividad",
     "resumen",
 )
+CAMPO_ORDEN_JUVENIL = "_orden_interes_juvenil"
 
 
 def obtener_cliente():
@@ -44,30 +43,24 @@ def obtener_cliente():
 
 
 class LimitadorLlamadas:
-    """Aplica un límite deslizante de llamadas por minuto."""
+    """Espacia llamadas secuenciales desde que termina cada solicitud."""
 
-    def __init__(self, limite, ventana_segundos):
-        self.limite = limite
-        self.ventana_segundos = ventana_segundos
-        self.marcas_tiempo = deque()
+    def __init__(self):
+        self.ultima_finalizacion = None
         self.lock = asyncio.Lock()
 
-    async def esperar_turno(self):
-        while True:
-            async with self.lock:
-                ahora = asyncio.get_running_loop().time()
-                while (
-                    self.marcas_tiempo
-                    and ahora - self.marcas_tiempo[0] >= self.ventana_segundos
-                ):
-                    self.marcas_tiempo.popleft()
+    async def esperar_turno(self, espera_segundos):
+        async with self.lock:
+            if self.ultima_finalizacion is None:
+                return
+            ahora = asyncio.get_running_loop().time()
+            espera = espera_segundos - (ahora - self.ultima_finalizacion)
+            if espera > 0:
+                await asyncio.sleep(espera)
 
-                if len(self.marcas_tiempo) < self.limite:
-                    self.marcas_tiempo.append(ahora)
-                    return
-
-                espera = self.ventana_segundos - (ahora - self.marcas_tiempo[0])
-            await asyncio.sleep(max(espera, 0))
+    async def registrar_finalizacion(self):
+        async with self.lock:
+            self.ultima_finalizacion = asyncio.get_running_loop().time()
 
 
 def cargar_env_local():
@@ -126,6 +119,33 @@ def cargar_reintentos():
     return reintentos
 
 
+def _limpiar_mensaje_error(error):
+    """Evita que una excepción llegue a los logs con credenciales incrustadas."""
+    mensaje = str(error)
+    mensaje = re.sub(r"AIza[0-9A-Za-z_-]{20,}", "[REDACTED]", mensaje)
+    mensaje = re.sub(
+        r"(?i)(IASTUDIO_API_CLAVE|api[_ -]?key|token|authorization)(\s*[:=]\s*)[^\s,;]+",
+        r"\1\2[REDACTED]",
+        mensaje,
+    )
+    return mensaje[:800]
+
+
+def _referencia_registro(registro):
+    """Devuelve identificadores acotados para rastrear un registro en Actions."""
+    if not isinstance(registro, dict):
+        return "(registro no es objeto JSON)"
+    titulo = next(
+        (registro.get(campo) for campo in ("titulo", "Título", "Titulo", "title")
+         if isinstance(registro.get(campo), str) and registro.get(campo).strip()),
+        "(sin título)",
+    )
+    enlace = registro.get("link")
+    if not isinstance(enlace, str) or not enlace.strip():
+        enlace = "(sin link)"
+    return f"titulo={titulo.strip()[:100]!r}, link={enlace.strip()[:180]}"
+
+
 def extraer_json(texto):
     """Parsea una respuesta JSON, aunque venga dentro de Markdown."""
     texto = texto.strip()
@@ -142,14 +162,22 @@ def extraer_json(texto):
     return resultado
 
 
-def validar_clasificacion(resultado):
+def validar_clasificacion(resultado, exigir_orden_juvenil=False):
     """Valida los campos de clasificación devueltos para una noticia."""
     if not isinstance(resultado, dict):
         raise ValueError("Cada resultado de IA debe ser un objeto JSON.")
 
     faltantes = [campo for campo in CAMPOS_CLASIFICACION if campo not in resultado]
+    if exigir_orden_juvenil and "interes_juvenil" not in resultado:
+        faltantes.append("interes_juvenil")
     if faltantes:
         raise ValueError("Faltan atributos de IA: " + ", ".join(faltantes))
+
+    interes_juvenil = resultado.get("interes_juvenil")
+    if exigir_orden_juvenil and (
+        type(interes_juvenil) is not int or interes_juvenil < 1 or interes_juvenil > 5
+    ):
+        raise ValueError("'interes_juvenil' debe ser un entero entre 1 y 5.")
 
     actividad = resultado.get("es_actividad")
     garrafa_social = resultado.get("es_garrafa_social")
@@ -172,13 +200,16 @@ def validar_clasificacion(resultado):
     if actividad and vigente is False:
         actividad = False
 
-    return {
+    clasificacion = {
         "es_actividad": actividad,
         "es_garrafa_social": garrafa_social,
         "vigente": vigente,
         "fecha_actividad": fecha,
         "resumen": resumen,
     }
+    if exigir_orden_juvenil:
+        clasificacion[CAMPO_ORDEN_JUVENIL] = interes_juvenil
+    return clasificacion
 
 
 def tiene_atributos_ia(registro):
@@ -218,30 +249,95 @@ async def _solicitar_lote_con_reintentos(
     cliente,
     reintentos,
     numero_lote,
-    semaforo,
     limitador,
 ):
     total_intentos = reintentos + 1
     for intento in range(1, total_intentos + 1):
+        respuesta_texto = ""
         try:
-            async with semaforo:
-                await limitador.esperar_turno()
+            if intento > 1:
+                await limitador.esperar_turno(ESPERA_REINTENTO_SEGUNDOS)
+            try:
                 respuesta = await cliente.models.generate_content(
                     model=MODEL_NAME,
                     contents=construir_prompt(registros),
                 )
-            if not respuesta.text or not respuesta.text.strip():
-                raise ValueError("El modelo devolvió una respuesta vacía.")
-            return extraer_json(respuesta.text)
+            finally:
+                await limitador.registrar_finalizacion()
+            respuesta_texto = respuesta.text or ""
+            if not respuesta_texto.strip():
+                raise ValueError("El modelo devolvio una respuesta vacia.")
+            return extraer_json(respuesta_texto)
         except Exception as error:
             print(
-                f"Error en la llamada del lote {numero_lote}, intento "
-                f"{intento}/{total_intentos}: {error}",
+                f"[IA][lote {numero_lote}] fallo en intento "
+                f"{intento}/{total_intentos} ({type(error).__name__}): "
+                f"{_limpiar_mensaje_error(error)}",
+                file=sys.stderr,
+            )
+            if respuesta_texto:
+                fragmento = _limpiar_mensaje_error(
+                    re.sub(r"\s+", " ", respuesta_texto).strip()[:400]
+                )
+                print(
+                    f"[IA][lote {numero_lote}] respuesta recibida "
+                    f"({len(respuesta_texto)} caracteres); inicio={fragmento!r}",
+                    file=sys.stderr,
+                )
+            if intento < total_intentos:
+                print(
+                    f"[IA][lote {numero_lote}] reintento en "
+                    f"{ESPERA_REINTENTO_SEGUNDOS} segundos.",
+                    file=sys.stderr,
+                )
+    print(
+        f"[IA][lote {numero_lote}] se agotaron {total_intentos} intento(s); "
+        f"{len(registros)} registro(s) quedan sin clasificar.",
+        file=sys.stderr,
+    )
+    return None
+
+
+async def _probar_ia_con_reintentos(cliente, reintentos, limitador):
+    total_intentos = reintentos + 1
+    print("[IA][preflight] comprobando respuesta 'IA activo'...", file=sys.stderr)
+
+    for intento in range(1, total_intentos + 1):
+        respuesta_texto = ""
+        try:
+            if intento > 1:
+                await limitador.esperar_turno(ESPERA_REINTENTO_SEGUNDOS)
+            try:
+                respuesta = await cliente.models.generate_content(
+                    model=MODEL_NAME,
+                    contents='Responde exactamente con el texto: IA activo',
+                )
+            finally:
+                await limitador.registrar_finalizacion()
+            respuesta_texto = (respuesta.text or "").strip()
+            if respuesta_texto != "IA activo":
+                fragmento = _limpiar_mensaje_error(respuesta_texto[:200])
+                raise ValueError(f"respuesta inesperada del modelo: {fragmento!r}")
+            print("[IA][preflight] IA activo; comienza la clasificacion.", file=sys.stderr)
+            return True
+        except Exception as error:
+            print(
+                f"[IA][preflight] fallo en intento {intento}/{total_intentos} "
+                f"({type(error).__name__}): {_limpiar_mensaje_error(error)}",
                 file=sys.stderr,
             )
             if intento < total_intentos:
-                await asyncio.sleep(min(2 ** (intento - 1), 30))
-    return None
+                print(
+                    f"[IA][preflight] reintento en {ESPERA_REINTENTO_SEGUNDOS} segundos.",
+                    file=sys.stderr,
+                )
+
+    print(
+        "[IA][preflight] ERROR: no se pudo confirmar 'IA activo'; "
+        "se omite la clasificacion. Revisar credenciales, acceso al modelo y API.",
+        file=sys.stderr,
+    )
+    return False
 
 
 def _clave_link(registro):
@@ -256,7 +352,6 @@ async def clasificar_lote(
     cliente,
     reintentos,
     numero_lote,
-    semaforo,
     limitador,
 ):
     """Clasifica hasta diez noticias; descarta respuestas incompletas."""
@@ -272,11 +367,23 @@ async def clasificar_lote(
         cliente,
         reintentos,
         numero_lote,
-        semaforo,
         limitador,
     )
     if resultados is None:
         return []
+
+    print(
+        f"[IA][lote {numero_lote}] enviados={len(registros)}, "
+        f"respuestas_recibidas={len(resultados)}",
+        file=sys.stderr,
+    )
+    if len(resultados) != len(registros):
+        print(
+            f"[IA][lote {numero_lote}] cantidad distinta: faltan "
+            f"{max(0, len(registros) - len(resultados))}, sobran "
+            f"{max(0, len(resultados) - len(registros))} respuesta(s).",
+            file=sys.stderr,
+        )
 
     # Si la IA omite noticias incompletas, el enlace permite asociar las
     # respuestas restantes con su registro original sin desplazar posiciones.
@@ -302,7 +409,9 @@ async def clasificar_lote(
                 indice = posicion
             else:
                 print(
-                    "Se descarta una respuesta sin link de origen reconocible.",
+                    f"[IA][lote {numero_lote}] se descarta respuesta "
+                    f"#{posicion + 1}: link ausente o no coincide con las noticias "
+                    "enviadas; no se puede asociar con seguridad.",
                     file=sys.stderr,
                 )
                 continue
@@ -313,21 +422,28 @@ async def clasificar_lote(
     clasificados = []
     for indice, resultado in respuestas_por_indice:
         try:
-            clasificacion = validar_clasificacion(resultado)
+            clasificacion = validar_clasificacion(resultado, exigir_orden_juvenil=True)
         except (TypeError, ValueError) as error:
             print(
-                f"Se descarta la noticia {indice + 1} del lote {numero_lote}: "
-                f"la respuesta de IA está incompleta o no es válida ({error}).",
+                f"[IA][lote {numero_lote}] noticia #{indice + 1} descartada; "
+                f"{_referencia_registro(registros[indice])}; "
+                f"respuesta invalida ({type(error).__name__}): "
+                f"{_limpiar_mensaje_error(error)}",
                 file=sys.stderr,
             )
             continue
         clasificados.append({**registros[indice], **clasificacion})
 
+    print(
+        f"[IA][lote {numero_lote}] clasificados={len(clasificados)}, "
+        f"descartados={len(registros) - len(clasificados)}",
+        file=sys.stderr,
+    )
     return clasificados
 
 
 async def clasificar_registros_async(registros):
-    """Clasifica lotes concurrentemente y espera a que terminen todos."""
+    """Clasifica lotes secuencialmente y espera a que terminen todos."""
     registros_validos = [registro for registro in registros if isinstance(registro, dict)]
     invalidos = len(registros) - len(registros_validos)
     if invalidos:
@@ -350,34 +466,38 @@ async def clasificar_registros_async(registros):
     total_lotes = (
         len(registros_validos) + MAX_REGISTROS_POR_LLAMADA - 1
     ) // MAX_REGISTROS_POR_LLAMADA
-    semaforo = asyncio.Semaphore(MAX_LLAMADAS_CONCURRENTES)
-    limitador = LimitadorLlamadas(MAX_LLAMADAS_POR_MINUTO, 60)
+    limitador = LimitadorLlamadas()
     lotes = [
         registros_validos[inicio:inicio + MAX_REGISTROS_POR_LLAMADA]
         for inicio in range(0, len(registros_validos), MAX_REGISTROS_POR_LLAMADA)
     ]
 
     async with cliente as cliente_async:
-        tareas = []
+        if not await _probar_ia_con_reintentos(
+            cliente_async,
+            reintentos,
+            limitador,
+        ):
+            return [], invalidos + len(registros_validos)
+
+        resultados_lotes = []
         for numero_lote, lote in enumerate(lotes, start=1):
             print(
                 f"Clasificando lote {numero_lote}/{total_lotes} "
                 f"({len(lote)} registros)...",
                 file=sys.stderr,
             )
-            tareas.append(asyncio.create_task(
-                clasificar_lote(
+            try:
+                resultados_lote = await clasificar_lote(
                     lote,
                     cliente_async,
                     reintentos=reintentos,
                     numero_lote=numero_lote,
-                    semaforo=semaforo,
                     limitador=limitador,
                 )
-            ))
-
-        # gather conserva el orden y espera a que finalicen todos los lotes.
-        resultados_lotes = await asyncio.gather(*tareas, return_exceptions=True)
+            except Exception as error:
+                resultados_lote = error
+            resultados_lotes.append(resultados_lote)
 
     clasificados = []
     errores = invalidos
@@ -386,12 +506,29 @@ async def clasificar_registros_async(registros):
         start=1,
     ):
         if isinstance(resultados_lote, Exception):
-            print(f"Fall? el lote {numero_lote}: {resultados_lote}", file=sys.stderr)
+            print(
+                f"[IA][lote {numero_lote}] error inesperado "
+                f"({type(resultados_lote).__name__}): "
+                f"{_limpiar_mensaje_error(resultados_lote)}",
+                file=sys.stderr,
+            )
             errores += len(lote)
             continue
         clasificados.extend(resultados_lote)
         errores += len(lote) - len(resultados_lote)
 
+    # El orden se calcula sobre todos los lotes; el dato auxiliar no se guarda.
+    clasificados.sort(
+        key=lambda registro: registro.get(CAMPO_ORDEN_JUVENIL, 1),
+        reverse=True,
+    )
+    for registro in clasificados:
+        registro.pop(CAMPO_ORDEN_JUVENIL, None)
+    print(
+        f"[IA] resumen total: entrada={len(registros)}, "
+        f"clasificados={len(clasificados)}, errores={errores}",
+        file=sys.stderr,
+    )
     return clasificados, errores
 
 
