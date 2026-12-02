@@ -592,5 +592,31 @@
     "vigente": true,
     "fecha_actividad": "2026-12-02",
     "resumen": "Miércoles 2 de diciembre a las 21:30 en la Sala Tito Francia (Le Parc). Muestra de improvisación teatral apta para todo público."
+  },
+  {
+    "titulo": "El proyecto Dos Copas presentará un espectáculo de boleros",
+    "link": "https://www.diariomendoza.com.ar/entretenimiento/el-proyecto-dos-copas-presentara-espectaculo-boleros-n187625",
+    "imagen": "https://statics.diariomendoza.com.ar/2026/11/6b0db91ee75d9.jpg",
+    "contenido": "El proyecto artístico Dos Copas presentará el próximo sábado 5 de diciembre a las 21.30 en Casa Serú el espectáculo \"Donde habitan los boleros\" , una propuesta híbrida donde la música y la escena teatral dialogan sobre un mismo escenario. La velada contará además con la apertura musical de Obsidiana Tango , conformando un encuentro dedicado a los géneros populares y la expresión dramática.\n\nA lo largo de la función, el bolero dejará de funcionar únicamente como una pieza sonora para convertirse en personaje, recuerdo y acción escénica , explorando las historias íntimas y las emociones que atraviesan cada canción. De este modo, el público mendocino asistirá a una puesta pensada para resignificar el repertorio romántico tradicional desde una mirada teatral contemporánea.",
+    "fecha_publicacion": "2026-11-30T14:59:00-03:00",
+    "fecha_creacion": "2026-12-02",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2026-12-05",
+    "resumen": "Sábado 5 de diciembre a las 21:30 en Casa Serú. Espectáculo híbrido de boleros y teatro."
+  },
+  {
+    "titulo": "El documental sobre la vida del papa Francisco llegará al Cine Teatro Imperial",
+    "link": "https://www.diariomendoza.com.ar/entretenimiento/el-documental-sobre-vida-papa-francisco-llegara-cine-teatro-imperial-n187624",
+    "imagen": "https://statics.diariomendoza.com.ar/2025/04/68063d4169a89.jpg",
+    "contenido": "El Cine Teatro Imperial de Maipú , sala integrante de la red federal de Espacios INCAA , sumará a su cartelera los próximos viernes 4 y domingo 6 de diciembre el documental argentino \"Recen por mí: la historia de Francisco\" , dirigido por Facundo Bartucci . Con una duración de 110 minutos y calificación apta para todo público, la película ofrecerá un retrato íntimo sobre la vida de Jorge Bergoglio , poniendo el foco en su labor social y humanitaria junto a los sectores más vulnerables.\n\nEn su sinopsis, el largometraje reconstruye el recorrido del pontífice desde su juventud en los barrios de Buenos Aires hasta su llegada al Vaticano y su consolidación como referente espiritual en el escenario global. A partir de material de archivo exclusivo y el testimonio personal del propio protagonista, la obra revela su compromiso constante con las causas de los pobres, los marginados y los olvidados.\n\nDe este modo, la histórica sala cultural maipucina (fundada en 1934 y recuperada por la comuna departamental en 2013) acercará al público mendocino una producción nacional que repasa la dimensión humana y pastoral de una de las figuras argentinas más influyentes de las últimas décadas.",
+    "fecha_publicacion": "2026-11-30T14:47:00-03:00",
+    "fecha_creacion": "2026-12-02",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2026-12-04, 2026-12-06",
+    "resumen": "Viernes 4 y domingo 6 de diciembre en el Cine Teatro Imperial de Maipú. Proyección del documental sobre la vida de Jorge Bergoglio."
   }
 ]
