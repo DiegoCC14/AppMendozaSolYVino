@@ -19,8 +19,8 @@ jobs:
           if [ -f requirements.txt ]; then pip install --no-cache-dir -r requirements.txt; fi
 
       - name: Ejecutar script de Python
-        # env:
-        #   MI_API_KEY: ${{ secrets.MI_API_KEY }}
+        env:
+          IASTUDIO_API_CLAVE: ${{ secrets.IASTUDIO_API_CLAVE }}
         run: python3 main.py
 
       - name: Guardar cambios en el repositorio
