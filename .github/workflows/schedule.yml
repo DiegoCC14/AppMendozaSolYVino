@@ -20,7 +20,7 @@ jobs:
 
       - name: Ejecutar script de Python
         env:
-          IASTUDIO_API_CLAVE: ${{ secrets.IASTUDIO_API_CLAVE }}
+          IASTUDIO_API_CLAVE: ${{ env.IASTUDIO_API_CLAVE }}
         run: python3 Backend/main.py
 
       - name: Guardar cambios en el repositorio
