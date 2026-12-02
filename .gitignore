@@ -1,0 +1,43 @@
+# Variables de entorno y secretos locales
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python: bytecode, entornos y herramientas locales
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+
+# Artefactos de compilación y dependencias instaladas
+build/
+dist/
+node_modules/
+
+# Configuración personal del IDE
+.idea/
+.vscode/
+
+# Archivos temporales y del sistema operativo
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Copia de respaldo local del punto de entrada
+/Backend/main_respaldo.py

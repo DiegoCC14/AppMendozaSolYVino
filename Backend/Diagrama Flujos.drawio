@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="kBS-HJzobsQiyaAl8I_P">
     <mxGraphModel dx="214" dy="563" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
@@ -66,7 +67,7 @@
             <mxPoint x="1530" y="175" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AT8Qd0x81swEsM2JHrG3-19" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="getData(): Data.json" vertex="1">
+        <mxCell id="AT8Qd0x81swEsM2JHrG3-19" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="getData(): data.json + data_procesados.json" vertex="1">
           <mxGeometry relative="1" x="-0.8715" y="-1" as="geometry">
             <mxPoint x="49" y="-5" as="offset" />
           </mxGeometry>
@@ -106,7 +107,7 @@
             <mxPoint x="1153.995" y="242.23000000000002" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AT8Qd0x81swEsM2JHrG3-26" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Inicia Scrapers( Data.json )" vertex="1">
+        <mxCell id="AT8Qd0x81swEsM2JHrG3-26" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Inicia Scrapers(data.json, data_procesados.json)" vertex="1">
           <mxGeometry relative="1" x="-0.1426" y="1" as="geometry">
             <mxPoint x="9" y="-3" as="offset" />
           </mxGeometry>
@@ -117,7 +118,7 @@
             <mxPoint x="1000" y="290" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AT8Qd0x81swEsM2JHrG3-29" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="&lt;div&gt;return newData.json&lt;/div&gt;&lt;div&gt;&lt;i&gt;#newData contiene datos&lt;/i&gt;&lt;/div&gt;&lt;div&gt;&lt;i&gt;que no estan en Data.json&lt;/i&gt;&lt;/div&gt;&lt;div&gt;&lt;i&gt;#id=link&lt;/i&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="AT8Qd0x81swEsM2JHrG3-29" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="&lt;div&gt;newData: links no presentes en data.json ni data_procesados.json&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.1429" y="1" as="geometry">
             <mxPoint x="-7" y="18" as="offset" />
           </mxGeometry>
@@ -186,7 +187,7 @@
             <mxPoint x="1167.5" y="422" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AT8Qd0x81swEsM2JHrG3-40" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="&lt;div&gt;..................................&lt;/div&gt;&lt;div&gt;newData.json&lt;/div&gt;" vertex="1">
+        <mxCell id="AT8Qd0x81swEsM2JHrG3-40" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="&lt;div&gt;newData.json&lt;/div&gt;&lt;div&gt;&lt;i&gt;solo noticias no procesadas&lt;/i&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.0241" y="-1" as="geometry">
             <mxPoint x="47" as="offset" />
           </mxGeometry>
@@ -206,7 +207,7 @@
             <mxPoint x="1215.6" y="571.39" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AT8Qd0x81swEsM2JHrG3-44" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-43" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="getDataIA(&amp;nbsp;newData&amp;nbsp;)" vertex="1">
+        <mxCell id="AT8Qd0x81swEsM2JHrG3-44" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-43" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="serviceIA(newData): lotes de hasta 10 noticias" vertex="1">
           <mxGeometry relative="1" x="-0.1426" y="1" as="geometry">
             <mxPoint x="-70" y="-3" as="offset" />
           </mxGeometry>
@@ -217,7 +218,7 @@
             <mxPoint x="1658" y="560" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AT8Qd0x81swEsM2JHrG3-46" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-45" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="&lt;div&gt;return newData.json&lt;/div&gt;&lt;div&gt;&lt;i&gt;#Datos con nuevos campos&lt;/i&gt;&lt;/div&gt;&lt;div&gt;&lt;i&gt;#se eliminan noticias&lt;/i&gt;&lt;/div&gt;&lt;div&gt;&lt;i&gt;no Actividad y GarrafaSocial&lt;/i&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="AT8Qd0x81swEsM2JHrG3-46" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-45" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="&lt;div&gt;data_procesados.json: todas las noticias con clasificaci?n IA v?lida&lt;/div&gt;&lt;div&gt;&lt;i&gt;incluye noticias rechazadas por relevancia&lt;/i&gt;&lt;/div&gt;&lt;div&gt;data.json: solo actividades y Garrafa Social&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.1426" y="1" as="geometry">
             <mxPoint x="-120" y="14" as="offset" />
           </mxGeometry>
@@ -232,7 +233,7 @@
             <mxPoint x="987.5" y="712" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AT8Qd0x81swEsM2JHrG3-50" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Data =&amp;nbsp;Data + newData" vertex="1">
+        <mxCell id="AT8Qd0x81swEsM2JHrG3-50" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Data = Data + relevantes procesadas" vertex="1">
           <mxGeometry relative="1" x="-0.0001" y="-1" as="geometry">
             <mxPoint x="37" as="offset" />
           </mxGeometry>
@@ -243,7 +244,7 @@
             <mxPoint x="1582.5" y="743" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AT8Qd0x81swEsM2JHrG3-52" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-51" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="saveData( Data.json )" vertex="1">
+        <mxCell id="AT8Qd0x81swEsM2JHrG3-52" connectable="0" parent="AT8Qd0x81swEsM2JHrG3-51" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="saveData(data_procesados.json, data.json)" vertex="1">
           <mxGeometry relative="1" x="-0.8731" y="-1" as="geometry">
             <mxPoint x="49" y="-5" as="offset" />
           </mxGeometry>

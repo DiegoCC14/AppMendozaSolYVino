@@ -29,6 +29,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add Actividades/
           git add data.json
+          git add data_procesados.json
           git diff --staged --quiet || git commit -m "chore: nueva actividad $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
           git pull --rebase
           git push
