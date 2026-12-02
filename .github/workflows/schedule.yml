@@ -19,9 +19,19 @@ jobs:
         run: |
           if [ -f Backend/requirements.txt ]; then pip install --no-cache-dir -r Backend/requirements.txt; fi
 
+      - name: Verificar variable de IA
+        env:
+          IASTUDIO_API_CLAVE: ${{ vars.IASTUDIO_API_CLAVE }}
+        run: |
+          if [ -z "$IASTUDIO_API_CLAVE" ]; then
+            echo "::error::Falta la variable IASTUDIO_API_CLAVE en el Environment env."
+            exit 1
+          fi
+          echo "Variable IASTUDIO_API_CLAVE disponible."
+
       - name: Ejecutar script de Python
         env:
-          IASTUDIO_API_CLAVE: ${{ env.IASTUDIO_API_CLAVE }}
+          IASTUDIO_API_CLAVE: ${{ vars.IASTUDIO_API_CLAVE }}
         run: python3 Backend/main.py
 
       - name: Guardar cambios en el repositorio
