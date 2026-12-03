@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 
 
 MODEL_NAME = "gemma-4-26b-a4b-it"
-MAX_REGISTROS_POR_LLAMADA = 10
+MAX_REGISTROS_POR_LLAMADA = 5
 ESPERA_REINTENTO_SEGUNDOS = 10
 TIMEZONE = ZoneInfo("America/Argentina/Buenos_Aires")
 PROMPT_FILE = Path(__file__).resolve().parent / "Promp Filtro Noticias.txt"
