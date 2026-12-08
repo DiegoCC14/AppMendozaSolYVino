@@ -21,7 +21,7 @@ jobs:
 
       - name: Verificar token de NVIDIA
         env:
-          API_TOKEN: ${{ secrets.API_TOKEN }}
+          API_TOKEN: ${{ secrets.API_TOKEN || vars.API_TOKEN }}
         run: |
           if [ -z "$API_TOKEN" ]; then
             echo "::error::Falta la variable API_TOKEN en el Environment env."
@@ -31,7 +31,7 @@ jobs:
 
       - name: Ejecutar script de Python
         env:
-          API_TOKEN: ${{ secrets.API_TOKEN }}
+          API_TOKEN: ${{ secrets.API_TOKEN || vars.API_TOKEN }}
         run: python3 Backend/main.py
 
       - name: Guardar cambios en el repositorio
