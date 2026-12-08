@@ -12,7 +12,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 
-MODEL_NAME = "gemma-4-26b-a4b-it"
+MODEL_NAME = "minimaxai/minimax-m3.1-flash"
+NVIDIA_API_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
 MAX_REGISTROS_POR_LLAMADA = 5
 ESPERA_REINTENTO_SEGUNDOS = 10
 TIMEZONE = ZoneInfo("America/Argentina/Buenos_Aires")
@@ -29,17 +30,12 @@ CAMPO_ORDEN_JUVENIL = "_orden_interes_juvenil"
 
 
 def obtener_cliente():
-    """Crea el cliente de IA usando una variable de entorno."""
+    """Obtiene el token para la API de NVIDIA."""
     cargar_env_local()
-    api_key = os.getenv("IASTUDIO_API_CLAVE")
-    if not api_key:
-        raise RuntimeError("Falta configurar la variable de entorno IASTUDIO_API_CLAVE.")
-
-    try:
-        from google import genai
-    except ImportError as error:
-        raise RuntimeError("Falta instalar la dependencia google-genai.") from error
-    return genai.Client(api_key=api_key).aio
+    api_token = os.getenv("API_TOKEN")
+    if not api_token:
+        raise RuntimeError("Falta configurar la variable de entorno API_TOKEN.")
+    return api_token
 
 
 class LimitadorLlamadas:
@@ -64,8 +60,8 @@ class LimitadorLlamadas:
 
 
 def cargar_env_local():
-    """Carga IASTUDIO_API_CLAVE desde el .env del proyecto si hace falta."""
-    nombre_variable = "IASTUDIO_API_CLAVE"
+    """Carga API_TOKEN desde el .env del proyecto si hace falta."""
+    nombre_variable = "API_TOKEN"
     if os.getenv(nombre_variable):
         return
 
@@ -124,7 +120,7 @@ def _limpiar_mensaje_error(error):
     mensaje = str(error)
     mensaje = re.sub(r"AIza[0-9A-Za-z_-]{20,}", "[REDACTED]", mensaje)
     mensaje = re.sub(
-        r"(?i)(IASTUDIO_API_CLAVE|api[_ -]?key|token|authorization)(\s*[:=]\s*)[^\s,;]+",
+        r"(?i)(API_TOKEN|api[_ -]?key|token|authorization)(\s*[:=]\s*)[^\s,;]+",
         r"\1\2[REDACTED]",
         mensaje,
     )
@@ -244,6 +240,38 @@ def construir_prompt(registros):
     return f"FECHA ACTUAL: {fecha_actual}\n\n{prompt}"
 
 
+def _solicitar_completions(api_token, prompt):
+    """Invoca el endpoint compatible con Chat Completions de NVIDIA."""
+    try:
+        import requests
+    except ImportError as error:
+        raise RuntimeError("Falta instalar la dependencia requests.") from error
+
+    respuesta = requests.post(
+        NVIDIA_API_URL,
+        headers={
+            "Authorization": f"Bearer {api_token}",
+            "Accept": "application/json",
+            "Content-Type": "application/json",
+        },
+        json={
+            "messages": [{"role": "user", "content": prompt}],
+            "model": MODEL_NAME,
+            "max_tokens": 16384,
+            "seed": 0,
+            "stream": False,
+            "temperature": 1,
+            "top_p": 0.95,
+        },
+        timeout=120,
+    )
+    respuesta.raise_for_status()
+    contenido = respuesta.json()["choices"][0]["message"]["content"]
+    if not isinstance(contenido, str):
+        raise ValueError("NVIDIA devolvió contenido vacío o con formato inesperado.")
+    return contenido
+
+
 async def _solicitar_lote_con_reintentos(
     registros,
     cliente,
@@ -258,13 +286,13 @@ async def _solicitar_lote_con_reintentos(
             if intento > 1:
                 await limitador.esperar_turno(ESPERA_REINTENTO_SEGUNDOS)
             try:
-                respuesta = await cliente.models.generate_content(
-                    model=MODEL_NAME,
-                    contents=construir_prompt(registros),
+                respuesta_texto = await asyncio.to_thread(
+                    _solicitar_completions,
+                    cliente,
+                    construir_prompt(registros),
                 )
             finally:
                 await limitador.registrar_finalizacion()
-            respuesta_texto = respuesta.text or ""
             if not respuesta_texto.strip():
                 raise ValueError("El modelo devolvio una respuesta vacia.")
             return extraer_json(respuesta_texto)
@@ -308,13 +336,14 @@ async def _probar_ia_con_reintentos(cliente, reintentos, limitador):
             if intento > 1:
                 await limitador.esperar_turno(ESPERA_REINTENTO_SEGUNDOS)
             try:
-                respuesta = await cliente.models.generate_content(
-                    model=MODEL_NAME,
-                    contents='Responde exactamente con el texto: IA activo',
+                respuesta_texto = await asyncio.to_thread(
+                    _solicitar_completions,
+                    cliente,
+                    'Responde exactamente con el texto: IA activo',
                 )
             finally:
                 await limitador.registrar_finalizacion()
-            respuesta_texto = (respuesta.text or "").strip()
+            respuesta_texto = respuesta_texto.strip()
             if respuesta_texto != "IA activo":
                 fragmento = _limpiar_mensaje_error(respuesta_texto[:200])
                 raise ValueError(f"respuesta inesperada del modelo: {fragmento!r}")
@@ -472,32 +501,31 @@ async def clasificar_registros_async(registros):
         for inicio in range(0, len(registros_validos), MAX_REGISTROS_POR_LLAMADA)
     ]
 
-    async with cliente as cliente_async:
-        if not await _probar_ia_con_reintentos(
-            cliente_async,
-            reintentos,
-            limitador,
-        ):
-            return [], invalidos + len(registros_validos)
+    if not await _probar_ia_con_reintentos(
+        cliente,
+        reintentos,
+        limitador,
+    ):
+        return [], invalidos + len(registros_validos)
 
-        resultados_lotes = []
-        for numero_lote, lote in enumerate(lotes, start=1):
-            print(
-                f"Clasificando lote {numero_lote}/{total_lotes} "
-                f"({len(lote)} registros)...",
-                file=sys.stderr,
+    resultados_lotes = []
+    for numero_lote, lote in enumerate(lotes, start=1):
+        print(
+            f"Clasificando lote {numero_lote}/{total_lotes} "
+            f"({len(lote)} registros)...",
+            file=sys.stderr,
+        )
+        try:
+            resultados_lote = await clasificar_lote(
+                lote,
+                cliente,
+                reintentos=reintentos,
+                numero_lote=numero_lote,
+                limitador=limitador,
             )
-            try:
-                resultados_lote = await clasificar_lote(
-                    lote,
-                    cliente_async,
-                    reintentos=reintentos,
-                    numero_lote=numero_lote,
-                    limitador=limitador,
-                )
-            except Exception as error:
-                resultados_lote = error
-            resultados_lotes.append(resultados_lote)
+        except Exception as error:
+            resultados_lote = error
+        resultados_lotes.append(resultados_lote)
 
     clasificados = []
     errores = invalidos
