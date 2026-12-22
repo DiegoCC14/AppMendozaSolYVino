@@ -11,13 +11,14 @@ Este repositorio reúne automatizaciones de scraping y procesamiento de informac
 - `Documentos/`: documentación y archivos de referencia del proyecto.
 - `.github/`: configuración de GitHub, incluidos los workflows de Actions. Revisar sus permisos, disparadores y pasos antes de modificarlos.
 - `main.py` (puede verse como `main` si Windows oculta las extensiones): **punto único de entrada y orquestador del proceso**. La ejecución completa del proyecto se inicia desde este archivo; allí se coordina el orden de los scrapers y el procesamiento/consolidación de sus resultados.
-- `serviceIA.py`: servicio de clasificación y enriquecimiento con IA. Mantener aquí la integración con el modelo y procesar las noticias en lotes de hasta 10 registros por llamada.
+- `serviceIA.py`: servicio de clasificación individual y ordenamiento con IA. Categorizar cada noticia nueva en una llamada separada; el ordenamiento de noticias categorizadas vigentes se realiza en una sola llamada con solo título y resumen.
 - `data.json` (puede verse como `data` si Windows oculta las extensiones): archivo JSON consolidado, si ese es el nombre completo que figura en el repositorio. No cambiar su estructura sin verificar quién lo consume.
-- `data_procesados.json`: archivo de control con las noticias clasificadas correctamente por la IA, incluidas las rechazadas por relevancia. Usarlo para evitar volver a procesar una noticia.
+- `data_procesados.json`: archivo de control con noticias categorizadas y registros `SIN_CATEGORIZAR` pendientes de reintento. No volver a procesar las categorizadas; reintentar las que no pasaron la validación.
 - `requirements.txt` (puede verse como `requirements`): dependencias de Python.
 - `config.json`: configuración general del proceso. La clave `reintentos` define cuántos reintentos adicionales se permiten para cada scraper después de un primer intento fallido.
 - `.env`: configuración local y posibles secretos. Nunca mostrar sus valores, copiarlos a logs ni agregarlos al código.
 - `Promp Filtro Noticias`: archivo de texto con instrucciones relacionadas con el filtrado de noticias. Revisar el contenido existente antes de cambiar el comportamiento del filtro.
+- `Promp Categorizacion Noticias.txt`: contrato de salida individual de categorización. Mantener el esquema y validar tipos/fechas antes de marcar una noticia como categorizada.
 - `Diagrama Flujos`: diagrama de flujos del proyecto. Mantenerlo actualizado cuando un cambio altere de forma significativa el flujo general.
 - `.idea/`: configuración del IDE. Evitar cambios no relacionados con la tarea.
 - `README.md` (puede verse como `README`): documentación general del repositorio.
@@ -35,18 +36,18 @@ Los nombres anteriores reflejan la estructura visible del proyecto. Antes de cre
 - Cuando se modifica la ejecución automática, revisar que GitHub Actions invoque `main.py` y no ejecutar un scraper individual salvo que el usuario lo solicite expresamente.
 - La actualización de `data.json` y `data_procesados.json` debe respetar el procedimiento de `main.py`; el archivo de control conserva todas las clasificaciones válidas y evita reprocesar noticias.
 
-## Flujo funcional obligatorio (según `Diagrama Flujos`)
+## Flujo funcional obligatorio (según `Diagrama Flujos Nuevo`)
 
 Respetar esta secuencia de extremo a extremo. Antes de implementar cambios, contrastar los nombres de las funciones con el código real, porque `getData()`, `getDataIA()` y `saveData()` representan responsabilidades del diagrama y no necesariamente nombres literales ya existentes.
 
-1. **Leer los datos almacenados:** cargar `data.json` y `data_procesados.json` antes de procesar noticias. Mantener ambos conjuntos disponibles durante todo el proceso y no sobrescribirlos todavía.
-2. **Ejecutar los scrapers desde `main.py`:** pasarles el conjunto de datos de referencia y el acumulado de nuevos registros según la interfaz ya implementada. El orden mostrado en el diagrama es `godoy-cruz`, `mendoza` y `guaymallen`; conservarlo salvo que el código actual o una instrucción explícita indique otra cosa. Cada scraper se ejecuta dentro de su propio `try/except` y utiliza `config.json` → `reintentos` (tres reintentos adicionales por defecto). Si uno falla después de agotar los reintentos, registrar el fallo y continuar con los siguientes cuando sea seguro.
-3. **Acumular solo registros nuevos:** los scrapers deben añadir al conjunto `newData` los registros que no existan ya en `Data.json`, aplicando el criterio de identidad del proyecto. El diagrama señala `id=link`; verificar el esquema real y usar el enlace como identificador cuando corresponda. No considerar un error una respuesta válida sin resultados.
-4. **Procesar los nuevos registros con IA:** después de los scrapers, excluir las noticias ya presentes en `data_procesados.json` o `data.json` y enviar solo las restantes a `serviceIA.py`. Limitar cada llamada a un máximo de 10 noticias, permitir hasta 5 llamadas simultáneas y no superar 30 llamadas en cualquier período de 60 segundos. Esperar a que terminen todos los lotes antes de combinar o guardar. Aplicar `config.json` → `reintentos` ante fallos de llamada. La respuesta debe incluir todos los atributos requeridos; descartar individualmente cualquier resultado incompleto sin descartar los resultados válidos del mismo lote.
-5. **Archivar todas las clasificaciones válidas:** agregar cada noticia clasificada correctamente a `data_procesados.json`, incluidas las que la IA rechazó por relevancia. No volver a enviar esas noticias a la IA en ejecuciones futuras.
-6. **Actualizar el resultado final:** agregar a `data.json` las noticias relevantes del archivo procesado, evitando duplicados y conservando los datos existentes ante fallos de una fuente o de IA.
-7. **Guardar al final:** validar y persistir ambos archivos después de terminar la clasificación. Guardar primero `data_procesados.json` para evitar reprocesar noticias si falla la escritura de `data.json`.
-7. **Finalizar:** informar el resultado y los errores por fuente de forma clara. Un fallo individual no debe provocar que se pierdan los datos previamente almacenados.
+1. **Leer y ordenar lo existente:** cargar `data.json` y `data_procesados.json`; mover al final de `data.json` solo noticias cuya `fechaCaducidadActividad` sea anterior a la fecha local actual. Ordenar esas caducadas entre sí por fecha de caducidad y conservar el orden relativo de las no caducadas.
+2. **Ejecutar los scrapers desde `main.py`:** conservar las fuentes y su flujo actual, con cada scraper aislado y reintentos de `config.json`. No cambiar los scrapers como parte del ordenamiento/categorización.
+3. **Detectar noticias nuevas:** excluir registros ya presentes en `data_procesados.json` o `data.json` mediante la identidad vigente del proyecto (`link`, con título como respaldo).
+4. **Categorizar individualmente:** enviar una noticia por llamada a `serviceIA.py`, con reintentos de `config.json`. Preservar todos los campos scrapeados y añadir `es_actividad`, `es_garrafa_social`, `vigente`, `fecha_actividad`, `esActividad`, `fechaCaducidadActividad`, `fechasActividad`, `resumen`, `status` y `orden`. Validar que las fechas sean ISO `YYYY-MM-DD` o null cuando corresponda, que `fechasActividad` sea una lista de fechas ISO y que los campos String, booleanos e enteros tengan su tipo correcto. Si falta un atributo o es inválido, guardar valores tipados seguros con `status: SIN_CATEGORIZAR` y volver a intentar esa noticia en futuras ejecuciones; solo una respuesta válida puede marcarla `CATEGORIZADO`.
+5. **Archivar clasificaciones:** guardar cada noticia categorizada válida en `data_procesados.json`, aunque no sea actividad o Garrafa Social. Evitar reprocesar esas noticias en ejecuciones futuras.
+6. **Ordenar con IA una sola vez:** si hubo noticias nuevas categorizadas, incluir en una única llamada solo las noticias `CATEGORIZADO`, `esActividad == true` y con `fechaCaducidadActividad >= fecha actual`. Enviar únicamente `titulo` y `resumen`; validar que la respuesta contenga un orden entero único para cada noticia. No enviar las noticias caducadas al ordenamiento IA.
+7. **Actualizar y guardar:** conservar el esquema y campos existentes, integrar categorías relevantes en `data.json`, poner arriba las actividades vigentes ordenadas por IA y dejar las caducadas al final. Guardar primero `data_procesados.json` y después `data.json`; si falla el orden IA, mantener un orden determinista y completar la reubicación de caducadas.
+8. **Finalizar:** informar conteos y errores. Si no hay nuevas noticias categorizadas, no llamar al ordenamiento IA.
 
 No cambiar el orden lógico del flujo: **leer datos → ejecutar/acumular scrapers → enriquecer y filtrar con IA → combinar → guardar**. No guardar `newData` como si fuera el conjunto consolidado ni sobrescribir `Data.json` con una extracción parcial.
 
@@ -89,7 +90,7 @@ No cambiar el orden lógico del flujo: **leer datos → ejecutar/acumular scrape
 ## Filtrado y uso de modelos de IA
 
 - Leer el prompt y el código que consume la respuesta del modelo antes de cambiar las instrucciones de clasificación.
-- Realizar las llamadas al modelo desde `serviceIA.py`, en lotes de hasta 10 registros, con un máximo de 5 llamadas simultáneas y un límite móvil de 30 llamadas por minuto. Esperar a que finalicen todos los lotes antes de devolver el acumulado. Usar `config.json` → `reintentos` intentos adicionales ante fallos de llamada. Validar los atributos de cada respuesta por separado; descartar un resultado incompleto sin perder los demás resultados válidos del lote. Conservar el vínculo de cada respuesta con su noticia de origen.
+- Para categorizar, realizar una solicitud individual por noticia y limitar el total de solicitudes del servicio a 30 por minuto. Para ordenar, realizar una sola solicitud con la lista vigente completa, incluyendo únicamente título y resumen. Usar `config.json` → `reintentos` intentos adicionales ante fallos de API o respuestas inválidas. Validar los atributos y fechas antes de archivar; un fallo de una noticia no debe eliminar resultados válidos de otras.
 - Si el sistema espera JSON, exigir y validar JSON parseable; no asumir que la respuesta del modelo siempre cumple el formato solicitado.
 - Validar tipos y campos esperados antes de guardar resultados. Manejar respuestas vacías, texto adicional, errores de API y campos ausentes.
 - Distinguir los datos obtenidos de la fuente de los resúmenes o clasificaciones generados por IA. No presentar inferencias del modelo como hechos confirmados.

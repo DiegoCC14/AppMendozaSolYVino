@@ -19,7 +19,7 @@ jobs:
         run: |
           if [ -f Backend/requirements.txt ]; then pip install --no-cache-dir -r Backend/requirements.txt; fi
 
-      - name: Verificar token de NVIDIA
+      - name: Verificar API_TOKEN de Google AI Studio
         env:
           API_TOKEN: ${{ secrets.API_TOKEN || vars.API_TOKEN }}
         run: |

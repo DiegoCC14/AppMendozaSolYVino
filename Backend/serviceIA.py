@@ -1,4 +1,4 @@
-"""Clasifica noticias con IA en lotes de hasta diez registros."""
+"""Categoriza noticias individualmente y ordena actividades vigentes con IA."""
 
 from __future__ import annotations
 
@@ -7,17 +7,26 @@ import json
 import os
 import re
 import sys
+import threading
+import time
 from datetime import datetime
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 
-MODEL_NAME = "minimaxai/minimax-m3.1-flash"
-NVIDIA_API_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
+MODEL_NAME = "gemini-3.5-flash-lite"
+GOOGLE_API_URL = (
+    "https://generativelanguage.googleapis.com/v1beta/models/"
+    f"{MODEL_NAME}:generateContent"
+)
 MAX_REGISTROS_POR_LLAMADA = 5
 ESPERA_REINTENTO_SEGUNDOS = 10
 TIMEZONE = ZoneInfo("America/Argentina/Buenos_Aires")
 PROMPT_FILE = Path(__file__).resolve().parent / "Promp Filtro Noticias.txt"
+PROMPT_CATEGORIZACION_FILE = (
+    Path(__file__).resolve().parent / "Promp Categorizacion Noticias.txt"
+)
 CONFIG_FILE = Path(__file__).resolve().parent / "config.json"
 CAMPOS_CLASIFICACION = (
     "es_actividad",
@@ -27,14 +36,32 @@ CAMPOS_CLASIFICACION = (
     "resumen",
 )
 CAMPO_ORDEN_JUVENIL = "_orden_interes_juvenil"
+STATUS_SIN_CATEGORIZAR = "SIN_CATEGORIZAR"
+STATUS_CATEGORIZADO = "CATEGORIZADO"
+_BLOQUEO_LIMITE_API = threading.Lock()
+_SIGUIENTE_LLAMADA_API = 0.0
+
+
+async def esperar_turno_api():
+    """Reserva turnos de 4 segundos para limitar a 15 solicitudes por minuto."""
+    global _SIGUIENTE_LLAMADA_API
+    with _BLOQUEO_LIMITE_API:
+        ahora = time.monotonic()
+        inicio = max(ahora, _SIGUIENTE_LLAMADA_API)
+        _SIGUIENTE_LLAMADA_API = inicio + 4.0
+    espera = inicio - ahora
+    if espera > 0:
+        await asyncio.sleep(espera)
 
 
 def obtener_cliente():
-    """Obtiene el token para la API de NVIDIA."""
+    """Obtiene la clave de Google AI Studio desde API_TOKEN."""
     cargar_env_local()
     api_token = os.getenv("API_TOKEN")
     if not api_token:
-        raise RuntimeError("Falta configurar la variable de entorno API_TOKEN.")
+        raise RuntimeError(
+            "Falta configurar API_TOKEN con una clave de Google AI Studio para Gemini API."
+        )
     return api_token
 
 
@@ -127,6 +154,26 @@ def _limpiar_mensaje_error(error):
     return mensaje[:800]
 
 
+def _espera_reintento(error, intento):
+    """Aplica backoff exponencial y respeta Retry-After si Google lo envía."""
+    espera = min(ESPERA_REINTENTO_SEGUNDOS * (2 ** (intento - 1)), 120)
+    respuesta = getattr(error, "response", None)
+    retry_after = getattr(respuesta, "headers", {}).get("Retry-After")
+    if not retry_after:
+        return espera
+    try:
+        indicada = float(retry_after)
+    except (TypeError, ValueError):
+        try:
+            fecha_reintento = parsedate_to_datetime(retry_after)
+            indicada = (fecha_reintento - datetime.now(fecha_reintento.tzinfo)).total_seconds()
+        except (TypeError, ValueError, OverflowError):
+            return espera
+    if indicada > 0:
+        return min(indicada, 120)
+    return espera
+
+
 def _referencia_registro(registro):
     """Devuelve identificadores acotados para rastrear un registro en Actions."""
     if not isinstance(registro, dict):
@@ -155,6 +202,20 @@ def extraer_json(texto):
     resultado = json.loads(texto[inicio:fin + 1])
     if not isinstance(resultado, list):
         raise ValueError("La respuesta del modelo debe ser una lista JSON.")
+    return resultado
+
+
+def extraer_objeto_json(texto):
+    """Extrae un objeto JSON de la respuesta del modelo, incluso con prefijos."""
+    inicio = texto.find("{")
+    if inicio < 0:
+        raise ValueError("El modelo no devolvió un objeto JSON.")
+    try:
+        resultado, _ = json.JSONDecoder().raw_decode(texto[inicio:])
+    except json.JSONDecodeError as error:
+        raise ValueError("El modelo devolvió un objeto JSON inválido.") from error
+    if not isinstance(resultado, dict):
+        raise ValueError("La respuesta del modelo debe ser un objeto JSON.")
     return resultado
 
 
@@ -240,35 +301,259 @@ def construir_prompt(registros):
     return f"FECHA ACTUAL: {fecha_actual}\n\n{prompt}"
 
 
-def _solicitar_completions(api_token, prompt):
-    """Invoca el endpoint compatible con Chat Completions de NVIDIA."""
+def construir_prompt_categoria(registro):
+    """Construye la solicitud individual usando el prompt tipado del proyecto."""
+    fecha_actual = datetime.now(TIMEZONE).date().isoformat()
+    try:
+        plantilla = PROMPT_CATEGORIZACION_FILE.read_text(encoding="utf-8")
+    except OSError as error:
+        raise RuntimeError(
+            f"No se pudo leer {PROMPT_CATEGORIZACION_FILE.name}."
+        ) from error
+    if "{{NOTICIA_JSON}}" not in plantilla or "{{FECHA_ACTUAL}}" not in plantilla:
+        raise ValueError(
+            f"{PROMPT_CATEGORIZACION_FILE.name} no contiene los marcadores requeridos."
+        )
+    return plantilla.replace("{{FECHA_ACTUAL}}", fecha_actual).replace(
+        "{{NOTICIA_JSON}}", json.dumps(registro, ensure_ascii=False)
+    )
+
+
+def validar_categoria_noticia(resultado, titulo_esperado=None):
+    """Valida los campos y tipos de una categorizaci?n individual."""
+    if not isinstance(resultado, dict):
+        raise ValueError("La categorizaci?n debe ser un objeto JSON.")
+    if not isinstance(titulo_esperado, str) or not titulo_esperado.strip():
+        raise ValueError("La noticia original debe tener un título String no vacío.")
+
+    actividad = resultado.get("es_actividad")
+    garrafa_social = resultado.get("es_garrafa_social")
+    vigente = resultado.get("vigente")
+    if type(actividad) is not bool:
+        raise ValueError("'es_actividad' debe ser booleano.")
+    if type(garrafa_social) is not bool:
+        raise ValueError("'es_garrafa_social' debe ser booleano.")
+    if actividad and garrafa_social:
+        raise ValueError("Actividad y Garrafa Social son mutuamente excluyentes.")
+    if vigente is not True and vigente is not False and vigente is not None:
+        raise ValueError("'vigente' debe ser true, false o null.")
+    actividad_camel = resultado.get("esActividad")
+    if type(actividad_camel) is not bool or actividad_camel is not actividad:
+        raise ValueError("'esActividad' debe coincidir con 'es_actividad'.")
+
+    if resultado.get("status") != STATUS_CATEGORIZADO:
+        raise ValueError("'status' debe ser CATEGORIZADO para aceptar la respuesta.")
+    orden = resultado.get("orden")
+    if type(orden) is not int or orden < 0:
+        raise ValueError("'orden' debe ser un entero no negativo.")
+
+    caducidad = resultado.get("fechaCaducidadActividad")
+    if caducidad is not None:
+        if not isinstance(caducidad, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", caducidad):
+            raise ValueError("'fechaCaducidadActividad' debe ser DATE ISO o null.")
+        datetime.strptime(caducidad, "%Y-%m-%d")
+
+    fechas = resultado.get("fechasActividad")
+    if not isinstance(fechas, list):
+        raise ValueError("'fechasActividad' debe ser una lista de DATE ISO.")
+    for fecha in fechas:
+        if not isinstance(fecha, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", fecha):
+            raise ValueError("Cada fecha de 'fechasActividad' debe ser DATE ISO.")
+        datetime.strptime(fecha, "%Y-%m-%d")
+
+    fecha_actividad = resultado.get("fecha_actividad")
+    if fecha_actividad is not None and not isinstance(fecha_actividad, str):
+        raise ValueError("'fecha_actividad' debe ser String o null.")
+    if fecha_actividad is not None:
+        fechas_fecha_actividad = re.findall(r"\d{4}-\d{2}-\d{2}", fecha_actividad)
+        if not fechas_fecha_actividad or re.sub(
+            r"\d{4}-\d{2}-\d{2}", "", fecha_actividad
+        ).strip(" /-"):
+            raise ValueError("'fecha_actividad' debe contener fechas ISO.")
+        for fecha in fechas_fecha_actividad:
+            datetime.strptime(fecha, "%Y-%m-%d")
+    resumen = resultado.get("resumen")
+    if not isinstance(resumen, str):
+        raise ValueError("'resumen' debe ser String.")
+    palabras_resumen = resumen.split()
+    if len(palabras_resumen) > 30:
+        resumen = " ".join(palabras_resumen[:29]) + "…"
+    if caducidad is None and fechas:
+        caducidad = max(fechas)
+    return {
+        # El título viene de la fuente; la IA no lo reescribe.
+        "titulo": titulo_esperado,
+        "es_actividad": actividad,
+        "es_garrafa_social": garrafa_social,
+        "vigente": vigente,
+        "fecha_actividad": fecha_actividad,
+        "esActividad": actividad,
+        "fechaCaducidadActividad": caducidad,
+        "fechasActividad": list(dict.fromkeys(fechas)),
+        "resumen": resumen,
+        "status": STATUS_CATEGORIZADO,
+        "orden": orden,
+    }
+
+
+async def categorizar_noticia_async(registro):
+    """Clasifica una sola noticia por solicitud y devuelve sus campos añadidos."""
+    cliente = obtener_cliente()
+    reintentos = cargar_reintentos()
+    total_intentos = reintentos + 1
+    error_final = None
+    for intento in range(1, total_intentos + 1):
+        try:
+            await esperar_turno_api()
+            respuesta = await asyncio.to_thread(
+                _solicitar_completions,
+                cliente,
+                construir_prompt_categoria(registro),
+                True,
+            )
+            resultado = extraer_objeto_json(respuesta)
+            titulo = registro.get("titulo") if isinstance(registro, dict) else None
+            return validar_categoria_noticia(resultado, titulo_esperado=titulo)
+        except Exception as error:
+            error_final = error
+            print(
+                f"[IA][categoria] intento {intento}/{total_intentos}: "
+                f"{_limpiar_mensaje_error(error)}",
+                file=sys.stderr,
+            )
+            if intento < total_intentos:
+                espera = _espera_reintento(error, intento)
+                print(
+                    f"[IA][categoria] próximo intento en {espera:.0f}s.",
+                    file=sys.stderr,
+                )
+                await asyncio.sleep(espera)
+    raise RuntimeError(
+        "No se pudo categorizar la noticia: "
+        f"{_limpiar_mensaje_error(error_final or 'error desconocido')}"
+    )
+
+
+def categorizar_noticia(registro):
+    """Interfaz síncrona para categorizar exactamente un registro."""
+    return asyncio.run(categorizar_noticia_async(registro))
+
+
+def construir_prompt_orden(noticias):
+    """El ordenamiento recibe exclusivamente título y resumen."""
+    payload = [
+        {"titulo": noticia.get("titulo", ""), "resumen": noticia.get("resumen", "")}
+        for noticia in noticias
+    ]
+    return f"""Ordena las noticias de mayor a menor prioridad para lectores de Mendoza.
+Devuelve exclusivamente un objeto JSON con la clave `ordenes`, cuyo valor es una
+lista con un objeto por noticia y en el mismo orden de entrada. Cada objeto tiene
+solo `orden`, un entero único desde 1 (mayor prioridad) hasta {len(payload)}. No
+omitas ni combines noticias.
+
+Noticias:
+{json.dumps(payload, ensure_ascii=False)}"""
+
+
+async def ordenar_noticias_async(noticias):
+    """Ordena todas las noticias vigentes con una única llamada de IA."""
+    if not noticias:
+        return []
+    cliente = obtener_cliente()
+    reintentos = cargar_reintentos()
+    ultimo_error = None
+    for intento in range(1, reintentos + 2):
+        try:
+            await esperar_turno_api()
+            texto = await asyncio.to_thread(
+                _solicitar_completions,
+                cliente,
+                construir_prompt_orden(noticias),
+                True,
+            )
+            respuesta = extraer_objeto_json(texto)
+            if not isinstance(respuesta, dict) or not isinstance(
+                respuesta.get("ordenes"), list
+            ):
+                raise ValueError("La IA debe devolver un objeto con la lista 'ordenes'.")
+            ordenes_respuesta = respuesta["ordenes"]
+            if len(ordenes_respuesta) != len(noticias):
+                raise ValueError("La IA devolvió una cantidad distinta de órdenes.")
+            ordenes = [
+                elemento.get("orden") if isinstance(elemento, dict) else None
+                for elemento in ordenes_respuesta
+            ]
+            if (
+                any(type(orden) is not int for orden in ordenes)
+                or len(set(ordenes)) != len(ordenes)
+                or set(ordenes) != set(range(1, len(noticias) + 1))
+            ):
+                raise ValueError("La IA debe devolver órdenes enteros y únicos.")
+            return ordenes
+        except Exception as error:
+            ultimo_error = error
+            print(
+                f"[IA][orden] intento {intento}/{reintentos + 1}: "
+                f"{_limpiar_mensaje_error(error)}",
+                file=sys.stderr,
+            )
+            if intento < reintentos + 1:
+                espera = _espera_reintento(error, intento)
+                print(f"[IA][orden] próximo intento en {espera:.0f}s.", file=sys.stderr)
+                await asyncio.sleep(espera)
+    raise RuntimeError(
+        f"No se pudieron ordenar las noticias: {_limpiar_mensaje_error(ultimo_error)}"
+    )
+
+
+def ordenar_noticias(noticias):
+    """Interfaz síncrona de una sola llamada de ordenamiento."""
+    return asyncio.run(ordenar_noticias_async(noticias))
+
+
+def _solicitar_completions(api_token, prompt, json_output=False):
+    """Invoca Google Gemini API con Gemini Flash-Lite y devuelve el texto."""
     try:
         import requests
     except ImportError as error:
         raise RuntimeError("Falta instalar la dependencia requests.") from error
 
+    payload = {
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "maxOutputTokens": 16384,
+            "temperature": 0.3,
+            "topP": 0.95,
+        },
+    }
+    if json_output:
+        payload["generationConfig"]["responseMimeType"] = "application/json"
+
     respuesta = requests.post(
-        NVIDIA_API_URL,
+        GOOGLE_API_URL,
         headers={
-            "Authorization": f"Bearer {api_token}",
-            "Accept": "application/json",
+            "x-goog-api-key": api_token,
             "Content-Type": "application/json",
         },
-        json={
-            "messages": [{"role": "user", "content": prompt}],
-            "model": MODEL_NAME,
-            "max_tokens": 16384,
-            "seed": 0,
-            "stream": False,
-            "temperature": 1,
-            "top_p": 0.95,
-        },
+        json=payload,
         timeout=120,
     )
     respuesta.raise_for_status()
-    contenido = respuesta.json()["choices"][0]["message"]["content"]
-    if not isinstance(contenido, str):
-        raise ValueError("NVIDIA devolvió contenido vacío o con formato inesperado.")
+    respuesta_json = respuesta.json()
+    candidatos = respuesta_json.get("candidates")
+    if not isinstance(candidatos, list) or not candidatos:
+        raise ValueError("Google devolvió una respuesta sin candidatos.")
+    candidato = candidatos[0]
+    razon_fin = candidato.get("finishReason")
+    if razon_fin == "MAX_TOKENS":
+        raise ValueError("Google terminó la respuesta por límite de tokens.")
+    partes = candidato.get("content", {}).get("parts", [])
+    contenido = "".join(
+        parte.get("text", "") for parte in partes
+        if isinstance(parte, dict) and isinstance(parte.get("text"), str)
+    )
+    if not contenido.strip():
+        raise ValueError("Google devolvió contenido vacío o con formato inesperado.")
     return contenido
 
 
@@ -290,6 +575,7 @@ async def _solicitar_lote_con_reintentos(
                     _solicitar_completions,
                     cliente,
                     construir_prompt(registros),
+                    True,
                 )
             finally:
                 await limitador.registrar_finalizacion()
