@@ -3,10 +3,10 @@ FECHA ACTUAL: {{FECHA_ACTUAL}}
 Analiza individualmente la noticia recibida en formato JSON:
 {{NOTICIA_JSON}}
 
-Devuelve exclusivamente un objeto JSON con todas estas claves. Respeta los tipos:
+Devuelve exclusivamente un objeto JSON con todas estas claves. Respeta los tipos.
+No devuelvas `titulo`: el programa conserva el texto original del scraper.
 
 {
-  "titulo": "String: copia exacta del título de entrada",
   "es_actividad": true,
   "es_garrafa_social": false,
   "vigente": true,
@@ -20,13 +20,14 @@ Devuelve exclusivamente un objeto JSON con todas estas claves. Respeta los tipos
 }
 
 Reglas de formato:
-- `titulo` debe ser String y copiar exactamente el título original.
+- El título se copia directamente de la noticia de entrada; no lo resumas ni reescribas.
 - `fechaCaducidadActividad` es una fecha válida en formato ISO `YYYY-MM-DD` o null
   si no se puede determinar. No uses fechas inventadas.
 - Cada elemento de `fechasActividad` debe ser una fecha válida `YYYY-MM-DD`.
   Devuelve [] si no hay fechas concretas; no incluyas fechas duplicadas.
 - `fecha_actividad` es String con fecha/período ISO o null.
-- `resumen` siempre es String (nunca null), fiel a la noticia y de hasta 30 palabras.
+- `resumen` siempre es String (nunca null), fiel a la noticia y de entre 8 y 20
+  palabras cuando haya información útil. No superes 30 palabras.
 - `esActividad` debe ser booleano y coincidir con `es_actividad`.
 - `es_actividad` identifica si la noticia anuncia una actividad, aunque ya haya
   terminado. `vigente` indica si sigue vigente: true, false o null.
