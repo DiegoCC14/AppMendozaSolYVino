@@ -656,7 +656,7 @@
     ],
     "fechaCaducidadActividad": "2027-02-05",
     "status": "CATEGORIZADO",
-    "orden": 21
+    "orden": 24
   },
   {
     "titulo": "Godoy Cruz acompaña al comercio local con promociones y sorteos en Yrigoyen",
@@ -676,7 +676,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-31",
     "status": "CATEGORIZADO",
-    "orden": 20
+    "orden": 22
   },
   {
     "titulo": "Asesoría legal gratuita en Godoy Cruz: cuándo y dónde atiende el Móvil Judicial",
@@ -2623,7 +2623,7 @@
     ],
     "fechaCaducidadActividad": "2027-02-14",
     "status": "CATEGORIZADO",
-    "orden": 22
+    "orden": 18
   },
   {
     "titulo": "Beertruck solidario: la Fiesta de la Cerveza vuelve a colaborar con el Banco de Alimentos",
@@ -2714,7 +2714,7 @@
     ],
     "resumen": "La Feria del Regalo se realiza en el Parque Central con 150 emprendedores locales hasta el 23 de diciembre.",
     "status": "CATEGORIZADO",
-    "orden": 12
+    "orden": 14
   },
   {
     "titulo": "Personas Mayores Convocan a candidatas para la elección de la Reina Departamental de las Personas Mayores 2027 Las inscripciones abrirán el 28 de diciembre y se extenderán hasta el 13 de enero de 2027. Asociaciones, centros de jubilados y clubes de día con sede en la Ciudad de Mendoza podrán postular gratuitamente a sus representantes. diciembre 21, 2026",
@@ -2912,7 +2912,7 @@
     ],
     "resumen": "Inauguración del IV Salón Expositivo José Scacco en Salas de Arte Libertad, con obras de artistas mendocinos y entrada gratuita hasta el 31 de enero.",
     "status": "CATEGORIZADO",
-    "orden": 16
+    "orden": 17
   },
   {
     "titulo": "Guaymallén realizó más de 35 mil prestaciones veterinarias gratuitas durante 2026",
@@ -2995,7 +2995,7 @@
     ],
     "resumen": "La Municipalidad de Guaymallén detalla cómo completar la inscripción y presentar documentación para las Escuelas de Verano 2026-2027.",
     "status": "CATEGORIZADO",
-    "orden": 19
+    "orden": 23
   },
   {
     "titulo": "Cornejo y Calvente inauguraron la segunda etapa de la renovación integral de calle Mitre",
@@ -3033,7 +3033,7 @@
     ],
     "resumen": "El ciclo “De la bodega a tu restó” cerró su temporada 2026 con una velada dedicada al vermut en Guaymallén.",
     "status": "CATEGORIZADO",
-    "orden": 15
+    "orden": 11
   },
   {
     "titulo": "Navidad con los adultos mayores: Godoy Cruz entrega más de 3.000 presentes navideños",
@@ -3054,7 +3054,7 @@
     ],
     "resumen": "La Municipalidad de Godoy Cruz entrega más de 3.000 presentes navideños a 25 Centros de Jubilados del departamento.",
     "status": "CATEGORIZADO",
-    "orden": 25
+    "orden": 26
   },
   {
     "titulo": "Servicios en Godoy Cruz para las Fiestas: recolección, estacionamiento y guardias",
@@ -3097,7 +3097,7 @@
     ],
     "resumen": "Godoy Cruz desarrolla programas de acompañamiento a crianzas e infancias en calma para fortalecer vínculos familiares y bienestar emocional.",
     "status": "CATEGORIZADO",
-    "orden": 11
+    "orden": 13
   },
   {
     "titulo": "Seis décadas de cultura: Godoy Cruz celebró el aniversario de su Biblioteca Manuel Belgrano",
@@ -3150,7 +3150,7 @@
     ],
     "resumen": "Godoy Cruz avanza hacia una ciudad Pet Friendly incorporando la Basílica San Vicente Ferrer y ofreciendo servicios veterinarios gratuitos.",
     "status": "CATEGORIZADO",
-    "orden": 18
+    "orden": 21
   },
   {
     "titulo": "Godoy Cruz marca un precedente: beneficios fiscales inéditos para comercios, industrias y servicios",
@@ -3209,7 +3209,7 @@
     ],
     "resumen": "Godoy Cruz realiza castings y audiciones entre el 22 y el 28 de diciembre para artistas de la Vendimia Departamental.",
     "status": "CATEGORIZADO",
-    "orden": 14
+    "orden": 8
   },
   {
     "titulo": "Inauguró “Animalurgia”, la muestra de esculturas de Pancho Portnoy",
@@ -3230,7 +3230,7 @@
     ],
     "resumen": "Inauguró la muestra de esculturas en metal Animalurgia del artista Pancho Portnoy en Maipú.",
     "status": "CATEGORIZADO",
-    "orden": 23
+    "orden": 19
   },
   {
     "titulo": "Flor de Feria y Despliega: mercado navideño en Planta Uno",
@@ -3273,7 +3273,7 @@
     ],
     "resumen": "La editorial LEO Libros convoca a escritores mendocinos a participar en su Certamen Literario de Poesía 2027 hasta el 19 de marzo.",
     "status": "CATEGORIZADO",
-    "orden": 26
+    "orden": 25
   },
   {
     "titulo": "“Jazz bajo las estrellas”: Lilen Graziosi y Sebastián Kusselman despiden el año en Casa Bohemia",
@@ -3354,7 +3354,7 @@
     ],
     "resumen": "Muestra de esculturas en metal Animalurgia del artista mendocino Jacobo Pancho Portnoy en Vash Espacio Cultural.",
     "status": "CATEGORIZADO",
-    "orden": 24
+    "orden": 20
   },
   {
     "titulo": "La Mendoza que desapareció bajo los escombros revive en la novela póstuma de Nadim Calvin",
@@ -3667,7 +3667,7 @@
     ],
     "resumen": "Emisión televisiva del quinto Concierto de Navidad solidario de Gabriel Canci en beneficio de la Fundación Grupo América.",
     "status": "CATEGORIZADO",
-    "orden": 17
+    "orden": 16
   },
   {
     "titulo": "El Frank Romero Day convocó a 156.000 personas en 2026 y se consolidó como polo de espectáculos masivos",
@@ -3688,7 +3688,7 @@
     ],
     "resumen": "El Teatro Griego Frank Romero Day albergó diversos espectáculos masivos durante 2026, consolidándose como un polo cultural estratégico en Mendoza.",
     "status": "CATEGORIZADO",
-    "orden": 13
+    "orden": 15
   },
   {
     "titulo": "Un coro ciudadano de 100 vecinos se sumará al concierto de Navidad de la Fundación Pianoforte",
@@ -3849,7 +3849,7 @@
     ],
     "resumen": "La calle Libertad será peatonal el 23 de diciembre para estimular las ventas navideñas y ofrecer espectáculos en vivo.",
     "status": "CATEGORIZADO",
-    "orden": 9
+    "orden": 12
   },
   {
     "titulo": "Dulce Navidad Emprendedora: Papá Noel llega a la plaza con regalos, juegos y sorpresas",
@@ -3869,7 +3869,7 @@
     ],
     "resumen": "Godoy Cruz celebra la segunda edición de Dulce Navidad Emprendedora con feria, música, talleres y la visita de Papá Noel.",
     "status": "CATEGORIZADO",
-    "orden": 7
+    "orden": 9
   },
   {
     "titulo": "Casiana Torres y Martín Castro despedirán el año en vivo en Luján de Cuyo",
@@ -3908,6 +3908,44 @@
     ],
     "resumen": "Fito Páez anunció en Rosario una pausa temporal en sus recitales durante 2027 para dedicarse a estudiar y componer música sinfónica.",
     "status": "CATEGORIZADO",
-    "orden": 8
+    "orden": 7
+  },
+  {
+    "titulo": "Mirtha Legrand hizo su último programa tras casi 60 años y recordó su paso por terapia intensiva",
+    "link": "https://www.diariouno.com.ar/espectaculos/mirtha-legrand-hizo-su-ultimo-programa-casi-60-anos-y-recordo-su-paso-terapia-intensiva-n1628207",
+    "imagen": "https://media.diariouno.com.ar/p/7d7bd781ec38a2abc1e135f6b1854313/adjuntos/298/imagenes/009/866/0009866794/1200x675/smart/mirtha-legrand.jpg",
+    "contenido": "Mirtha Legrand condujo este lunes una emisión especial de La noche de Mirtha por eltrece que quedó marcada como su despedida televisiva tras casi 6 décadas al aire, en una noche de más de 2 horas y 20 minutos en la que combinó el anuncio de cierre. \\\"Señores, este es mi último programa\\\", comenzó diciendo. Además, recordó su reciente internación por una bronquitis severa. Acompañada en la mesa por su hija Marcela Tinayre y su nieta Juana Viale, la conductora de 99 años disfrutó de una orquesta en vivo interpretando \\\"Emperatriz\\\" y lució un vestido blanco de crepé de seda natural bordado con perlas y cristales. A dos meses de cumplir 100 años (el 23 de febrero), matizó el tono definitivo del adiós entre bromas y agradecimientos: \\\"Si supieran la edad que tengo, no me dirían que siga\\\". ¿Cómo recordó Mirtha sus días internada en terapia intensiva? El momento más íntimo de la noche llegó al repasar los 4 meses de ausencia que precedieron a su vuelta. Legrand calculó haber estado entre 15 y 20 días internada -\\\"uno pierde la noción en un sanatorio\\\"- y Tinayre precisó que transitó 18 días de terapia intensiva con kinesiología diaria. \\\"Estoy fantástica, como si no hubiera tenido nada\\\", aseguró la diva sobre su recuperación. Además, el último programa contó con la presencia de Susana Giménez, quien llegó resfriada -\\\"no te puedo besar porque estoy resfriada\\\"- y lució un vestido de 25 años comprado en Miami. Entre anécdotas sobre sus inicios, el recuerdo de la película La Mary y el presente de la \\\"diva de los teléfonos\\\" sin contrato televisivo, Susana le dedicó: \\\"Vos sos mi vida, mi amiga, mi corazón, mi estándar\\\". En el tramo de balance artístico, Legrand destacó su vínculo con el cine y aseguró: \\\"De todas las artes, amo el cine\\\". Además, repasó su debut del 3 de junio de 1968 en Canal 9 tras la propuesta de Alejandro Romay y eligió La patota entre sus títulos preferidos. También hubo homenajes musicales de Abel Pintos y Elena Roger con \\\"Honrar la vida\\\", el ingreso de Nacho Viale y Carlos Rottemberg -quien aclaró que la noche marcaba el cierre del formato más que el retiro definitivo de su figura- y la ovación de más de 120 referentes de la cultura, el espectáculo, el periodismo y la política al grito de \\\"¡Mirtha no se va!\\\".",
+    "fecha_publicacion": "2026-12-22T07:46:00-03:00",
+    "fecha_creacion": "2026-12-22",
+    "autor": "Paula Alonso",
+    "es_actividad": false,
+    "es_garrafa_social": false,
+    "vigente": null,
+    "fecha_actividad": null,
+    "esActividad": false,
+    "fechaCaducidadActividad": null,
+    "fechasActividad": [],
+    "resumen": "",
+    "status": "CATEGORIZADO",
+    "orden": 0
+  },
+  {
+    "titulo": "Agustín Cerezo presentó \"Dame un poquito\", su segundo single con impronta mendocina",
+    "link": "https://www.diariouno.com.ar/espectaculos/agustin-cerezo-presento-dame-un-poquito-su-segundo-single-impronta-mendocina-n1627654",
+    "imagen": "https://media.diariouno.com.ar/p/cc5952a8888b830b274705888ecd7a9f/adjuntos/298/imagenes/009/865/0009865944/1200x675/smart/agustin-cerezo.jpg",
+    "contenido": "Agustín Cerezo, fundador, compositor y guitarrista de Pier continúa su camino solista con un rock and roll fresco y bailable, atravesado por guitarras eléctricas, piano y vientos, y acompañado por un videoclip íntegramente rodado en Mendoza. El jueves 17 de diciembre, la canción \\\"Dame un poquito\\\" llegó a todas las plataformas digitales y, a las 19, se estrenó el videoclip oficial en YouTube. Tras su debut como solista con “Poco Sociable”, Agustín Cerezo lanzó el segundo adelanto de su primer álbum en solitario. Con una propuesta sonora fresca, bailable y cargada de groove, el músico exploró otra faceta de su universo artístico sin alejarse de las raíces del rock que marcaron sus más de 30 años de trayectoria. En el plano lírico, “Dame un poquito” abordó el deseo y la necesidad de romper con la monotonía de lo cotidiano. La canción encontró en el rock and roll una forma de recuperar la ilusión, con referencias al barrio y a las bodegas mendocinas que le otorgaron un carácter personal. Mendoza, protagonista del nuevo lanzamiento El vínculo de Cerezo con Mendoza adquirió especial relevancia en esta nueva etapa. Fue en la provincia donde su proyecto solista comenzó a tomar forma, con la grabación de las bases del álbum junto a músicos locales. Realizado por Tino Rivas, el videoclip de “Dame un poquito” recorrió distintos barrios y localidades mendocinas, pasó por una bodega y culminó con una zapada junto a amigos en un bar. El material audiovisual tuvo su estreno oficial en YouTube el jueves 17 de diciembre, a las 19. Una nueva etapa artística Fundador de Pier en 1994 y compositor de canciones emblemáticas como “Sacrificio y rock and roll” y “La ilusión que me condena”, Agustín continuó construyendo una identidad musical propia. Esta nueva etapa artística tendrá continuidad en enero de 2027 con el lanzamiento de un nuevo single, como antesala de su primer álbum solista, compuesto por 12canciones, que verá la luz durante los primeros meses del año que viene.",
+    "fecha_publicacion": "2026-12-19T21:39:47-03:00",
+    "fecha_creacion": "2026-12-22",
+    "autor": "Gonzalo Ponce",
+    "es_actividad": false,
+    "es_garrafa_social": false,
+    "vigente": null,
+    "fecha_actividad": null,
+    "esActividad": false,
+    "fechaCaducidadActividad": null,
+    "fechasActividad": [],
+    "resumen": "",
+    "status": "CATEGORIZADO",
+    "orden": 0
   }
 ]
