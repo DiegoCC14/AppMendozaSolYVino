@@ -1238,7 +1238,7 @@
     ],
     "fechaCaducidadActividad": "2027-03-31",
     "status": "CATEGORIZADO",
-    "orden": 14
+    "orden": 12
   },
   {
     "titulo": "Gobierno Capacitaciones gratuitas en primeros auxilios para fortalecer la respuesta comunitaria ante emergencias La Ciudad de Mendoza invita a vecinos, vecinas y organizaciones sociales a participar de los encuentros formativos que se dictarán el jueves 10 y viernes 11 de diciembre. La actividad es en el Gimnasio Municipal Nº 3, sin costo y requiere inscripción previa. diciembre 3, 2026",
@@ -2302,7 +2302,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-26",
     "status": "CATEGORIZADO",
-    "orden": 15
+    "orden": 1
   },
   {
     "titulo": "La feria emprendedora despliega su creatividad en la Fiesta de la Cerveza",
@@ -2623,7 +2623,7 @@
     ],
     "fechaCaducidadActividad": "2027-02-14",
     "status": "CATEGORIZADO",
-    "orden": 25
+    "orden": 20
   },
   {
     "titulo": "Beertruck solidario: la Fiesta de la Cerveza vuelve a colaborar con el Banco de Alimentos",
@@ -2714,7 +2714,7 @@
     ],
     "resumen": "La Feria del Regalo se realiza en el Parque Central con 150 emprendedores locales hasta el 23 de diciembre.",
     "status": "CATEGORIZADO",
-    "orden": 2
+    "orden": 17
   },
   {
     "titulo": "Personas Mayores Convocan a candidatas para la elección de la Reina Departamental de las Personas Mayores 2027 Las inscripciones abrirán el 28 de diciembre y se extenderán hasta el 13 de enero de 2027. Asociaciones, centros de jubilados y clubes de día con sede en la Ciudad de Mendoza podrán postular gratuitamente a sus representantes. diciembre 21, 2026",
@@ -2733,7 +2733,7 @@
     ],
     "resumen": "Convocatoria a candidatas para la elección de la Reina Departamental de las Personas Mayores 2027 en la Ciudad de Mendoza.",
     "status": "CATEGORIZADO",
-    "orden": 23
+    "orden": 28
   },
   {
     "titulo": "Destacada Ojos en Alerta: dos personas fueron detenidas en el Parque Central por vender pirotecnia El procedimiento se inició a partir de la denuncia de un vecino, que advirtió la comercialización de estos productos y alertó al sistema de prevención y seguridad ciudadana. diciembre 21, 2026",
@@ -2912,7 +2912,7 @@
     ],
     "resumen": "Inauguración del IV Salón Expositivo José Scacco en Salas de Arte Libertad, con obras de artistas mendocinos y entrada gratuita hasta el 31 de enero.",
     "status": "CATEGORIZADO",
-    "orden": 4
+    "orden": 18
   },
   {
     "titulo": "Guaymallén realizó más de 35 mil prestaciones veterinarias gratuitas durante 2026",
@@ -2995,7 +2995,7 @@
     ],
     "resumen": "La Municipalidad de Guaymallén detalla cómo completar la inscripción y presentar documentación para las Escuelas de Verano 2026-2027.",
     "status": "CATEGORIZADO",
-    "orden": 3
+    "orden": 23
   },
   {
     "titulo": "Cornejo y Calvente inauguraron la segunda etapa de la renovación integral de calle Mitre",
@@ -3014,7 +3014,7 @@
     ],
     "resumen": "El Gobernador Alfredo Cornejo y el intendente Marcos Calvente inauguraron la segunda etapa de la renovación de la calle Mitre en Guaymallén.",
     "status": "CATEGORIZADO",
-    "orden": 9
+    "orden": 25
   },
   {
     "titulo": "“De la bodega a tu restó” cerró el año con una noche especial, dedicada al vermut",
@@ -3033,7 +3033,7 @@
     ],
     "resumen": "El ciclo “De la bodega a tu restó” cerró su temporada 2026 con una velada dedicada al vermut en Guaymallén.",
     "status": "CATEGORIZADO",
-    "orden": 5
+    "orden": 13
   },
   {
     "titulo": "Navidad con los adultos mayores: Godoy Cruz entrega más de 3.000 presentes navideños",
@@ -3054,7 +3054,7 @@
     ],
     "resumen": "La Municipalidad de Godoy Cruz entrega más de 3.000 presentes navideños a 25 Centros de Jubilados del departamento.",
     "status": "CATEGORIZADO",
-    "orden": 7
+    "orden": 27
   },
   {
     "titulo": "Servicios en Godoy Cruz para las Fiestas: recolección, estacionamiento y guardias",
@@ -3097,7 +3097,7 @@
     ],
     "resumen": "Godoy Cruz desarrolla programas de acompañamiento a crianzas e infancias en calma para fortalecer vínculos familiares y bienestar emocional.",
     "status": "CATEGORIZADO",
-    "orden": 22
+    "orden": 16
   },
   {
     "titulo": "Seis décadas de cultura: Godoy Cruz celebró el aniversario de su Biblioteca Manuel Belgrano",
@@ -3115,26 +3115,6 @@
     "resumen": "La Biblioteca Municipal Manuel Belgrano de Godoy Cruz celebró su sexagésimo aniversario con un recorrido por su historia cultural y educativa.",
     "status": "CATEGORIZADO",
     "orden": 0
-  },
-  {
-    "titulo": "Dulce Navidad Emprendedora: Papá Noel llega a la plaza con regalos, juegos y sorpresas",
-    "link": "https://www.godoycruz.gob.ar/dulce-navidad-emprendedora-papa-noel-llega-a-la-plaza-con-regalos-juegos-y-sorpresas/",
-    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2024/12/navidad-en-godoy-cruz.jpeg",
-    "contenido": "La segunda edición se realizará el martes 22 y miércoles 23, de 10 a 22, en la Plaza Mayor Tomás Godoy Cruz. Habrá mercado de emprendedores, actividades infantiles, música, cocina navideña y sorteos de bicicletas para quienes realicen compras superiores a $5.000\n\nGodoy Cruz se prepara para celebrar la Navidad con dos jornadas llenas de propuestas para disfrutar en familia. La segunda edición de Dulce Navidad Emprendedora reunirá emprendimientos locales, actividades recreativas, música y gastronomía en la Plaza Mayor Tomás Godoy Cruz.\n\nLa propuesta se desarrollará el martes 22 y miércoles 23 de diciembre, de 10 a 22, en la intersección de Rivadavia y Colón . Durante ambas jornadas, vecinos y visitantes podrán recorrer el Mercado de Emprendedores, disfrutar de un árbol de Navidad gigante y participar de distintas actividades.\n\nUno de los momentos más esperados será la visita de Papá Noel . Los niños podrán acercarse, escribir sus deseos y dejarle sus cartitas. Además, habrá estaciones de juegos y un atractivo sorteo de dos bicicletas.\n\nRegalos originales para celebrar la Navidad\n\nEl Mercado de Emprendedores reunirá a productores de la Economía Social con una amplia variedad de opciones para encontrar regalos diferentes.\n\nLa oferta incluirá indumentaria, accesorios, decoración, juguetes y artesanías . También se podrán descubrir artículos de marroquinería, cestería, cerámica y madera, entre otras creaciones.\n\nCada compra representa una oportunidad para acompañar el trabajo de emprendedores locales y fortalecer proyectos familiares, cooperativos y comunitarios.\n\n¡Comprá y participá por una bicicleta!\n\nLa celebración tendrá un incentivo especial para quienes elijan los productos del mercado. Con cada compra superior a $5.000, los visitantes participarán del sorteo de una bicicleta por día.\n\nDe esta manera, habrá dos bicicletas en juego durante las dos jornadas de Dulce Navidad Emprendedora.\n\nVillancicos para compartir en comunidad\n\nLa música también será parte de la celebración. El martes, a las 19, se presentará el coro Coral de Mi Ciudad, dirigido por el profesor Carlos Sáenz.\n\nLa agrupación cuenta con más de ocho años de trayectoria y está integrada por 35 coreutas adultos mayores. Sus integrantes participan en talleres de canto que se desarrollan en distintos Centros de Jubilados de Godoy Cruz.\n\nEn esta oportunidad, ofrecerán un repertorio de villancicos y canciones festivas para acompañar el encuentro con espíritu navideño .\n\nCocina navideña: una clase para descubrir nuevos sabores\n\nEl martes, a las 20, llegará el momento de la gastronomía con una Master Class de cocina navideña a cargo de un docente gastronómico de UTHGRA.\n\nDurante la actividad se compartirán técnicas y secretos para elaborar galletas y budines salados . Además, algunos de los productos preparados serán sorteados entre los asistentes.\n\nJuegos, cartitas y la visita de Papá Noel\n\nLos más pequeños tendrán un espacio especial durante las dos jornadas. Durante ambas jornadas, de 19.30 a 21.30, funcionarán estaciones con juegos y actividades recreativas.\n\nEn ese mismo horario, Papá Noel llegará a la plaza para recibir a las famil ias. Los chicos podrán escribir sus cartitas y dejarle sus deseos para esta Navidad.\n\nAsí, Dulce Navidad Emprendedora propone dos días para compartir en familia, descubrir regalos originales, acompañar a los emprendedores locales y disfrutar de la magia de las fiestas.",
-    "fecha_creacion": "2026-12-22",
-    "es_actividad": true,
-    "es_garrafa_social": false,
-    "vigente": false,
-    "fecha_actividad": "2026-12-22/2026-12-23",
-    "esActividad": true,
-    "fechaCaducidadActividad": "2026-12-23",
-    "fechasActividad": [
-      "2026-12-22",
-      "2026-12-23"
-    ],
-    "resumen": "Godoy Cruz realiza la segunda edición de Dulce Navidad Emprendedora con feria, música, talleres y la visita de Papá Noel.",
-    "status": "CATEGORIZADO",
-    "orden": 1
   },
   {
     "titulo": "Godoy Cruz suma una nueva obra eléctrica inédita en el país que duplica la capacidad de transporte de energía",
@@ -3170,7 +3150,7 @@
     ],
     "resumen": "Godoy Cruz avanza hacia una ciudad Pet Friendly incorporando la Basílica San Vicente Ferrer y ofreciendo servicios veterinarios gratuitos.",
     "status": "CATEGORIZADO",
-    "orden": 6
+    "orden": 14
   },
   {
     "titulo": "Godoy Cruz marca un precedente: beneficios fiscales inéditos para comercios, industrias y servicios",
@@ -3229,7 +3209,7 @@
     ],
     "resumen": "Godoy Cruz realiza castings y audiciones entre el 22 y el 28 de diciembre para artistas de la Vendimia Departamental.",
     "status": "CATEGORIZADO",
-    "orden": 8
+    "orden": 7
   },
   {
     "titulo": "Inauguró “Animalurgia”, la muestra de esculturas de Pancho Portnoy",
@@ -3250,7 +3230,7 @@
     ],
     "resumen": "Inauguró la muestra de esculturas en metal Animalurgia del artista Pancho Portnoy en Maipú.",
     "status": "CATEGORIZADO",
-    "orden": 26
+    "orden": 21
   },
   {
     "titulo": "Flor de Feria y Despliega: mercado navideño en Planta Uno",
@@ -3293,7 +3273,7 @@
     ],
     "resumen": "La editorial LEO Libros convoca a escritores mendocinos a participar en su Certamen Literario de Poesía 2027 hasta el 19 de marzo.",
     "status": "CATEGORIZADO",
-    "orden": 28
+    "orden": 26
   },
   {
     "titulo": "“Jazz bajo las estrellas”: Lilen Graziosi y Sebastián Kusselman despiden el año en Casa Bohemia",
@@ -3374,7 +3354,7 @@
     ],
     "resumen": "Muestra de esculturas en metal Animalurgia del artista mendocino Jacobo Pancho Portnoy en Vash Espacio Cultural.",
     "status": "CATEGORIZADO",
-    "orden": 27
+    "orden": 22
   },
   {
     "titulo": "La Mendoza que desapareció bajo los escombros revive en la novela póstuma de Nadim Calvin",
@@ -3454,7 +3434,7 @@
     ],
     "resumen": "El Combo Timbero tocará gratis este miércoles en La Cañada Bar, Godoy Cruz, ofreciendo un show de ritmo caribeño.",
     "status": "CATEGORIZADO",
-    "orden": 11
+    "orden": 3
   },
   {
     "titulo": "La Jam de Jazz despedirá su quinto año con una fecha especial en la Ciudad de Mendoza",
@@ -3474,7 +3454,7 @@
     ],
     "resumen": "La Jam de Jazz celebra su quinto año con una edición especial y jam session en Arte Justo Bar Cultural.",
     "status": "CATEGORIZADO",
-    "orden": 16
+    "orden": 8
   },
   {
     "titulo": "Cinco series turcas para maratonear este verano en Netflix, HBO Max y YouTube",
@@ -3549,7 +3529,7 @@
     ],
     "resumen": "Fito Páez anunció un retiro temporal de los escenarios durante 2027 para estudiar música y dirección sinfónica tras sus recitales en Rosario.",
     "status": "CATEGORIZADO",
-    "orden": 10
+    "orden": 2
   },
   {
     "titulo": "WRRN, PPC y Doze abrirán el 2027 en el ciclo Xfavornoise",
@@ -3569,7 +3549,7 @@
     ],
     "resumen": "La escena independiente mendocina abrirá la agenda 2027 el sábado 2 de enero con el ciclo Xfavornoise en Foxy Live Bar.",
     "status": "CATEGORIZADO",
-    "orden": 21
+    "orden": 6
   },
   {
     "titulo": "La invitación, una de las grandes candidatas rumbo al Oscar 2027, desembarcó en el streaming",
@@ -3625,7 +3605,7 @@
     ],
     "resumen": "La Skandalosa Tripulación cerrará el año con un concierto homenaje a Rodrigo Cebo Cara en Luján de Cuyo.",
     "status": "CATEGORIZADO",
-    "orden": 17
+    "orden": 4
   },
   {
     "titulo": "La Mona Jiménez celebró sus 60 años en la música con una fiesta a puro cuarteto",
@@ -3667,7 +3647,7 @@
     ],
     "resumen": "La Skandalosa Tripulación realizará un emotivo concierto homenaje a Rodrigo El Cebo Cara el 26 de diciembre en Luján de Cuyo.",
     "status": "CATEGORIZADO",
-    "orden": 18
+    "orden": 5
   },
   {
     "titulo": "Tini Stoessel y Rodrigo De Paul: la historia de amor que comenzó con rumores, atravesó una separación y hoy celebra su casamiento",
@@ -3726,7 +3706,7 @@
     ],
     "resumen": "Emisión televisiva del quinto Concierto de Navidad solidario de Gabriel Canci en beneficio de la Fundación Grupo América.",
     "status": "CATEGORIZADO",
-    "orden": 13
+    "orden": 15
   },
   {
     "titulo": "El Frank Romero Day convocó a 156.000 personas en 2026 y se consolidó como polo de espectáculos masivos",
@@ -3747,7 +3727,7 @@
     ],
     "resumen": "El Teatro Griego Frank Romero Day albergó diversos espectáculos masivos durante 2026, consolidándose como un polo cultural estratégico en Mendoza.",
     "status": "CATEGORIZADO",
-    "orden": 20
+    "orden": 9
   },
   {
     "titulo": "Un coro ciudadano de 100 vecinos se sumará al concierto de Navidad de la Fundación Pianoforte",
@@ -3908,6 +3888,26 @@
     ],
     "resumen": "La calle Libertad será peatonal el 23 de diciembre para estimular las ventas navideñas y ofrecer espectáculos en vivo.",
     "status": "CATEGORIZADO",
-    "orden": 12
+    "orden": 11
+  },
+  {
+    "titulo": "Dulce Navidad Emprendedora: Papá Noel llega a la plaza con regalos, juegos y sorpresas",
+    "link": "https://www.godoycruz.gob.ar/dulce-navidad-emprendedora-papa-noel-llega-a-la-plaza-con-regalos-juegos-y-sorpresas/",
+    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2024/12/navidad-en-godoy-cruz.jpeg",
+    "contenido": "La segunda edición se realizará el martes 22 y miércoles 23, de 10 a 22, en la Plaza Mayor Tomás Godoy Cruz. Habrá mercado de emprendedores, actividades infantiles, música, cocina navideña y sorteos de bicicletas para quienes realicen compras superiores a $5.000\n\nGodoy Cruz se prepara para celebrar la Navidad con dos jornadas llenas de propuestas para disfrutar en familia. La segunda edición de Dulce Navidad Emprendedora reunirá emprendimientos locales, actividades recreativas, música y gastronomía en la Plaza Mayor Tomás Godoy Cruz.\n\nLa propuesta se desarrollará el martes 22 y miércoles 23 de diciembre, de 10 a 22, en la intersección de Rivadavia y Colón . Durante ambas jornadas, vecinos y visitantes podrán recorrer el Mercado de Emprendedores, disfrutar de un árbol de Navidad gigante y participar de distintas actividades.\n\nUno de los momentos más esperados será la visita de Papá Noel . Los niños podrán acercarse, escribir sus deseos y dejarle sus cartitas. Además, habrá estaciones de juegos y un atractivo sorteo de dos bicicletas.\n\nRegalos originales para celebrar la Navidad\n\nEl Mercado de Emprendedores reunirá a productores de la Economía Social con una amplia variedad de opciones para encontrar regalos diferentes.\n\nLa oferta incluirá indumentaria, accesorios, decoración, juguetes y artesanías . También se podrán descubrir artículos de marroquinería, cestería, cerámica y madera, entre otras creaciones.\n\nCada compra representa una oportunidad para acompañar el trabajo de emprendedores locales y fortalecer proyectos familiares, cooperativos y comunitarios.\n\n¡Comprá y participá por una bicicleta!\n\nLa celebración tendrá un incentivo especial para quienes elijan los productos del mercado. Con cada compra superior a $5.000, los visitantes participarán del sorteo de una bicicleta por día.\n\nDe esta manera, habrá dos bicicletas en juego durante las dos jornadas de Dulce Navidad Emprendedora.\n\nVillancicos para compartir en comunidad\n\nLa música también será parte de la celebración. El martes, a las 19, se presentará el coro Coral de Mi Ciudad, dirigido por el profesor Carlos Sáenz.\n\nLa agrupación cuenta con más de ocho años de trayectoria y está integrada por 35 coreutas adultos mayores. Sus integrantes participan en talleres de canto que se desarrollan en distintos Centros de Jubilados de Godoy Cruz.\n\nEn esta oportunidad, ofrecerán un repertorio de villancicos y canciones festivas para acompañar el encuentro con espíritu navideño .\n\nCocina navideña: una clase para descubrir nuevos sabores\n\nEl martes, a las 20, llegará el momento de la gastronomía con una Master Class de cocina navideña a cargo de un docente gastronómico de UTHGRA.\n\nDurante la actividad se compartirán técnicas y secretos para elaborar galletas y budines salados . Además, algunos de los productos preparados serán sorteados entre los asistentes.\n\nJuegos, cartitas y la visita de Papá Noel\n\nLos más pequeños tendrán un espacio especial durante las dos jornadas. Durante ambas jornadas, de 19.30 a 21.30, funcionarán estaciones con juegos y actividades recreativas.\n\nEn ese mismo horario, Papá Noel llegará a la plaza para recibir a las famil ias. Los chicos podrán escribir sus cartitas y dejarle sus deseos para esta Navidad.\n\nAsí, Dulce Navidad Emprendedora propone dos días para compartir en familia, descubrir regalos originales, acompañar a los emprendedores locales y disfrutar de la magia de las fiestas.",
+    "fecha_creacion": "2026-12-22",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": false,
+    "fecha_actividad": "2026-12-22/2026-12-23",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2026-12-23",
+    "fechasActividad": [
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "resumen": "Godoy Cruz celebra la segunda edición de Dulce Navidad Emprendedora con feria, música, talleres y la visita de Papá Noel.",
+    "status": "CATEGORIZADO",
+    "orden": 10
   }
 ]

@@ -14,10 +14,12 @@ de categorización no cumple sus tipos o formatos, el registro queda como
 
 Cuando hay noticias nuevas categorizadas, una sola llamada de puntuación recibe
 solo título, resumen y fecha próxima de las actividades categorizadas que todavía
-no caducaron. El programa ordena por fecha próxima ascendente y usa el atractivo
-para jóvenes/familias como desempate, de mayor a menor. Las caducadas quedan al
-final y se ordenan entre sí por fecha de caducidad. Si no hay nuevas noticias
-categorizadas, no se llama a IA para puntuar ni se cambia el orden.
+no caducaron. La IA puntúa atractivo de 1 a 100: conciertos y eventos presenciales
+juveniles reciben mayor prioridad; después, propuestas para familias. El programa
+calcula `atractivo × 4 + bonus_fecha` (bonus de 0 a 12 según cercanía), así la
+fecha suma prioridad pero pesa menos que el atractivo. Las caducadas quedan al
+final. Si no hay nuevas noticias categorizadas, no se llama a IA ni se cambia el
+orden.
 
 La categorización y el ordenamiento usan `gemini-3.5-flash-lite` mediante la
 Gemini API de Google. El modelo figura en el nivel gratuito; el proyecto debe ser

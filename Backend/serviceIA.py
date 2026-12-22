@@ -511,8 +511,8 @@ async def interes_noticias_async(noticias):
                 elemento.get("interes") if isinstance(elemento, dict) else None
                 for elemento in puntuaciones
             ]
-            if any(type(valor) is not int or not 1 <= valor <= 5 for valor in valores):
-                raise ValueError("Cada puntuación debe ser un entero entre 1 y 5.")
+            if any(type(valor) is not int or not 1 <= valor <= 100 for valor in valores):
+                raise ValueError("Cada puntuación de atractivo debe ser un entero entre 1 y 100.")
             return valores
         except Exception as error:
             ultimo_error = error

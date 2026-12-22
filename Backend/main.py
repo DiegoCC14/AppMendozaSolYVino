@@ -76,6 +76,20 @@ def fecha_proxima_actividad(registro, fecha_actual):
     return caducidad if caducidad is not None and caducidad >= fecha_actual else None
 
 
+def bonus_cercania_fecha(fecha_proxima, fecha_actual):
+    """Aporta urgencia temporal sin superar el peso de atractivo alto."""
+    dias = (fecha_proxima - fecha_actual).days
+    if dias <= 1:
+        return 12
+    if dias <= 3:
+        return 9
+    if dias <= 7:
+        return 6
+    if dias <= 14:
+        return 3
+    return 0
+
+
 def normalizar_noticia(registro):
     """Añade los campos del nuevo flujo sin quitar ningún campo del JSON actual."""
     if not isinstance(registro, dict):
@@ -163,6 +177,10 @@ def ordenar_registros_finales(registros, fecha_actual, aplicar_orden_ia):
 
     intereses = [0] * len(candidatos)
     if aplicar_orden_ia and candidatos:
+        print(
+                f"[IA][interes] puntuando {len(candidatos)} actividades vigentes; "
+                "atractivo juvenil y presencial tiene mayor peso que fecha."
+        )
         entradas_ia = [
             {
                 **noticia,
@@ -172,19 +190,32 @@ def ordenar_registros_finales(registros, fecha_actual, aplicar_orden_ia):
         ]
         try:
             intereses = serviceIA.interes_noticias(entradas_ia)
+            print("[IA][interes] puntuaciones recibidas; se calcula atractivo × 4 + bonus de fecha.")
         except Exception as error:
             print(
                 f"No se pudo puntuar el atractivo; se conserva el orden por fecha: {error}",
                 file=sys.stderr,
             )
-    candidatos = [
-        (proxima, -intereses[posicion], indice, noticia)
-        for posicion, (proxima, indice, noticia) in enumerate(candidatos)
-    ]
-    candidatos.sort(key=lambda elemento: (elemento[0], elemento[1], elemento[2]))
+    elif aplicar_orden_ia:
+        print("[IA][interes] no hay actividades vigentes candidatas para puntuar.")
+    puntuados = []
+    for posicion, (proxima, indice, noticia) in enumerate(candidatos):
+        bonus_fecha = bonus_cercania_fecha(proxima, fecha_actual)
+        prioridad = intereses[posicion] * 4 + bonus_fecha
+        puntuados.append((prioridad, intereses[posicion], proxima, indice, noticia))
+    puntuados.sort(key=lambda elemento: (-elemento[0], -elemento[1], elemento[2], elemento[3]))
+    if puntuados:
+        print("[orden] prioridad = atractivo × 4 + bonus por cercanía de fecha:")
+        for prioridad, interes, proxima, _, noticia in puntuados[:5]:
+            bonus_fecha = prioridad - interes * 4
+            print(
+                f"[orden] total={prioridad} (atractivo={interes}/100, "
+                f"fecha=+{bonus_fecha}, próxima={proxima.isoformat()}): "
+                f"{obtener_titulo(noticia)[:100]}"
+            )
     caducados.sort(key=lambda elemento: (elemento[0], elemento[1]))
     resultado = (
-        [elemento[3] for elemento in candidatos]
+        [elemento[4] for elemento in puntuados]
         + restantes
         + [elemento[2] for elemento in caducados]
     )
@@ -486,6 +517,7 @@ def ejecutar_flujo():
     relevantes = [registro for registro in procesados if serviceIA.es_relevante(registro)]
     consolidados, agregados, actualizados = sincronizar_data_final(originales, relevantes)
     if nuevas_categorizadas:
+        print("[orden] hay nuevas noticias categorizadas; se inicia la ordenación.")
         fecha_actual = datetime.now(serviceIA.TIMEZONE).date()
         try:
             consolidados = ordenar_registros_finales(
@@ -496,6 +528,8 @@ def ejecutar_flujo():
                 f"No se pudo aplicar el orden; se conservó el orden previo: {error}",
                 file=sys.stderr,
             )
+    else:
+        print("[orden] no hubo noticias nuevas categorizadas; no se reordena.")
 
     for publicado in consolidados:
         if not isinstance(publicado, dict):

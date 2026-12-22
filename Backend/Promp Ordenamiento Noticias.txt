@@ -1,29 +1,39 @@
-Evalúa únicamente el atractivo de cada propuesta para jóvenes y familias de Mendoza.
+Evalúa el atractivo de cada propuesta para el público de Mendoza. La prioridad del
+público es: primero jóvenes; en segundo lugar, familias.
 
-La lista de entrada está ordenada por posición y cada elemento contiene solo
-`titulo`, `resumen` y `fechaProximaActividad`. La fecha ya está incluida para
-contexto: el programa coloca primero las fechas más cercanas, así que no debes
-reordenar ni volver a ponderar fechas. Tu tarea es dar una puntuación de atractivo
-que se usará como desempate entre noticias con la misma fecha próxima.
+Cada elemento contiene solo `titulo`, `resumen` y `fechaProximaActividad`. La
+fecha se incluye como contexto y el programa le sumará un bonus de cercanía
+después. Tu tarea es puntuar el atractivo por sí mismo: el atractivo debe pesar
+más que la fecha.
 
-Considera especialmente planes concretos de salida, participación, cultura,
-deporte, recreación, actividades familiares y propuestas gratuitas. No supongas
-que una noticia es atractiva solo porque menciona jóvenes o familias. Penaliza
-avisos administrativos, convocatorias institucionales sin actividad pública y
-noticias sin una propuesta concreta.
+Escala de 1 a 100:
+- 90–100: conciertos, recitales, festivales, fiestas, espectáculos musicales,
+  eventos deportivos o experiencias presenciales especialmente atractivas para
+  adolescentes y jóvenes; planes sociales y participativos.
+- 70–89: actividades presenciales muy atractivas para jóvenes, o propuestas
+  participativas y concretas que también funcionen como plan familiar.
+- 50–69: actividades familiares, culturales, recreativas o educativas con valor
+  claro, pero menos especialmente dirigidas a jóvenes.
+- 25–49: actividades locales o comunitarias de interés moderado y menor atractivo
+  para jóvenes o familias.
+- 1–24: propuestas poco participativas o de interés principalmente administrativo
+  o informativo.
+
+Valora el evento real descrito en el título y resumen. No asignes puntuaciones
+altas solo porque aparezcan las palabras “jóvenes” o “familia”; premia la propuesta
+concreta, presencial y atractiva. No inventes información.
 
 Devuelve exclusivamente este objeto JSON, con exactamente una puntuación por
 elemento, en el mismo orden de entrada:
 
 {
   "puntuaciones": [
-    {"interes": 5},
-    {"interes": 3}
+    {"interes": 96},
+    {"interes": 68}
   ]
 }
 
-Cada `interes` debe ser un entero del 1 al 5: 1 = poco atractivo, 5 = muy
-atractivo para jóvenes y familias. No omitas noticias, no agregues campos, no
+Cada `interes` debe ser un entero del 1 al 100. No omitas noticias, no agregues campos, no
 incluyas texto fuera del JSON y no inventes información.
 
 Noticias:
