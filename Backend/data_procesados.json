@@ -656,7 +656,7 @@
     ],
     "fechaCaducidadActividad": "2027-02-05",
     "status": "CATEGORIZADO",
-    "orden": 24
+    "orden": 21
   },
   {
     "titulo": "Godoy Cruz acompaña al comercio local con promociones y sorteos en Yrigoyen",
@@ -676,7 +676,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-31",
     "status": "CATEGORIZADO",
-    "orden": 19
+    "orden": 20
   },
   {
     "titulo": "Asesoría legal gratuita en Godoy Cruz: cuándo y dónde atiende el Móvil Judicial",
@@ -1238,7 +1238,7 @@
     ],
     "fechaCaducidadActividad": "2027-03-31",
     "status": "CATEGORIZADO",
-    "orden": 12
+    "orden": 10
   },
   {
     "titulo": "Gobierno Capacitaciones gratuitas en primeros auxilios para fortalecer la respuesta comunitaria ante emergencias La Ciudad de Mendoza invita a vecinos, vecinas y organizaciones sociales a participar de los encuentros formativos que se dictarán el jueves 10 y viernes 11 de diciembre. La actividad es en el Gimnasio Municipal Nº 3, sin costo y requiere inscripción previa. diciembre 3, 2026",
@@ -2623,7 +2623,7 @@
     ],
     "fechaCaducidadActividad": "2027-02-14",
     "status": "CATEGORIZADO",
-    "orden": 20
+    "orden": 22
   },
   {
     "titulo": "Beertruck solidario: la Fiesta de la Cerveza vuelve a colaborar con el Banco de Alimentos",
@@ -2714,7 +2714,7 @@
     ],
     "resumen": "La Feria del Regalo se realiza en el Parque Central con 150 emprendedores locales hasta el 23 de diciembre.",
     "status": "CATEGORIZADO",
-    "orden": 17
+    "orden": 12
   },
   {
     "titulo": "Personas Mayores Convocan a candidatas para la elección de la Reina Departamental de las Personas Mayores 2027 Las inscripciones abrirán el 28 de diciembre y se extenderán hasta el 13 de enero de 2027. Asociaciones, centros de jubilados y clubes de día con sede en la Ciudad de Mendoza podrán postular gratuitamente a sus representantes. diciembre 21, 2026",
@@ -2733,7 +2733,7 @@
     ],
     "resumen": "Convocatoria a candidatas para la elección de la Reina Departamental de las Personas Mayores 2027 en la Ciudad de Mendoza.",
     "status": "CATEGORIZADO",
-    "orden": 28
+    "orden": 27
   },
   {
     "titulo": "Destacada Ojos en Alerta: dos personas fueron detenidas en el Parque Central por vender pirotecnia El procedimiento se inició a partir de la denuncia de un vecino, que advirtió la comercialización de estos productos y alertó al sistema de prevención y seguridad ciudadana. diciembre 21, 2026",
@@ -2912,7 +2912,7 @@
     ],
     "resumen": "Inauguración del IV Salón Expositivo José Scacco en Salas de Arte Libertad, con obras de artistas mendocinos y entrada gratuita hasta el 31 de enero.",
     "status": "CATEGORIZADO",
-    "orden": 18
+    "orden": 16
   },
   {
     "titulo": "Guaymallén realizó más de 35 mil prestaciones veterinarias gratuitas durante 2026",
@@ -2995,7 +2995,7 @@
     ],
     "resumen": "La Municipalidad de Guaymallén detalla cómo completar la inscripción y presentar documentación para las Escuelas de Verano 2026-2027.",
     "status": "CATEGORIZADO",
-    "orden": 23
+    "orden": 19
   },
   {
     "titulo": "Cornejo y Calvente inauguraron la segunda etapa de la renovación integral de calle Mitre",
@@ -3014,7 +3014,7 @@
     ],
     "resumen": "El Gobernador Alfredo Cornejo y el intendente Marcos Calvente inauguraron la segunda etapa de la renovación de la calle Mitre en Guaymallén.",
     "status": "CATEGORIZADO",
-    "orden": 25
+    "orden": 28
   },
   {
     "titulo": "“De la bodega a tu restó” cerró el año con una noche especial, dedicada al vermut",
@@ -3033,7 +3033,7 @@
     ],
     "resumen": "El ciclo “De la bodega a tu restó” cerró su temporada 2026 con una velada dedicada al vermut en Guaymallén.",
     "status": "CATEGORIZADO",
-    "orden": 13
+    "orden": 15
   },
   {
     "titulo": "Navidad con los adultos mayores: Godoy Cruz entrega más de 3.000 presentes navideños",
@@ -3054,7 +3054,7 @@
     ],
     "resumen": "La Municipalidad de Godoy Cruz entrega más de 3.000 presentes navideños a 25 Centros de Jubilados del departamento.",
     "status": "CATEGORIZADO",
-    "orden": 27
+    "orden": 25
   },
   {
     "titulo": "Servicios en Godoy Cruz para las Fiestas: recolección, estacionamiento y guardias",
@@ -3097,7 +3097,7 @@
     ],
     "resumen": "Godoy Cruz desarrolla programas de acompañamiento a crianzas e infancias en calma para fortalecer vínculos familiares y bienestar emocional.",
     "status": "CATEGORIZADO",
-    "orden": 16
+    "orden": 11
   },
   {
     "titulo": "Seis décadas de cultura: Godoy Cruz celebró el aniversario de su Biblioteca Manuel Belgrano",
@@ -3150,7 +3150,7 @@
     ],
     "resumen": "Godoy Cruz avanza hacia una ciudad Pet Friendly incorporando la Basílica San Vicente Ferrer y ofreciendo servicios veterinarios gratuitos.",
     "status": "CATEGORIZADO",
-    "orden": 14
+    "orden": 18
   },
   {
     "titulo": "Godoy Cruz marca un precedente: beneficios fiscales inéditos para comercios, industrias y servicios",
@@ -3209,7 +3209,7 @@
     ],
     "resumen": "Godoy Cruz realiza castings y audiciones entre el 22 y el 28 de diciembre para artistas de la Vendimia Departamental.",
     "status": "CATEGORIZADO",
-    "orden": 7
+    "orden": 14
   },
   {
     "titulo": "Inauguró “Animalurgia”, la muestra de esculturas de Pancho Portnoy",
@@ -3230,7 +3230,7 @@
     ],
     "resumen": "Inauguró la muestra de esculturas en metal Animalurgia del artista Pancho Portnoy en Maipú.",
     "status": "CATEGORIZADO",
-    "orden": 21
+    "orden": 23
   },
   {
     "titulo": "Flor de Feria y Despliega: mercado navideño en Planta Uno",
@@ -3354,7 +3354,7 @@
     ],
     "resumen": "Muestra de esculturas en metal Animalurgia del artista mendocino Jacobo Pancho Portnoy en Vash Espacio Cultural.",
     "status": "CATEGORIZADO",
-    "orden": 22
+    "orden": 24
   },
   {
     "titulo": "La Mendoza que desapareció bajo los escombros revive en la novela póstuma de Nadim Calvin",
@@ -3434,7 +3434,7 @@
     ],
     "resumen": "El Combo Timbero tocará gratis este miércoles en La Cañada Bar, Godoy Cruz, ofreciendo un show de ritmo caribeño.",
     "status": "CATEGORIZADO",
-    "orden": 3
+    "orden": 4
   },
   {
     "titulo": "La Jam de Jazz despedirá su quinto año con una fecha especial en la Ciudad de Mendoza",
@@ -3454,7 +3454,7 @@
     ],
     "resumen": "La Jam de Jazz celebra su quinto año con una edición especial y jam session en Arte Justo Bar Cultural.",
     "status": "CATEGORIZADO",
-    "orden": 8
+    "orden": 6
   },
   {
     "titulo": "Cinco series turcas para maratonear este verano en Netflix, HBO Max y YouTube",
@@ -3510,7 +3510,7 @@
     ],
     "resumen": "La escena independiente mendocina abrirá la agenda 2027 el sábado 2 de enero con el ciclo Xfavornoise en Foxy Live Bar.",
     "status": "CATEGORIZADO",
-    "orden": 6
+    "orden": 5
   },
   {
     "titulo": "La invitación, una de las grandes candidatas rumbo al Oscar 2027, desembarcó en el streaming",
@@ -3566,7 +3566,7 @@
     ],
     "resumen": "La Skandalosa Tripulación cerrará el año con un concierto homenaje a Rodrigo Cebo Cara en Luján de Cuyo.",
     "status": "CATEGORIZADO",
-    "orden": 4
+    "orden": 2
   },
   {
     "titulo": "La Mona Jiménez celebró sus 60 años en la música con una fiesta a puro cuarteto",
@@ -3608,7 +3608,7 @@
     ],
     "resumen": "La Skandalosa Tripulación realizará un emotivo concierto homenaje a Rodrigo El Cebo Cara el 26 de diciembre en Luján de Cuyo.",
     "status": "CATEGORIZADO",
-    "orden": 5
+    "orden": 3
   },
   {
     "titulo": "Tini Stoessel y Rodrigo De Paul: la historia de amor que comenzó con rumores, atravesó una separación y hoy celebra su casamiento",
@@ -3667,7 +3667,7 @@
     ],
     "resumen": "Emisión televisiva del quinto Concierto de Navidad solidario de Gabriel Canci en beneficio de la Fundación Grupo América.",
     "status": "CATEGORIZADO",
-    "orden": 15
+    "orden": 17
   },
   {
     "titulo": "El Frank Romero Day convocó a 156.000 personas en 2026 y se consolidó como polo de espectáculos masivos",
@@ -3688,7 +3688,7 @@
     ],
     "resumen": "El Teatro Griego Frank Romero Day albergó diversos espectáculos masivos durante 2026, consolidándose como un polo cultural estratégico en Mendoza.",
     "status": "CATEGORIZADO",
-    "orden": 9
+    "orden": 13
   },
   {
     "titulo": "Un coro ciudadano de 100 vecinos se sumará al concierto de Navidad de la Fundación Pianoforte",
@@ -3849,7 +3849,7 @@
     ],
     "resumen": "La calle Libertad será peatonal el 23 de diciembre para estimular las ventas navideñas y ofrecer espectáculos en vivo.",
     "status": "CATEGORIZADO",
-    "orden": 11
+    "orden": 9
   },
   {
     "titulo": "Dulce Navidad Emprendedora: Papá Noel llega a la plaza con regalos, juegos y sorpresas",
@@ -3869,6 +3869,45 @@
     ],
     "resumen": "Godoy Cruz celebra la segunda edición de Dulce Navidad Emprendedora con feria, música, talleres y la visita de Papá Noel.",
     "status": "CATEGORIZADO",
-    "orden": 10
+    "orden": 7
+  },
+  {
+    "titulo": "Casiana Torres y Martín Castro despedirán el año en vivo en Luján de Cuyo",
+    "link": "https://www.diariomendoza.com.ar/entretenimiento/casiana-torres-martin-castro-despediran-ano-vivo-lujan-cuyo-n190470",
+    "imagen": "https://statics.diariomendoza.com.ar/2026/12/6b29c2aeabaa0.jpg",
+    "contenido": "El espacio Surcos entre Aromas y Sabores , ubicado en Paseo Funes (Ruta 60 y Terrada, Luján de Cuyo ), despedirá el año con un concierto en vivo de Casiana Torres y Martín Castro . La propuesta reunirá a dos referentes de la música popular argentina en un formato íntimo que pondrá el acento en el folclore y el repertorio cuyano.\n\nCasiana Torres es cantora, investigadora y docente, y llega a esta presentación tras recibir una nominación en la categoría Mejor Disco de Folclore en los Premios Gardel 2025 por su álbum Soy Milonga, Romance de la Llanura . Su trabajo se caracteriza por una voz y un estilo personal ligados al rescate y la reinterpretación del cancionero tradicional.\n\nLa acompañará en la guitarra Martín Nazareno Castro Terraza , compositor, arreglista, investigador y docente estrechamente vinculado a la música cuyana y al folclore, quien además se desempeña como director de la orquesta de la Universidad Nacional de las Artes (UNA). Para asistir al espectáculo, las reservas de lugares se gestionan a través del número 2616225068 .",
+    "fecha_publicacion": "2026-12-21T21:22:00-03:00",
+    "fecha_creacion": "2026-12-22",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": null,
+    "esActividad": true,
+    "fechaCaducidadActividad": null,
+    "fechasActividad": [],
+    "resumen": "Casiana Torres y Martín Castro ofrecerán un concierto de folclore y repertorio cuyano para despedir el año en Luján de Cuyo.",
+    "status": "CATEGORIZADO",
+    "orden": 34
+  },
+  {
+    "titulo": "“Voy a dejar de tocar”: la inesperada decisión de Fito Páez en pleno recital en Rosario",
+    "link": "https://www.diariomendoza.com.ar/entretenimiento/voy-dejar-tocar-inesperada-decision-fito-paez-pleno-recital-rosario-n190335",
+    "imagen": "https://statics.diariomendoza.com.ar/2025/03/67e6346bd1d58.jpg",
+    "contenido": "Durante su presentación en el Anfiteatro Municipal Humberto de Nito , en Rosario, Fito Páez sorprendió a los asistentes al anunciar que se retirará temporalmente de los escenarios durante 2027 . El músico explicó que utilizará ese período para dedicarse a estudiar música , componer para orquestas y formarse en dirección sinfónica. \"Me parece que la música es un terreno todavía misterioso para cualquiera de nosotros. Entonces estudiarla, poder dirigir orquestas y componer para ellas me parece algo que no hice y no quiero morir sin dejar una obra hecha en ese terreno\", expresó ante el público.\n\nAnte la reacción inmediata de los espectadores, el rosarino aclaró entre risas que la pausa no será absoluta, ya que sostendrá tres compromisos previamente agendados para abril de 2027 , aunque no precisó en qué ciudades ni salas se realizarán. Asimismo, dejó abierta la expectativa respecto a su vuelta a la actividad en vivo: \"En 2028 no puedo decir nada, pero voy a venir con todo\", adelantó en medio de una ovación.\n\nEl anuncio se produjo al inicio de una serie de tres recitales programados en el Parque Urquiza de su ciudad natal. Las dos funciones restantes se llevarán a cabo este domingo 20 y el martes 22 de diciembre , fecha que reemplaza al show originalmente reprogramado a causa de las tormentas.",
+    "fecha_publicacion": "2026-12-20T21:19:00-03:00",
+    "fecha_creacion": "2026-12-22",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2026-12-20/2026-12-22",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2026-12-22",
+    "fechasActividad": [
+      "2026-12-20",
+      "2026-12-22"
+    ],
+    "resumen": "Fito Páez anunció en Rosario una pausa temporal en sus recitales durante 2027 para dedicarse a estudiar y componer música sinfónica.",
+    "status": "CATEGORIZADO",
+    "orden": 8
   }
 ]
