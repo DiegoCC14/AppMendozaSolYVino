@@ -27,6 +27,9 @@ PROMPT_FILE = Path(__file__).resolve().parent / "Promp Filtro Noticias.txt"
 PROMPT_CATEGORIZACION_FILE = (
     Path(__file__).resolve().parent / "Promp Categorizacion Noticias.txt"
 )
+PROMPT_ORDENAMIENTO_FILE = (
+    Path(__file__).resolve().parent / "Promp Ordenamiento Noticias.txt"
+)
 CONFIG_FILE = Path(__file__).resolve().parent / "config.json"
 CAMPOS_CLASIFICACION = (
     "es_actividad",
@@ -439,76 +442,98 @@ def categorizar_noticia(registro):
     return asyncio.run(categorizar_noticia_async(registro))
 
 
-def construir_prompt_orden(noticias):
-    """El ordenamiento recibe exclusivamente título y resumen."""
+async def ordenar_noticias_async(noticias):
+    """Ordena cronol?gicamente y desempata con la puntuaci?n de atractivo."""
+    if not noticias:
+        return []
+    intereses = await interes_noticias_async(noticias)
+    fechas = []
+    for noticia in noticias:
+        valor = noticia.get("fechaProximaActividad")
+        try:
+            fechas.append(datetime.strptime(valor, "%Y-%m-%d").date())
+        except (TypeError, ValueError):
+            fechas.append(datetime.max.date())
+    posiciones = sorted(
+        range(len(noticias)),
+        key=lambda indice: (fechas[indice], -intereses[indice], indice),
+    )
+    ordenes = [0] * len(noticias)
+    for orden, indice in enumerate(posiciones, start=1):
+        ordenes[indice] = orden
+    return ordenes
+
+
+def ordenar_noticias(noticias):
+    """Interfaz s?ncrona compatible con el orden cronol?gico + atractivo."""
+    return asyncio.run(ordenar_noticias_async(noticias))
+
+
+def construir_prompt_interes(noticias):
+    """Carga el prompt de puntuación y prepara solo título, resumen y fecha."""
+    plantilla = PROMPT_ORDENAMIENTO_FILE.read_text(encoding="utf-8")
+    if "{{NOTICIAS_JSON}}" not in plantilla:
+        raise ValueError(
+            f"{PROMPT_ORDENAMIENTO_FILE.name} no contiene el marcador requerido."
+        )
     payload = [
-        {"titulo": noticia.get("titulo", ""), "resumen": noticia.get("resumen", "")}
+        {
+            "titulo": noticia.get("titulo", ""),
+            "resumen": noticia.get("resumen", ""),
+            "fechaProximaActividad": noticia.get("fechaProximaActividad", ""),
+        }
         for noticia in noticias
     ]
-    return f"""Ordena las noticias de mayor a menor prioridad para lectores de Mendoza.
-Devuelve exclusivamente un objeto JSON con la clave `ordenes`, cuyo valor es una
-lista con un objeto por noticia y en el mismo orden de entrada. Cada objeto tiene
-solo `orden`, un entero único desde 1 (mayor prioridad) hasta {len(payload)}. No
-omitas ni combines noticias.
-
-Noticias:
-{json.dumps(payload, ensure_ascii=False)}"""
+    return plantilla.replace(
+        "{{NOTICIAS_JSON}}", json.dumps(payload, ensure_ascii=False)
+    )
 
 
-async def ordenar_noticias_async(noticias):
-    """Ordena todas las noticias vigentes con una única llamada de IA."""
+async def interes_noticias_async(noticias):
+    """Puntúa el atractivo para jóvenes/familias; no ordena por fecha."""
     if not noticias:
         return []
     cliente = obtener_cliente()
     reintentos = cargar_reintentos()
     ultimo_error = None
+    prompt = construir_prompt_interes(noticias)
     for intento in range(1, reintentos + 2):
         try:
             await esperar_turno_api()
             texto = await asyncio.to_thread(
-                _solicitar_completions,
-                cliente,
-                construir_prompt_orden(noticias),
-                True,
+                _solicitar_completions, cliente, prompt, True
             )
             respuesta = extraer_objeto_json(texto)
-            if not isinstance(respuesta, dict) or not isinstance(
-                respuesta.get("ordenes"), list
-            ):
-                raise ValueError("La IA debe devolver un objeto con la lista 'ordenes'.")
-            ordenes_respuesta = respuesta["ordenes"]
-            if len(ordenes_respuesta) != len(noticias):
-                raise ValueError("La IA devolvió una cantidad distinta de órdenes.")
-            ordenes = [
-                elemento.get("orden") if isinstance(elemento, dict) else None
-                for elemento in ordenes_respuesta
+            puntuaciones = respuesta.get("puntuaciones")
+            if not isinstance(puntuaciones, list) or len(puntuaciones) != len(noticias):
+                raise ValueError("La IA devolvió una cantidad incorrecta de puntuaciones.")
+            valores = [
+                elemento.get("interes") if isinstance(elemento, dict) else None
+                for elemento in puntuaciones
             ]
-            if (
-                any(type(orden) is not int for orden in ordenes)
-                or len(set(ordenes)) != len(ordenes)
-                or set(ordenes) != set(range(1, len(noticias) + 1))
-            ):
-                raise ValueError("La IA debe devolver órdenes enteros y únicos.")
-            return ordenes
+            if any(type(valor) is not int or not 1 <= valor <= 5 for valor in valores):
+                raise ValueError("Cada puntuación debe ser un entero entre 1 y 5.")
+            return valores
         except Exception as error:
             ultimo_error = error
             print(
-                f"[IA][orden] intento {intento}/{reintentos + 1}: "
+                f"[IA][interes] intento {intento}/{reintentos + 1}: "
                 f"{_limpiar_mensaje_error(error)}",
                 file=sys.stderr,
             )
             if intento < reintentos + 1:
                 espera = _espera_reintento(error, intento)
-                print(f"[IA][orden] próximo intento en {espera:.0f}s.", file=sys.stderr)
+                print(f"[IA][interes] próximo intento en {espera:.0f}s.", file=sys.stderr)
                 await asyncio.sleep(espera)
     raise RuntimeError(
-        f"No se pudieron ordenar las noticias: {_limpiar_mensaje_error(ultimo_error)}"
+        "No se pudieron puntuar las noticias: "
+        f"{_limpiar_mensaje_error(ultimo_error or 'error desconocido')}"
     )
 
 
-def ordenar_noticias(noticias):
-    """Interfaz síncrona de una sola llamada de ordenamiento."""
-    return asyncio.run(ordenar_noticias_async(noticias))
+def interes_noticias(noticias):
+    """Interfaz síncrona de una sola llamada lógica para puntuar atractivos."""
+    return asyncio.run(interes_noticias_async(noticias))
 
 
 def _solicitar_completions(api_token, prompt, json_output=False):

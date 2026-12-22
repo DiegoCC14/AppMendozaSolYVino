@@ -63,6 +63,19 @@ def fecha_caducidad(registro):
     return date.fromisoformat(max(fechas)) if fechas else None
 
 
+def fecha_proxima_actividad(registro, fecha_actual):
+    """Devuelve la fecha futura más próxima de esta actividad."""
+    fechas = [
+        date.fromisoformat(valor)
+        for valor in fechas_de_actividad(registro)
+        if date.fromisoformat(valor) >= fecha_actual
+    ]
+    if fechas:
+        return min(fechas)
+    caducidad = fecha_caducidad(registro)
+    return caducidad if caducidad is not None and caducidad >= fecha_actual else None
+
+
 def normalizar_noticia(registro):
     """Añade los campos del nuevo flujo sin quitar ningún campo del JSON actual."""
     if not isinstance(registro, dict):
@@ -126,7 +139,7 @@ def noticia_sin_categorizar(registro):
 
 
 def ordenar_registros_finales(registros, fecha_actual, aplicar_orden_ia):
-    """Promueve el orden IA vigente y mueve/sortea caducadas al final."""
+    """Fecha próxima primero; atractivo para jóvenes/familias desempata."""
     normalizados = [normalizar_noticia(registro) for registro in registros]
     candidatos = []
     caducados = []
@@ -139,21 +152,42 @@ def ordenar_registros_finales(registros, fecha_actual, aplicar_orden_ia):
             isinstance(noticia, dict)
             and noticia.get("status") == serviceIA.STATUS_CATEGORIZADO
             and noticia.get("esActividad") is True
-            and caducidad is not None
         ):
-            candidatos.append(noticia)
+            proxima = fecha_proxima_actividad(noticia, fecha_actual)
+            if caducidad is not None and proxima is not None:
+                candidatos.append((proxima, indice, noticia))
+            else:
+                restantes.append(noticia)
         else:
             restantes.append(noticia)
 
+    intereses = [0] * len(candidatos)
     if aplicar_orden_ia and candidatos:
-        ordenes = serviceIA.ordenar_noticias(candidatos)
-        for noticia, orden in zip(candidatos, ordenes):
-            noticia["orden"] = orden
-        candidatos.sort(key=lambda noticia: noticia["orden"])
-    else:
-        candidatos.sort(key=lambda noticia: noticia.get("orden", 10**9))
+        entradas_ia = [
+            {
+                **noticia,
+                "fechaProximaActividad": proxima.isoformat(),
+            }
+            for proxima, _, noticia in candidatos
+        ]
+        try:
+            intereses = serviceIA.interes_noticias(entradas_ia)
+        except Exception as error:
+            print(
+                f"No se pudo puntuar el atractivo; se conserva el orden por fecha: {error}",
+                file=sys.stderr,
+            )
+    candidatos = [
+        (proxima, -intereses[posicion], indice, noticia)
+        for posicion, (proxima, indice, noticia) in enumerate(candidatos)
+    ]
+    candidatos.sort(key=lambda elemento: (elemento[0], elemento[1], elemento[2]))
     caducados.sort(key=lambda elemento: (elemento[0], elemento[1]))
-    resultado = candidatos + restantes + [elemento[2] for elemento in caducados]
+    resultado = (
+        [elemento[3] for elemento in candidatos]
+        + restantes
+        + [elemento[2] for elemento in caducados]
+    )
     for orden, noticia in enumerate(resultado, start=1):
         if isinstance(noticia, dict):
             noticia["orden"] = orden
@@ -402,16 +436,23 @@ def ejecutar_flujo():
         if isinstance(registro, dict)
         and registro.get("status") == serviceIA.STATUS_SIN_CATEGORIZAR
     ]
-    pendientes.extend(acumulado[len(conocidos):])
+    nuevas_desde_scrapers = acumulado[len(conocidos):]
+    identidades_nuevas = set()
+    for registro in nuevas_desde_scrapers:
+        identidades_nuevas.update(claves_identidad(registro))
+    pendientes.extend(nuevas_desde_scrapers)
     pendientes, _ = combinar_registros([], pendientes)
 
     clasificados_nuevos = []
+    nuevas_categorizadas = False
     sin_categorizar_nuevos = []
     errores_ia = 0
     for registro in pendientes:
         try:
             categoria = serviceIA.categorizar_noticia(registro)
             clasificados_nuevos.append({**registro, **categoria})
+            if not claves_identidad(registro).isdisjoint(identidades_nuevas):
+                nuevas_categorizadas = True
             print(f"Categorizada individualmente: {obtener_titulo(registro)[:100]}")
         except Exception as error:
             errores_ia += 1
@@ -444,15 +485,17 @@ def ejecutar_flujo():
     # El archivo de control conserva toda categor?a, incluso noticias no relevantes.
     relevantes = [registro for registro in procesados if serviceIA.es_relevante(registro)]
     consolidados, agregados, actualizados = sincronizar_data_final(originales, relevantes)
-    fecha_actual = datetime.now(serviceIA.TIMEZONE).date()
-    try:
-        consolidados = ordenar_registros_finales(
-            consolidados, fecha_actual, aplicar_orden_ia=bool(clasificados_nuevos)
-        )
-    except Exception as error:
-        # Un fallo al ordenar no impide guardar las categorías ni reubicar caducadas.
-        print(f"No se pudo aplicar el orden IA: {error}", file=sys.stderr)
-        consolidados = ordenar_registros_finales(consolidados, fecha_actual, False)
+    if nuevas_categorizadas:
+        fecha_actual = datetime.now(serviceIA.TIMEZONE).date()
+        try:
+            consolidados = ordenar_registros_finales(
+                consolidados, fecha_actual, aplicar_orden_ia=True
+            )
+        except Exception as error:
+            print(
+                f"No se pudo aplicar el orden; se conservó el orden previo: {error}",
+                file=sys.stderr,
+            )
 
     for publicado in consolidados:
         if not isinstance(publicado, dict):

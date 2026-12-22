@@ -2,20 +2,22 @@
 
 ## Flujo de noticias
 
-El proceso se inicia desde `main.py`. Primero reubica al final las noticias
-caducadas según `fechaCaducidadActividad`; luego ejecuta los scrapers existentes
-y categoriza cada noticia nueva en una llamada individual a IA. Las noticias
+El proceso se inicia desde `main.py`: ejecuta los scrapers existentes y categoriza
+cada noticia nueva en una llamada individual a IA. Las noticias
 categorizadas se archivan en `data_procesados.json` con sus datos originales y
 los campos de categoría (`esActividad`, `fechaCaducidadActividad`,
 `fechasActividad`, `resumen`, `status` y `orden`, además de los campos heredados).
-El contrato de salida individual está definido en `Promp Categorizacion Noticias.txt`;
-si una respuesta no cumple sus tipos o formatos, el registro queda como
+El contrato de categorización está definido en `Promp Categorizacion Noticias.txt`
+y el contrato de puntuación en `Promp Ordenamiento Noticias.txt`. Si una respuesta
+de categorización no cumple sus tipos o formatos, el registro queda como
 `SIN_CATEGORIZAR` para volver a intentarse en una ejecución posterior.
 
-Cuando hay noticias nuevas categorizadas, una sola llamada de ordenamiento recibe
-solo el título y el resumen de las actividades categorizadas que todavía no
-caducaron. Las relevantes se consolidan en `data.json`; las caducadas quedan al
-final y se ordenan entre sí por su fecha de caducidad.
+Cuando hay noticias nuevas categorizadas, una sola llamada de puntuación recibe
+solo título, resumen y fecha próxima de las actividades categorizadas que todavía
+no caducaron. El programa ordena por fecha próxima ascendente y usa el atractivo
+para jóvenes/familias como desempate, de mayor a menor. Las caducadas quedan al
+final y se ordenan entre sí por fecha de caducidad. Si no hay nuevas noticias
+categorizadas, no se llama a IA para puntuar ni se cambia el orden.
 
 La categorización y el ordenamiento usan `gemini-3.5-flash-lite` mediante la
 Gemini API de Google. El modelo figura en el nivel gratuito; el proyecto debe ser

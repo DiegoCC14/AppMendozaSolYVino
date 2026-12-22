@@ -3046,7 +3046,10 @@
     "fecha_actividad": "2026-12-22/2027-01-31",
     "esActividad": true,
     "fechaCaducidadActividad": "2027-01-31",
-    "fechasActividad": [],
+    "fechasActividad": [
+      "2026-12-22",
+      "2027-01-31"
+    ],
     "resumen": "Inauguración del IV Salón Expositivo José Scacco en Salas de Arte Libertad, con obras de artistas mendocinos y entrada gratuita hasta el 31 de enero.",
     "status": "CATEGORIZADO",
     "orden": 11
@@ -3381,7 +3384,10 @@
     "fecha_actividad": "2026-12-17/2027-02-17",
     "esActividad": true,
     "fechaCaducidadActividad": "2027-02-17",
-    "fechasActividad": [],
+    "fechasActividad": [
+      "2026-12-17",
+      "2027-02-17"
+    ],
     "resumen": "Inauguró la muestra de esculturas en metal Animalurgia del artista Pancho Portnoy en Maipú.",
     "status": "CATEGORIZADO",
     "orden": 20
@@ -3422,7 +3428,8 @@
     "esActividad": true,
     "fechaCaducidadActividad": "2027-03-19",
     "fechasActividad": [
-      "2027-03-19"
+      "2027-03-19",
+      "2026-12-18"
     ],
     "resumen": "La editorial LEO Libros convoca a escritores mendocinos a participar en su Certamen Literario de Poesía 2027 hasta el 19 de marzo.",
     "status": "CATEGORIZADO",
@@ -3501,7 +3508,10 @@
     "fecha_actividad": "2026-12-17/2027-02-17",
     "esActividad": true,
     "fechaCaducidadActividad": "2027-02-17",
-    "fechasActividad": [],
+    "fechasActividad": [
+      "2026-12-17",
+      "2027-02-17"
+    ],
     "resumen": "Muestra de esculturas en metal Animalurgia del artista mendocino Jacobo Pancho Portnoy en Vash Espacio Cultural.",
     "status": "CATEGORIZADO",
     "orden": 22

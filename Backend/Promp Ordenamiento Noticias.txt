@@ -1,0 +1,30 @@
+Evalúa únicamente el atractivo de cada propuesta para jóvenes y familias de Mendoza.
+
+La lista de entrada está ordenada por posición y cada elemento contiene solo
+`titulo`, `resumen` y `fechaProximaActividad`. La fecha ya está incluida para
+contexto: el programa coloca primero las fechas más cercanas, así que no debes
+reordenar ni volver a ponderar fechas. Tu tarea es dar una puntuación de atractivo
+que se usará como desempate entre noticias con la misma fecha próxima.
+
+Considera especialmente planes concretos de salida, participación, cultura,
+deporte, recreación, actividades familiares y propuestas gratuitas. No supongas
+que una noticia es atractiva solo porque menciona jóvenes o familias. Penaliza
+avisos administrativos, convocatorias institucionales sin actividad pública y
+noticias sin una propuesta concreta.
+
+Devuelve exclusivamente este objeto JSON, con exactamente una puntuación por
+elemento, en el mismo orden de entrada:
+
+{
+  "puntuaciones": [
+    {"interes": 5},
+    {"interes": 3}
+  ]
+}
+
+Cada `interes` debe ser un entero del 1 al 5: 1 = poco atractivo, 5 = muy
+atractivo para jóvenes y familias. No omitas noticias, no agregues campos, no
+incluyas texto fuera del JSON y no inventes información.
+
+Noticias:
+{{NOTICIAS_JSON}}
