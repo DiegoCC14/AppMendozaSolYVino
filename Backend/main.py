@@ -4,8 +4,10 @@ from __future__ import annotations
 
 import json
 import importlib
+import re
 import sys
 import tempfile
+from datetime import date, datetime
 from pathlib import Path
 
 import serviceIA
@@ -27,6 +29,135 @@ SOURCES = (
 )
 
 JSON_LIST_KEYS = ("noticias", "data", "items", "results")
+
+
+def fechas_de_actividad(registro):
+    """Lee fechas ISO sin inferir fechas que no estén en los datos."""
+    valores = registro.get("fechasActividad")
+    if not isinstance(valores, list):
+        valores = []
+    legado = registro.get("fecha_actividad")
+    if isinstance(legado, str):
+        valores = [*valores, *re.findall(r"\b\d{4}-\d{2}-\d{2}\b", legado)]
+    fechas = []
+    for valor in valores:
+        if not isinstance(valor, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", valor):
+            continue
+        try:
+            datetime.strptime(valor, "%Y-%m-%d")
+        except ValueError:
+            continue
+        if valor not in fechas:
+            fechas.append(valor)
+    return fechas
+
+
+def fecha_caducidad(registro):
+    valor = registro.get("fechaCaducidadActividad")
+    if isinstance(valor, str):
+        try:
+            return date.fromisoformat(valor)
+        except ValueError:
+            pass
+    fechas = fechas_de_actividad(registro)
+    return date.fromisoformat(max(fechas)) if fechas else None
+
+
+def normalizar_noticia(registro):
+    """Añade los campos del nuevo flujo sin quitar ningún campo del JSON actual."""
+    if not isinstance(registro, dict):
+        return registro
+    resultado = dict(registro)
+    if "esActividad" not in resultado and type(resultado.get("es_actividad")) is bool:
+        resultado["esActividad"] = resultado["es_actividad"]
+    if type(resultado.get("es_actividad")) is bool:
+        resultado["esActividad"] = resultado["es_actividad"]
+    if type(resultado.get("esActividad")) is not bool:
+        resultado["esActividad"] = False
+    if type(resultado.get("es_actividad")) is not bool:
+        resultado["es_actividad"] = resultado["esActividad"]
+    if type(resultado.get("es_garrafa_social")) is not bool:
+        resultado["es_garrafa_social"] = False
+    if resultado.get("vigente") is not True and resultado.get("vigente") is not False:
+        resultado["vigente"] = None
+    if resultado.get("fecha_actividad") is not None and not isinstance(
+        resultado.get("fecha_actividad"), str
+    ):
+        resultado["fecha_actividad"] = None
+    if not isinstance(resultado.get("titulo"), str):
+        resultado["titulo"] = obtener_titulo(resultado)
+    resultado["fechasActividad"] = fechas_de_actividad(resultado)
+    caducidad = fecha_caducidad(resultado)
+    if caducidad is not None:
+        resultado["fechaCaducidadActividad"] = caducidad.isoformat()
+    else:
+        resultado["fechaCaducidadActividad"] = None
+    if resultado.get("status") not in (
+        serviceIA.STATUS_SIN_CATEGORIZAR,
+        serviceIA.STATUS_CATEGORIZADO,
+    ):
+        resultado["status"] = (
+            serviceIA.STATUS_CATEGORIZADO
+            if serviceIA.tiene_atributos_ia(resultado)
+            else serviceIA.STATUS_SIN_CATEGORIZAR
+        )
+    if type(resultado.get("orden")) is not int:
+        resultado["orden"] = 0
+    if not isinstance(resultado.get("resumen"), str):
+        resultado["resumen"] = ""
+    return resultado
+
+
+def noticia_sin_categorizar(registro):
+    """Conserva la entrada y usa defaults tipados hasta una categorización válida."""
+    resultado = dict(registro) if isinstance(registro, dict) else {}
+    resultado["titulo"] = obtener_titulo(resultado)
+    resultado["es_actividad"] = False
+    resultado["es_garrafa_social"] = False
+    resultado["vigente"] = None
+    resultado["fecha_actividad"] = None
+    resultado["esActividad"] = False
+    resultado["fechaCaducidadActividad"] = None
+    resultado["fechasActividad"] = []
+    resultado["resumen"] = ""
+    resultado["status"] = serviceIA.STATUS_SIN_CATEGORIZAR
+    resultado["orden"] = 0
+    return resultado
+
+
+def ordenar_registros_finales(registros, fecha_actual, aplicar_orden_ia):
+    """Promueve el orden IA vigente y mueve/sortea caducadas al final."""
+    normalizados = [normalizar_noticia(registro) for registro in registros]
+    candidatos = []
+    caducados = []
+    restantes = []
+    for indice, noticia in enumerate(normalizados):
+        caducidad = fecha_caducidad(noticia) if isinstance(noticia, dict) else None
+        if caducidad is not None and caducidad < fecha_actual:
+            caducados.append((caducidad, indice, noticia))
+        elif (
+            isinstance(noticia, dict)
+            and noticia.get("status") == serviceIA.STATUS_CATEGORIZADO
+            and noticia.get("esActividad") is True
+            and caducidad is not None
+        ):
+            candidatos.append(noticia)
+        else:
+            restantes.append(noticia)
+
+    if aplicar_orden_ia and candidatos:
+        ordenes = serviceIA.ordenar_noticias(candidatos)
+        for noticia, orden in zip(candidatos, ordenes):
+            noticia["orden"] = orden
+        candidatos.sort(key=lambda noticia: noticia["orden"])
+    else:
+        candidatos.sort(key=lambda noticia: noticia.get("orden", 10**9))
+    caducados.sort(key=lambda elemento: (elemento[0], elemento[1]))
+    resultado = candidatos + restantes + [elemento[2] for elemento in caducados]
+    for orden, noticia in enumerate(resultado, start=1):
+        if isinstance(noticia, dict):
+            noticia["orden"] = orden
+    return resultado
 def cargar_configuracion():
     """Lee y valida la política de reintentos requerida por el proyecto."""
     try:
@@ -205,7 +336,9 @@ def sincronizar_data_final(originales, relevantes):
                 cambios = {campo: valor for campo, valor in registro.items() if campo not in anterior}
                 cambios.update({
                     campo: registro[campo]
-                    for campo in serviceIA.CAMPOS_CLASIFICACION
+                    for campo in (*serviceIA.CAMPOS_CLASIFICACION,
+                                  "esActividad", "fechaCaducidadActividad",
+                                  "fechasActividad", "status", "orden")
                     if campo in registro
                 })
                 if cambios:
@@ -241,19 +374,19 @@ def guardar_json_atomico(ruta, registros):
 
 
 def ejecutar_flujo():
-    """Clasifica registros nuevos, archiva todos los resultados y guarda los relevantes."""
-    originales = cargar_registros(DATA_FILE) if DATA_FILE.exists() else []
-    procesados = (
+    """Ordena caducadas, categoriza noticias nuevas y prioriza las vigentes."""
+    originales_sin_normalizar = cargar_registros(DATA_FILE) if DATA_FILE.exists() else []
+    procesados_sin_normalizar = (
         cargar_registros(PROCESSED_DATA_FILE)
         if PROCESSED_DATA_FILE.exists()
         else []
     )
 
     # Conserva en el archivo de control los registros finales que ya ten?an IA.
-    clasificados_existentes = [
-        registro for registro in originales
-        if serviceIA.tiene_atributos_ia(registro)
-    ]
+    originales = [normalizar_noticia(registro) for registro in originales_sin_normalizar]
+    procesados = [normalizar_noticia(registro) for registro in procesados_sin_normalizar]
+    clasificados_existentes = [registro for registro in originales
+                               if serviceIA.tiene_atributos_ia(registro)]
     procesados, semilla_agregada = combinar_registros(
         procesados,
         clasificados_existentes,
@@ -264,20 +397,83 @@ def ejecutar_flujo():
 
     conocidos, _ = combinar_registros(procesados, originales)
     acumulado, _ = combinar_registros(conocidos, recolectados)
-    pendientes = acumulado[len(conocidos):]
+    pendientes = [
+        registro for registro in procesados
+        if isinstance(registro, dict)
+        and registro.get("status") == serviceIA.STATUS_SIN_CATEGORIZAR
+    ]
+    pendientes.extend(acumulado[len(conocidos):])
+    pendientes, _ = combinar_registros([], pendientes)
 
-    clasificados_nuevos, errores_ia = serviceIA.clasificar_registros(pendientes)
-    procesados, nuevos_procesados = combinar_registros(procesados, clasificados_nuevos)
+    clasificados_nuevos = []
+    sin_categorizar_nuevos = []
+    errores_ia = 0
+    for registro in pendientes:
+        try:
+            categoria = serviceIA.categorizar_noticia(registro)
+            clasificados_nuevos.append({**registro, **categoria})
+            print(f"Categorizada individualmente: {obtener_titulo(registro)[:100]}")
+        except Exception as error:
+            errores_ia += 1
+            sin_categorizar_nuevos.append(noticia_sin_categorizar(registro))
+            print(
+                f"No se pudo categorizar '{obtener_titulo(registro)[:100]}': {error}",
+                file=sys.stderr,
+            )
+    nuevos_procesados = 0
+    for clasificado in clasificados_nuevos:
+        claves = claves_identidad(clasificado)
+        indice_existente = next(
+            (indice for indice, previo in enumerate(procesados)
+             if claves and not claves.isdisjoint(claves_identidad(previo))),
+            None,
+        )
+        if indice_existente is None:
+            procesados.append(clasificado)
+            nuevos_procesados += 1
+        else:
+            procesados[indice_existente] = {
+                **procesados[indice_existente],
+                **clasificado,
+            }
+    procesados, fallidos_nuevos = combinar_registros(
+        procesados, sin_categorizar_nuevos
+    )
+    nuevos_procesados += fallidos_nuevos
 
-    # El archivo de control conserva tambi?n las noticias que la IA rechaz?.
+    # El archivo de control conserva toda categor?a, incluso noticias no relevantes.
     relevantes = [registro for registro in procesados if serviceIA.es_relevante(registro)]
     consolidados, agregados, actualizados = sincronizar_data_final(originales, relevantes)
+    fecha_actual = datetime.now(serviceIA.TIMEZONE).date()
+    try:
+        consolidados = ordenar_registros_finales(
+            consolidados, fecha_actual, aplicar_orden_ia=bool(clasificados_nuevos)
+        )
+    except Exception as error:
+        # Un fallo al ordenar no impide guardar las categorías ni reubicar caducadas.
+        print(f"No se pudo aplicar el orden IA: {error}", file=sys.stderr)
+        consolidados = ordenar_registros_finales(consolidados, fecha_actual, False)
+
+    for publicado in consolidados:
+        if not isinstance(publicado, dict):
+            continue
+        identidad = clave_principal_identidad(publicado)
+        if identidad is None:
+            continue
+        for archivado in procesados:
+            if isinstance(archivado, dict) and identidad in claves_identidad(archivado):
+                archivado["orden"] = publicado.get("orden", 0)
+                break
 
     # Persistir primero el archivo de control permite recuperar data.json si
     # el proceso se interrumpe entre ambos guardados.
-    if semilla_agregada or nuevos_procesados:
+    if (
+        semilla_agregada
+        or nuevos_procesados
+        or procesados != procesados_sin_normalizar
+    ):
         guardar_json_atomico(PROCESSED_DATA_FILE, procesados)
-    if agregados or actualizados:
+    if agregados or actualizados or consolidados != originales_sin_normalizar:
         guardar_json_atomico(DATA_FILE, consolidados)
 
     print("\nProceso finalizado.")
