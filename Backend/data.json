@@ -61,6 +61,26 @@
     "orden": 3
   },
   {
+    "titulo": "El Combo Timbero tocará gratis este miércoles en Godoy Cruz",
+    "link": "https://www.diariomendoza.com.ar/entretenimiento/el-combo-timbero-tocara-gratis-miercoles-godoy-cruz-n190501",
+    "imagen": "https://statics.diariomendoza.com.ar/2026/12/6b29dd5ed03d4.jpeg",
+    "contenido": "Este miércoles 23 de diciembre , el ciclo Acústicos de La Cañada recibirá a El Combo Timbero en La Cañada Bar (avenida San Martín 415, Godoy Cruz ). La presentación se realizará con entrada libre y gratuita , con ingreso por orden de llegada, como una propuesta para abrir la penúltima semana del año a puro ritmo caribeño.\n\nel combo timbero\n\nCon trece años de trayectoria en la escena local, la agrupación mendocina se consolidó como uno de los referentes provinciales de la timba cubana, la salsa, el son, el latin-jazz, el mambo y la descarga. El show en Godoy Cruz llega poco después de su reciente presentación en la Fiesta Provincial de la Cerveza , realizada el pasado sábado 5 de diciembre.\n\nLa numerosa formación está encabezada por Fabio Garro (dirección, voz y percusión) y se completa con Gabriel Narváez (bajo y coros), Leonardo \"Fugy\" Altavilla (trompeta), Mariano Moreno (piano y coros), Silvio Oropel (saxo y clarinete), Mailén Obrador (congas y coros), Miguel Cedeño (trombón), Ary Rodríguez (batería y timbal), Karen Marchan (coros, güiro y baile) y Guillermo Reinoso (coros).",
+    "fecha_publicacion": "2026-12-21T23:17:00-03:00",
+    "fecha_creacion": "2026-12-22",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2026-12-23",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2026-12-23",
+    "fechasActividad": [
+      "2026-12-23"
+    ],
+    "resumen": "El Combo Timbero tocará gratis este miércoles en La Cañada Bar, Godoy Cruz, ofreciendo un show de ritmo caribeño.",
+    "status": "CATEGORIZADO",
+    "orden": 4
+  },
+  {
     "titulo": "WRRN, PPC y Doze abrirán el 2027 en el ciclo Xfavornoise",
     "link": "https://www.diariomendoza.com.ar/entretenimiento/wrrn-ppc-doze-abriran-2027-ciclo-xfavornoise-n190331",
     "imagen": "https://statics.diariomendoza.com.ar/2026/12/6b286e03e3826.jpg",
@@ -78,7 +98,28 @@
     ],
     "resumen": "La escena independiente mendocina abrirá la agenda 2027 el sábado 2 de enero con el ciclo Xfavornoise en Foxy Live Bar.",
     "status": "CATEGORIZADO",
-    "orden": 4
+    "orden": 5
+  },
+  {
+    "titulo": "Doze estrenó \"Zona de Sombra\" y calienta motores para su debut discográfico",
+    "link": "https://www.diariouno.com.ar/espectaculos/doze-estreno-zona-sombra-y-calienta-motores-su-debut-discografico-n1627662",
+    "imagen": "https://media.diariouno.com.ar/p/813968db44e416061da9c0460fe62315/adjuntos/298/imagenes/009/865/0009865970/1200x675/smart/doze.jpg",
+    "contenido": "Luego de haberla rodado sobre las tablas, Doze llevó “Zona de Sombra” al formato de estudio y la publicó en plataformas digitales el jueves 17 de diciembre. El tema funciona como el segundo adelanto de su álbum debut y representa un nuevo paso en un recorrido que viene ganando volumen dentro de la escena local. Del vivo al estudio sin perder filo “Zona de Sombra” tomó la posta después de “Forastero”, el primer corte que la agrupación había dado a conocer el 1 de noviembre. Si bien el público que sigue al grupo ya conocía la canción en sus presentaciones en vivo, ahora quedó disponible su versión grabada. La producción artística corrió por cuenta de la propia banda, que volvió a apostar por el equipo de trabajo de su lanzamiento anterior: la grabación se realizó en Estudio Páramo y la mezcla estuvo a cargo de Nano Cremaschi y Gonzalo del Peral. Por su parte, el arte de tapa es una pintura del artista plástico Nicolás Oyuela. Lo que se viene en 2027 El estreno llega con la agenda en movimiento para el comienzo del próximo año. Doze volverá a los escenarios el sábado 2 de enero de 2027 en el ciclo “xfavornoise vol1”, donde compartirá fecha con PPC y la banda porteña WRRN en Foxy Live Bar, bajo la producción de xfavorecords. Formado en 2024 y con rodaje en vivo desde 2025, el quinteto se consolidó en circuitos mendocinos como Foxy Live Bar y el Teatro Tajamar. Durante este año, además, compartió escenario con referentes como CA7RIEL y CARCA en Willys Bar. La formación de Doze está integrada por Octavio Conte (guitarra y voz), Agustín Ugarte (bajo), Nicolás Torrent (guitarra), Aaron Vázquez (batería) y Agustín López (sintetizadores y teclados).",
+    "fecha_publicacion": "2026-12-19T22:31:11-03:00",
+    "fecha_creacion": "2026-12-23",
+    "autor": "Gonzalo Ponce",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2027-01-02",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2027-01-02",
+    "fechasActividad": [
+      "2027-01-02"
+    ],
+    "resumen": "La banda Doze estrenó su tema Zona de Sombra y se prepara para tocar en vivo el 2 de enero de 2027.",
+    "status": "CATEGORIZADO",
+    "orden": 6
   },
   {
     "titulo": "La Jam de Jazz despedirá su quinto año con una fecha especial en la Ciudad de Mendoza",
@@ -98,48 +139,27 @@
     ],
     "resumen": "La Jam de Jazz celebra su quinto año con una edición especial y jam session en Arte Justo Bar Cultural.",
     "status": "CATEGORIZADO",
-    "orden": 5
+    "orden": 7
   },
   {
-    "titulo": "El Combo Timbero tocará gratis este miércoles en Godoy Cruz",
-    "link": "https://www.diariomendoza.com.ar/entretenimiento/el-combo-timbero-tocara-gratis-miercoles-godoy-cruz-n190501",
-    "imagen": "https://statics.diariomendoza.com.ar/2026/12/6b29dd5ed03d4.jpeg",
-    "contenido": "Este miércoles 23 de diciembre , el ciclo Acústicos de La Cañada recibirá a El Combo Timbero en La Cañada Bar (avenida San Martín 415, Godoy Cruz ). La presentación se realizará con entrada libre y gratuita , con ingreso por orden de llegada, como una propuesta para abrir la penúltima semana del año a puro ritmo caribeño.\n\nel combo timbero\n\nCon trece años de trayectoria en la escena local, la agrupación mendocina se consolidó como uno de los referentes provinciales de la timba cubana, la salsa, el son, el latin-jazz, el mambo y la descarga. El show en Godoy Cruz llega poco después de su reciente presentación en la Fiesta Provincial de la Cerveza , realizada el pasado sábado 5 de diciembre.\n\nLa numerosa formación está encabezada por Fabio Garro (dirección, voz y percusión) y se completa con Gabriel Narváez (bajo y coros), Leonardo \"Fugy\" Altavilla (trompeta), Mariano Moreno (piano y coros), Silvio Oropel (saxo y clarinete), Mailén Obrador (congas y coros), Miguel Cedeño (trombón), Ary Rodríguez (batería y timbal), Karen Marchan (coros, güiro y baile) y Guillermo Reinoso (coros).",
-    "fecha_publicacion": "2026-12-21T23:17:00-03:00",
+    "titulo": "Dulce Navidad Emprendedora: Papá Noel llega a la plaza con regalos, juegos y sorpresas",
+    "link": "https://www.godoycruz.gob.ar/dulce-navidad-emprendedora-papa-noel-llega-a-la-plaza-con-regalos-juegos-y-sorpresas/",
+    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2024/12/navidad-en-godoy-cruz.jpeg",
+    "contenido": "La segunda edición se realizará el martes 22 y miércoles 23, de 10 a 22, en la Plaza Mayor Tomás Godoy Cruz. Habrá mercado de emprendedores, actividades infantiles, música, cocina navideña y sorteos de bicicletas para quienes realicen compras superiores a $5.000\n\nGodoy Cruz se prepara para celebrar la Navidad con dos jornadas llenas de propuestas para disfrutar en familia. La segunda edición de Dulce Navidad Emprendedora reunirá emprendimientos locales, actividades recreativas, música y gastronomía en la Plaza Mayor Tomás Godoy Cruz.\n\nLa propuesta se desarrollará el martes 22 y miércoles 23 de diciembre, de 10 a 22, en la intersección de Rivadavia y Colón . Durante ambas jornadas, vecinos y visitantes podrán recorrer el Mercado de Emprendedores, disfrutar de un árbol de Navidad gigante y participar de distintas actividades.\n\nUno de los momentos más esperados será la visita de Papá Noel . Los niños podrán acercarse, escribir sus deseos y dejarle sus cartitas. Además, habrá estaciones de juegos y un atractivo sorteo de dos bicicletas.\n\nRegalos originales para celebrar la Navidad\n\nEl Mercado de Emprendedores reunirá a productores de la Economía Social con una amplia variedad de opciones para encontrar regalos diferentes.\n\nLa oferta incluirá indumentaria, accesorios, decoración, juguetes y artesanías . También se podrán descubrir artículos de marroquinería, cestería, cerámica y madera, entre otras creaciones.\n\nCada compra representa una oportunidad para acompañar el trabajo de emprendedores locales y fortalecer proyectos familiares, cooperativos y comunitarios.\n\n¡Comprá y participá por una bicicleta!\n\nLa celebración tendrá un incentivo especial para quienes elijan los productos del mercado. Con cada compra superior a $5.000, los visitantes participarán del sorteo de una bicicleta por día.\n\nDe esta manera, habrá dos bicicletas en juego durante las dos jornadas de Dulce Navidad Emprendedora.\n\nVillancicos para compartir en comunidad\n\nLa música también será parte de la celebración. El martes, a las 19, se presentará el coro Coral de Mi Ciudad, dirigido por el profesor Carlos Sáenz.\n\nLa agrupación cuenta con más de ocho años de trayectoria y está integrada por 35 coreutas adultos mayores. Sus integrantes participan en talleres de canto que se desarrollan en distintos Centros de Jubilados de Godoy Cruz.\n\nEn esta oportunidad, ofrecerán un repertorio de villancicos y canciones festivas para acompañar el encuentro con espíritu navideño .\n\nCocina navideña: una clase para descubrir nuevos sabores\n\nEl martes, a las 20, llegará el momento de la gastronomía con una Master Class de cocina navideña a cargo de un docente gastronómico de UTHGRA.\n\nDurante la actividad se compartirán técnicas y secretos para elaborar galletas y budines salados . Además, algunos de los productos preparados serán sorteados entre los asistentes.\n\nJuegos, cartitas y la visita de Papá Noel\n\nLos más pequeños tendrán un espacio especial durante las dos jornadas. Durante ambas jornadas, de 19.30 a 21.30, funcionarán estaciones con juegos y actividades recreativas.\n\nEn ese mismo horario, Papá Noel llegará a la plaza para recibir a las famil ias. Los chicos podrán escribir sus cartitas y dejarle sus deseos para esta Navidad.\n\nAsí, Dulce Navidad Emprendedora propone dos días para compartir en familia, descubrir regalos originales, acompañar a los emprendedores locales y disfrutar de la magia de las fiestas.",
     "fecha_creacion": "2026-12-22",
     "es_actividad": true,
     "es_garrafa_social": false,
-    "vigente": true,
-    "fecha_actividad": "2026-12-23",
+    "vigente": false,
+    "fecha_actividad": "2026-12-22/2026-12-23",
     "esActividad": true,
     "fechaCaducidadActividad": "2026-12-23",
     "fechasActividad": [
+      "2026-12-22",
       "2026-12-23"
     ],
-    "resumen": "El Combo Timbero tocará gratis este miércoles en La Cañada Bar, Godoy Cruz, ofreciendo un show de ritmo caribeño.",
+    "resumen": "Godoy Cruz celebra la segunda edición de Dulce Navidad Emprendedora con feria, música, talleres y la visita de Papá Noel.",
     "status": "CATEGORIZADO",
-    "orden": 6
-  },
-  {
-    "titulo": "“Voy a dejar de tocar”: la inesperada decisión de Fito Páez en pleno recital en Rosario",
-    "link": "https://www.diariomendoza.com.ar/entretenimiento/voy-dejar-tocar-inesperada-decision-fito-paez-pleno-recital-rosario-n190335",
-    "imagen": "https://statics.diariomendoza.com.ar/2025/03/67e6346bd1d58.jpg",
-    "contenido": "Durante su presentación en el Anfiteatro Municipal Humberto de Nito , en Rosario, Fito Páez sorprendió a los asistentes al anunciar que se retirará temporalmente de los escenarios durante 2027 . El músico explicó que utilizará ese período para dedicarse a estudiar música , componer para orquestas y formarse en dirección sinfónica. \"Me parece que la música es un terreno todavía misterioso para cualquiera de nosotros. Entonces estudiarla, poder dirigir orquestas y componer para ellas me parece algo que no hice y no quiero morir sin dejar una obra hecha en ese terreno\", expresó ante el público.\n\nAnte la reacción inmediata de los espectadores, el rosarino aclaró entre risas que la pausa no será absoluta, ya que sostendrá tres compromisos previamente agendados para abril de 2027 , aunque no precisó en qué ciudades ni salas se realizarán. Asimismo, dejó abierta la expectativa respecto a su vuelta a la actividad en vivo: \"En 2028 no puedo decir nada, pero voy a venir con todo\", adelantó en medio de una ovación.\n\nEl anuncio se produjo al inicio de una serie de tres recitales programados en el Parque Urquiza de su ciudad natal. Las dos funciones restantes se llevarán a cabo este domingo 20 y el martes 22 de diciembre , fecha que reemplaza al show originalmente reprogramado a causa de las tormentas.",
-    "fecha_publicacion": "2026-12-20T21:19:00-03:00",
-    "fecha_creacion": "2026-12-22",
-    "es_actividad": true,
-    "es_garrafa_social": false,
-    "vigente": true,
-    "fecha_actividad": "2026-12-20/2026-12-22",
-    "esActividad": true,
-    "fechaCaducidadActividad": "2026-12-22",
-    "fechasActividad": [
-      "2026-12-20",
-      "2026-12-22"
-    ],
-    "resumen": "Fito Páez anunció en Rosario una pausa temporal en sus recitales durante 2027 para dedicarse a estudiar y componer música sinfónica.",
-    "status": "CATEGORIZADO",
-    "orden": 7
+    "orden": 8
   },
   {
     "titulo": "Calle Libertad será peatonal, entre Godoy Cruz y Bandera de Los Andes",
@@ -158,7 +178,26 @@
     ],
     "resumen": "La calle Libertad será peatonal el 23 de diciembre para estimular las ventas navideñas y ofrecer espectáculos en vivo.",
     "status": "CATEGORIZADO",
-    "orden": 8
+    "orden": 9
+  },
+  {
+    "titulo": "El fútbol barrial de Godoy Cruz cerró el año con una gran celebración",
+    "link": "https://www.godoycruz.gob.ar/futbol-barrial-cierre-anual-godoy-cruz/",
+    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/12/ff3c6d9f-a276-4022-8cf3-f2cb234b3778.jpeg",
+    "contenido": "La Municipalidad de Godoy Cruz acompañó el cierre de la temporada 2026 del torneo organizado por la A.F.A.G., que reunió a 25 instituciones y 84 categorías masculinas y femeninas, con la participación de chicos y chicas de entre 6 y 19 años\n\nEl fútbol barrial tuvo su gran encuentro de cierre con la realización de “Talentos Barriales 2026” , una propuesta que reunió a clubes, escuelas de fútbol, polideportivos e iglesias de la zona. La celebración se realizó en el estadio del Club Andes Talleres, con la participación de deportistas y sus familias.\n\nEl intendente Diego Costarelli estuvo presente y acompañó a las instituciones que forman parte de esta iniciativa. Durante el encuentro, puso en valor el trabajo que realizan los clubes y organizaciones barriales para generar espacios de participación y crecimiento para las nuevas generaciones.\n\n“ El deporte es mucho más que una actividad física: es una herramienta de inclusión, de igualdad y de oportunidades. Por eso acompañamos a los clubes y a las instituciones barriales que todos los días realizan un enorme trabajo con nuestros chicos y jóvenes. Queremos que cada niño y niña de Godoy Cruz tenga un espacio donde crecer, aprender y compartir”, expresó Costarelli.\n\nUna liga que reúne a 25 instituciones\n\nOrganizado por la Agrupación de Fútbol Amateur de Godoy Cruz (A.F.A.G.), con el acompañamiento de la Municipalidad, a través de la Dirección de Deportes y Recreación, el torneo contó con 25 instituciones participantes y un total de 84 categorías masculinas y femeninas.\n\nLas divisiones comprendieron Peques, Pre infantiles, Infantiles A y B, Menores, Cadetes y Juveniles, con deportistas de entre 6 y 19 años.\n\nDurante el encuentro se entregaron premios y menciones a los equipos y participantes, en reconocimiento al esfuerzo y compromiso demostrado a lo largo de la temporada.\n\nVeinte años de trabajo compartido\n\nEl acompañamiento municipal a esta liga lleva dos décadas y representa una apuesta sostenida al deporte como herramienta de inclusión y contención social.\n\nEn este recorrido también se destaca el compromiso de clubes y polideportivos barriales que llevan más de diez años de trabajo y que, en algunos casos, reúnen a más de 120 niños y niñas en sus actividades.\n\nDesde la A.F.A.G. valoraron el respaldo del Municipio y el trabajo articulado con las distintas áreas que hacen posible la continuidad de esta propuesta.\n\nDe esta manera, el cierre de Talentos Barriales 2026 volvió a poner en valor el esfuerzo de las instituciones, las familias y los chicos y chicas que encuentran en el fútbol un espacio para crecer, compartir y construir comunidad.",
+    "fecha_creacion": "2026-12-23",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": false,
+    "fecha_actividad": "2026-12-23",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2026-12-23",
+    "fechasActividad": [
+      "2026-12-23"
+    ],
+    "resumen": "El fútbol barrial de Godoy Cruz cerró la temporada 2026 con un gran encuentro en el Club Andes Talleres.",
+    "status": "CATEGORIZADO",
+    "orden": 10
   },
   {
     "titulo": "El Frank Romero Day convocó a 156.000 personas en 2026 y se consolidó como polo de espectáculos masivos",
@@ -179,7 +218,7 @@
     ],
     "resumen": "El Teatro Griego Frank Romero Day albergó diversos espectáculos masivos durante 2026, consolidándose como un polo cultural estratégico en Mendoza.",
     "status": "CATEGORIZADO",
-    "orden": 9
+    "orden": 11
   },
   {
     "titulo": "Más de 200 obras teatrales levantarán el telón en Mar del Plata: precios populares y para todos los públicos",
@@ -201,88 +240,28 @@
     ],
     "fechaCaducidadActividad": "2027-03-31",
     "status": "CATEGORIZADO",
-    "orden": 10
-  },
-  {
-    "titulo": "Dulce Navidad Emprendedora: Papá Noel llega a la plaza con regalos, juegos y sorpresas",
-    "link": "https://www.godoycruz.gob.ar/dulce-navidad-emprendedora-papa-noel-llega-a-la-plaza-con-regalos-juegos-y-sorpresas/",
-    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2024/12/navidad-en-godoy-cruz.jpeg",
-    "contenido": "La segunda edición se realizará el martes 22 y miércoles 23, de 10 a 22, en la Plaza Mayor Tomás Godoy Cruz. Habrá mercado de emprendedores, actividades infantiles, música, cocina navideña y sorteos de bicicletas para quienes realicen compras superiores a $5.000\n\nGodoy Cruz se prepara para celebrar la Navidad con dos jornadas llenas de propuestas para disfrutar en familia. La segunda edición de Dulce Navidad Emprendedora reunirá emprendimientos locales, actividades recreativas, música y gastronomía en la Plaza Mayor Tomás Godoy Cruz.\n\nLa propuesta se desarrollará el martes 22 y miércoles 23 de diciembre, de 10 a 22, en la intersección de Rivadavia y Colón . Durante ambas jornadas, vecinos y visitantes podrán recorrer el Mercado de Emprendedores, disfrutar de un árbol de Navidad gigante y participar de distintas actividades.\n\nUno de los momentos más esperados será la visita de Papá Noel . Los niños podrán acercarse, escribir sus deseos y dejarle sus cartitas. Además, habrá estaciones de juegos y un atractivo sorteo de dos bicicletas.\n\nRegalos originales para celebrar la Navidad\n\nEl Mercado de Emprendedores reunirá a productores de la Economía Social con una amplia variedad de opciones para encontrar regalos diferentes.\n\nLa oferta incluirá indumentaria, accesorios, decoración, juguetes y artesanías . También se podrán descubrir artículos de marroquinería, cestería, cerámica y madera, entre otras creaciones.\n\nCada compra representa una oportunidad para acompañar el trabajo de emprendedores locales y fortalecer proyectos familiares, cooperativos y comunitarios.\n\n¡Comprá y participá por una bicicleta!\n\nLa celebración tendrá un incentivo especial para quienes elijan los productos del mercado. Con cada compra superior a $5.000, los visitantes participarán del sorteo de una bicicleta por día.\n\nDe esta manera, habrá dos bicicletas en juego durante las dos jornadas de Dulce Navidad Emprendedora.\n\nVillancicos para compartir en comunidad\n\nLa música también será parte de la celebración. El martes, a las 19, se presentará el coro Coral de Mi Ciudad, dirigido por el profesor Carlos Sáenz.\n\nLa agrupación cuenta con más de ocho años de trayectoria y está integrada por 35 coreutas adultos mayores. Sus integrantes participan en talleres de canto que se desarrollan en distintos Centros de Jubilados de Godoy Cruz.\n\nEn esta oportunidad, ofrecerán un repertorio de villancicos y canciones festivas para acompañar el encuentro con espíritu navideño .\n\nCocina navideña: una clase para descubrir nuevos sabores\n\nEl martes, a las 20, llegará el momento de la gastronomía con una Master Class de cocina navideña a cargo de un docente gastronómico de UTHGRA.\n\nDurante la actividad se compartirán técnicas y secretos para elaborar galletas y budines salados . Además, algunos de los productos preparados serán sorteados entre los asistentes.\n\nJuegos, cartitas y la visita de Papá Noel\n\nLos más pequeños tendrán un espacio especial durante las dos jornadas. Durante ambas jornadas, de 19.30 a 21.30, funcionarán estaciones con juegos y actividades recreativas.\n\nEn ese mismo horario, Papá Noel llegará a la plaza para recibir a las famil ias. Los chicos podrán escribir sus cartitas y dejarle sus deseos para esta Navidad.\n\nAsí, Dulce Navidad Emprendedora propone dos días para compartir en familia, descubrir regalos originales, acompañar a los emprendedores locales y disfrutar de la magia de las fiestas.",
-    "fecha_creacion": "2026-12-22",
-    "es_actividad": true,
-    "es_garrafa_social": false,
-    "vigente": false,
-    "fecha_actividad": "2026-12-22/2026-12-23",
-    "esActividad": true,
-    "fechaCaducidadActividad": "2026-12-23",
-    "fechasActividad": [
-      "2026-12-22",
-      "2026-12-23"
-    ],
-    "resumen": "Godoy Cruz celebra la segunda edición de Dulce Navidad Emprendedora con feria, música, talleres y la visita de Papá Noel.",
-    "status": "CATEGORIZADO",
-    "orden": 11
-  },
-  {
-    "titulo": "“De la bodega a tu restó” cerró el año con una noche especial, dedicada al vermut",
-    "link": "https://www.guaymallen.gob.ar/de-la-bodega-a-tu-resto-cerro-el-ano-con-una-noche-especial-dedicada-al-vermut/",
-    "imagen": "https://www.guaymallen.gob.ar/wp-content/uploads/2026/12/De-la-Bodega-a-tu-resto-2-scaled.jpg",
-    "contenido": "Con una velada llena de sabores y buena música, el ciclo “De la bodega a tu restó” cerró su temporada 2026 en el Café Bar Hipólito , ubicado en el Paseo Las Cortaderas . El gran protagonista de la noche fue el vermut, una bebida con historia que hoy vuelve a pisar fuerte en la gastronomía local.\n\nEn esta edición especial, Vermut Giovanni —una de las vermuterías referentes de Guaymallén— compartió sus diferentes etiquetas con los asistentes, guiándolos en un recorrido por los aromas, sabores y matices que caracterizan su producción.\n\nPara maridar la experiencia, el bar anfitrión desplegó una carta diseñada exclusivamente para el evento, sumando promociones y platos especiales.\n\nEl evento se completó con música en vivo, de la mano del ensamble de funk de la Escuela de Rock Mario Mátar, que animó el encuentro hasta el final.\n\nDe esta manera, se despidió un nuevo año de una iniciativa que busca seguir tendiendo puentes entre los productores y el sector gastronómico del departamento, potenciando la visibilidad de las elaboraciones locales y sumando propuestas culturales y turísticas para disfrutar en Guaymallén.",
-    "fecha_creacion": "2026-12-22",
-    "es_actividad": true,
-    "es_garrafa_social": false,
-    "vigente": false,
-    "fecha_actividad": "2026-12-22",
-    "esActividad": true,
-    "fechaCaducidadActividad": "2026-12-22",
-    "fechasActividad": [
-      "2026-12-22"
-    ],
-    "resumen": "El ciclo “De la bodega a tu restó” cerró su temporada 2026 con una velada dedicada al vermut en Guaymallén.",
-    "status": "CATEGORIZADO",
     "orden": 12
   },
   {
-    "titulo": "Emprendedores La Feria del Regalo lleva adelante una nueva edición en el Parque Central Con 150 emprendimientos y una amplia variedad de productos locales, esta propuesta es ideal para realizar las compras de fin de año. Se extenderá hasta el 23 de diciembre. diciembre 21, 2026",
-    "link": "https://prensa.ciudaddemendoza.gob.ar/2026/12/21/la-feria-del-regalo-lleva-adelante-una-nueva-edicion-en-el-parque-central/",
-    "imagen": "https://prensa.ciudaddemendoza.gob.ar/wp-content/uploads/2026/12/22e84bc5-2df8-55b4-2650-4b84d6d71ee3-scaled.jpg",
-    "contenido": "El Parque Central está siendo escenario de una nueva edición de la Feria del Regalo , una propuesta que combina el espíritu de las fiestas con el impulso a la producción local . Organizada por la Ciudad junto al gobierno provincial, la iniciativa convoca a 150 emprendedores que ofrecen alternativas para las compras navideñas y acercan al público el trabajo de productores de distintos puntos de la provincia.\n\nLa feria funcionará hasta el miércoles 23 , en el horario de 18 a 24, con participación rotativa de los emprendedores. La oferta incluye artesanías, objetos de decoración, textiles, marroquinería, accesorios, juguetes y artículos personalizados , entre otras propuestas. Además, participan unidades productivas de la Ciudad, Las Heras, Godoy Cruz, Guaymallén, Maipú y San Martín, conformando un espacio que pone en valor la diversidad y la identidad de la producción mendocina.\n\nDetrás de esta convocatoria hay un trabajo sostenido de acompañamiento al sector . La Feria del Regalo representa el cierre de un año en el que el municipio concretó 51 ferias , generando oportunidades para que pequeños productores y emprendedores puedan comercializar sus productos, ampliar sus ingresos y fortalecer sus proyectos.\n\nEsta política se desarrolla de manera articulada con la provincia e incluye herramientas que van desde la inscripción en el Registro de Unidades de la Economía Social (RUESyS) y la evaluación de productos hasta capacitaciones, asistencia técnica e incorporación al Catálogo Provincial de Economía Social . Se trata de un proceso que busca mejorar las condiciones de producción y abrir nuevos canales de comercialización.\n\nOtro dato significativo de esta edición es el protagonismo de las mujeres : el 80 por ciento de los emprendimientos participantes está liderado por ellas, reflejando el peso que tiene la economía social en la generación de ingresos y el sostenimiento de numerosas familias.\n\nUna propuesta que dinamiza el Parque Central\n\nLa realización de la feria también forma parte de una estrategia para potenciar la actividad comercial y recreativa del Parque Central . Desde el Municipio se trabaja junto a los comerciantes del paseo para coordinar acciones, generar una ambientación navideña y favorecer que la mayor afluencia de visitantes beneficie al conjunto de los actores que desarrollan allí sus actividades.\n\nLa organización involucra a distintas áreas municipales , que articulan tareas vinculadas con el uso del espacio público, la infraestructura, los espacios verdes, la seguridad preventiva, el tránsito y las actividades culturales.\n\nDe esta manera, la Feria del Regalo propone mucho más que un paseo de compras: es una oportunidad para conocer el trabajo de los emprendedores, elegir productos locales y acompañar una actividad que genera empleo, fortalece la economía familiar y contribuye al desarrollo productivo de Mendoza.",
-    "fecha_creacion": "2026-12-22",
+    "titulo": "Cosecha de risas llegará al Teatro Quintanilla en enero y febrero de 2027",
+    "link": "https://www.diariomendoza.com.ar/entretenimiento/cosecha-risas-llegara-teatro-quintanilla-enero-febrero-2027-n190650",
+    "imagen": "https://statics.diariomendoza.com.ar/2025/06/685330bb93de8.jpg",
+    "contenido": "Durante los meses de enero y febrero de 2027 , el Teatro Quintanilla será sede de \"Cosecha de risas en la Ciudad\" , un ciclo estival dedicado íntegramente al humor y la comedia local. La propuesta buscará convertir a la sala municipal en un punto de encuentro veraniego para disfrutar del teatro y celebrar el talento de artistas mendocinos.\n\nteatro quintanilla\n\nLa temporada estará compuesta por diez encuentros con diferentes formatos y espectáculos pensados para todo tipo de públicos. Si bien aún restan conocerse las fechas exactas y la grilla completa de comediantes y elencos participantes, desde la organización adelantaron que el eje de la programación será la celebración del humor en vivo durante el receso de verano.\n\nDe este modo, la tradicional sala ubicada en el subsuelo de la plaza Independencia renovará su cartelera durante la temporada estival con una apuesta centrada en la producción escénica de la provincia. Se espera que en las próximas semanas se confirmen los días, horarios y nombres que integrarán cada una de las funciones.",
+    "fecha_publicacion": "2026-12-22T20:18:00-03:00",
+    "fecha_creacion": "2026-12-23",
     "es_actividad": true,
     "es_garrafa_social": false,
     "vigente": true,
-    "fecha_actividad": "2026-12-21/2026-12-23",
+    "fecha_actividad": "2027-01-01/2027-02-28",
     "esActividad": true,
-    "fechaCaducidadActividad": "2026-12-23",
+    "fechaCaducidadActividad": "2027-02-28",
     "fechasActividad": [
-      "2026-12-21",
-      "2026-12-22",
-      "2026-12-23"
+      "2027-01-01",
+      "2027-02-28"
     ],
-    "resumen": "La Feria del Regalo se realiza en el Parque Central con 150 emprendedores locales hasta el 23 de diciembre.",
+    "resumen": "El Teatro Quintanilla albergará en enero y febrero de 2027 el ciclo estival Cosecha de risas con humor local.",
     "status": "CATEGORIZADO",
     "orden": 13
-  },
-  {
-    "titulo": "Godoy Cruz: Comienzan los castings de la Vendimia Departamental",
-    "link": "https://www.godoycruz.gob.ar/se-abren-las-inscripciones-para-artistas-de-la-vendimia-de-godoy-cruz7/",
-    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/11/Artistas-3-ok-_-web.jpg",
-    "contenido": "Entre el 22 y el 28 de diciembre serán las audiciones para los más de 650 artistas que se inscribieron para ser parte de la Fiesta Máxima del municipio. Dicha celebración se realizará el sábado 6 de febrero en el Espacio Verde Luis Menotti Pescarmona.\n\nLa Vendimia de Godoy Cruz busca a su staff de artistas\n\nEn primer lugar, todos los aspirantes deben ser mayores de 18 años y la convocatoria se llevará a cabo en distintas locaciones de la comuna. También se recomienda consultar las bases y condiciones.\n\nFinalmente, por cualquier duda o consulta, los interesados podrán comunicarse vía mail al correo vendimiagc2027@gmail.com.\n\nDanza y actuación, unidos en un espectáculo imperdible\n\nVendimia de Godoy Cruz: La convocatoria\n\nEn primer lugar, el municipio invita a la comunidad de artistas mendocinos a sumarse a esta nueva edición de la Vendimia.\n\nCiertamente, esta es una celebración que año a a año pone en valor el talento local, la identidad cultural y las tradiciones de nuestro suelo.\n\nEn esta oportunidad, se busca incorporar 10 actores y actrices, 30 bailarines de estilo contemporáneo y 15 parejas de danzas folklóricas.\n\nTambién habrá inscripciones presenciales para artistas con discapacidad.\n\nEn este caso, la selección apunta a encontrar 2 parejas de bailarines folklóricos y 1 actor / actriz. En este último caso, las bases y condiciones se podrán consultar de manera virtual .\n\nEn tanto, la puesta estará bajo la dirección de Vanina Gispert, con guion de Claudia Guzmán, asistencia de dirección de Tamara Garay y coreografía general de Néstor Alberto Giménez.\n\nDías, lugar y horario de cada casting: Lo que hay que saber\n\nActores y actrices de piso\n\nFecha: Martes 22 de diciembre.\n\nLugar: Biblioteca + Mediateca Manuel Belgrano (Antonio Tomba 54, Godoy Cruz).\n\nHorario de acreditaciones: De 19 a 20 horas.\n\nComienzo de audiciones: 19:30 horas.\n\nBailarines/as de danza contemporánea\n\nFecha: Domingo 27 de diciembre.\n\nLugar: Cine Teatro Plaza (Colón 27, Godoy Cruz).\n\nHorario de acreditación: De 8 a 9 horas.\n\nComienzo de audición: 8:30 horas.\n\nBailarines/as de folclore\n\nFecha: Domingo 27 de diciembre.\n\nLugar: Cine Teatro Plaza (Colón 27, Godoy Cruz).\n\nHorario de acreditaciones: De 13:30 a 14:30 horas.\n\nComienzo de audiciones: 14 horas.\n\nBailarines/as de folclore con discapacidad\n\nFecha: Domingo 27 de diciembre.\n\nLugar: Cine Teatro Plaza (Colón 27).\n\nInscripción, acreditación y audiciones presenciales: 15:30.\n\nActor/actriz con discapacidad\n\nFecha:Lunes 28 de diciembre.\n\nLugar: Biblioteca + Mediateca Manuel Belgrano (Antonio Tomba 54, Godoy Cruz).\n\nHorario de acreditaciones: De 18:30 a 19:30 horas.\n\nComienzo de audiciones: 19 horas.",
-    "fecha_creacion": "2026-12-22",
-    "es_actividad": true,
-    "es_garrafa_social": false,
-    "vigente": true,
-    "fecha_actividad": "2026-12-22/2026-12-28",
-    "esActividad": true,
-    "fechaCaducidadActividad": "2026-12-28",
-    "fechasActividad": [
-      "2026-12-22",
-      "2026-12-27",
-      "2026-12-28"
-    ],
-    "resumen": "Godoy Cruz realiza castings y audiciones entre el 22 y el 28 de diciembre para artistas de la Vendimia Departamental.",
-    "status": "CATEGORIZADO",
-    "orden": 14
   },
   {
     "titulo": "Crianza y emociones: dos espacios para fortalecer los vínculos familiares y el bienestar de las infancias",
@@ -308,6 +287,27 @@
     ],
     "resumen": "Godoy Cruz desarrolla programas de acompañamiento a crianzas e infancias en calma para fortalecer vínculos familiares y bienestar emocional.",
     "status": "CATEGORIZADO",
+    "orden": 14
+  },
+  {
+    "titulo": "Godoy Cruz: Comienzan los castings de la Vendimia Departamental",
+    "link": "https://www.godoycruz.gob.ar/se-abren-las-inscripciones-para-artistas-de-la-vendimia-de-godoy-cruz7/",
+    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/11/Artistas-3-ok-_-web.jpg",
+    "contenido": "Entre el 22 y el 28 de diciembre serán las audiciones para los más de 650 artistas que se inscribieron para ser parte de la Fiesta Máxima del municipio. Dicha celebración se realizará el sábado 6 de febrero en el Espacio Verde Luis Menotti Pescarmona.\n\nLa Vendimia de Godoy Cruz busca a su staff de artistas\n\nEn primer lugar, todos los aspirantes deben ser mayores de 18 años y la convocatoria se llevará a cabo en distintas locaciones de la comuna. También se recomienda consultar las bases y condiciones.\n\nFinalmente, por cualquier duda o consulta, los interesados podrán comunicarse vía mail al correo vendimiagc2027@gmail.com.\n\nDanza y actuación, unidos en un espectáculo imperdible\n\nVendimia de Godoy Cruz: La convocatoria\n\nEn primer lugar, el municipio invita a la comunidad de artistas mendocinos a sumarse a esta nueva edición de la Vendimia.\n\nCiertamente, esta es una celebración que año a a año pone en valor el talento local, la identidad cultural y las tradiciones de nuestro suelo.\n\nEn esta oportunidad, se busca incorporar 10 actores y actrices, 30 bailarines de estilo contemporáneo y 15 parejas de danzas folklóricas.\n\nTambién habrá inscripciones presenciales para artistas con discapacidad.\n\nEn este caso, la selección apunta a encontrar 2 parejas de bailarines folklóricos y 1 actor / actriz. En este último caso, las bases y condiciones se podrán consultar de manera virtual .\n\nEn tanto, la puesta estará bajo la dirección de Vanina Gispert, con guion de Claudia Guzmán, asistencia de dirección de Tamara Garay y coreografía general de Néstor Alberto Giménez.\n\nDías, lugar y horario de cada casting: Lo que hay que saber\n\nActores y actrices de piso\n\nFecha: Martes 22 de diciembre.\n\nLugar: Biblioteca + Mediateca Manuel Belgrano (Antonio Tomba 54, Godoy Cruz).\n\nHorario de acreditaciones: De 19 a 20 horas.\n\nComienzo de audiciones: 19:30 horas.\n\nBailarines/as de danza contemporánea\n\nFecha: Domingo 27 de diciembre.\n\nLugar: Cine Teatro Plaza (Colón 27, Godoy Cruz).\n\nHorario de acreditación: De 8 a 9 horas.\n\nComienzo de audición: 8:30 horas.\n\nBailarines/as de folclore\n\nFecha: Domingo 27 de diciembre.\n\nLugar: Cine Teatro Plaza (Colón 27, Godoy Cruz).\n\nHorario de acreditaciones: De 13:30 a 14:30 horas.\n\nComienzo de audiciones: 14 horas.\n\nBailarines/as de folclore con discapacidad\n\nFecha: Domingo 27 de diciembre.\n\nLugar: Cine Teatro Plaza (Colón 27).\n\nInscripción, acreditación y audiciones presenciales: 15:30.\n\nActor/actriz con discapacidad\n\nFecha:Lunes 28 de diciembre.\n\nLugar: Biblioteca + Mediateca Manuel Belgrano (Antonio Tomba 54, Godoy Cruz).\n\nHorario de acreditaciones: De 18:30 a 19:30 horas.\n\nComienzo de audiciones: 19 horas.",
+    "fecha_creacion": "2026-12-22",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2026-12-22/2026-12-28",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2026-12-28",
+    "fechasActividad": [
+      "2026-12-22",
+      "2026-12-27",
+      "2026-12-28"
+    ],
+    "resumen": "Godoy Cruz realiza castings y audiciones entre el 22 y el 28 de diciembre para artistas de la Vendimia Departamental.",
+    "status": "CATEGORIZADO",
     "orden": 15
   },
   {
@@ -332,6 +332,48 @@
     "orden": 16
   },
   {
+    "titulo": "Emprendedores La Feria del Regalo lleva adelante una nueva edición en el Parque Central Con 150 emprendimientos y una amplia variedad de productos locales, esta propuesta es ideal para realizar las compras de fin de año. Se extenderá hasta el 23 de diciembre. diciembre 21, 2026",
+    "link": "https://prensa.ciudaddemendoza.gob.ar/2026/12/21/la-feria-del-regalo-lleva-adelante-una-nueva-edicion-en-el-parque-central/",
+    "imagen": "https://prensa.ciudaddemendoza.gob.ar/wp-content/uploads/2026/12/22e84bc5-2df8-55b4-2650-4b84d6d71ee3-scaled.jpg",
+    "contenido": "El Parque Central está siendo escenario de una nueva edición de la Feria del Regalo , una propuesta que combina el espíritu de las fiestas con el impulso a la producción local . Organizada por la Ciudad junto al gobierno provincial, la iniciativa convoca a 150 emprendedores que ofrecen alternativas para las compras navideñas y acercan al público el trabajo de productores de distintos puntos de la provincia.\n\nLa feria funcionará hasta el miércoles 23 , en el horario de 18 a 24, con participación rotativa de los emprendedores. La oferta incluye artesanías, objetos de decoración, textiles, marroquinería, accesorios, juguetes y artículos personalizados , entre otras propuestas. Además, participan unidades productivas de la Ciudad, Las Heras, Godoy Cruz, Guaymallén, Maipú y San Martín, conformando un espacio que pone en valor la diversidad y la identidad de la producción mendocina.\n\nDetrás de esta convocatoria hay un trabajo sostenido de acompañamiento al sector . La Feria del Regalo representa el cierre de un año en el que el municipio concretó 51 ferias , generando oportunidades para que pequeños productores y emprendedores puedan comercializar sus productos, ampliar sus ingresos y fortalecer sus proyectos.\n\nEsta política se desarrolla de manera articulada con la provincia e incluye herramientas que van desde la inscripción en el Registro de Unidades de la Economía Social (RUESyS) y la evaluación de productos hasta capacitaciones, asistencia técnica e incorporación al Catálogo Provincial de Economía Social . Se trata de un proceso que busca mejorar las condiciones de producción y abrir nuevos canales de comercialización.\n\nOtro dato significativo de esta edición es el protagonismo de las mujeres : el 80 por ciento de los emprendimientos participantes está liderado por ellas, reflejando el peso que tiene la economía social en la generación de ingresos y el sostenimiento de numerosas familias.\n\nUna propuesta que dinamiza el Parque Central\n\nLa realización de la feria también forma parte de una estrategia para potenciar la actividad comercial y recreativa del Parque Central . Desde el Municipio se trabaja junto a los comerciantes del paseo para coordinar acciones, generar una ambientación navideña y favorecer que la mayor afluencia de visitantes beneficie al conjunto de los actores que desarrollan allí sus actividades.\n\nLa organización involucra a distintas áreas municipales , que articulan tareas vinculadas con el uso del espacio público, la infraestructura, los espacios verdes, la seguridad preventiva, el tránsito y las actividades culturales.\n\nDe esta manera, la Feria del Regalo propone mucho más que un paseo de compras: es una oportunidad para conocer el trabajo de los emprendedores, elegir productos locales y acompañar una actividad que genera empleo, fortalece la economía familiar y contribuye al desarrollo productivo de Mendoza.",
+    "fecha_creacion": "2026-12-22",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2026-12-21/2026-12-23",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2026-12-23",
+    "fechasActividad": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "resumen": "La Feria del Regalo se realiza en el Parque Central con 150 emprendedores locales hasta el 23 de diciembre.",
+    "status": "CATEGORIZADO",
+    "orden": 17
+  },
+  {
+    "titulo": "La Orquesta Sinfónica de la UNCuyo convocó a músicos eventuales para la temporada 2027",
+    "link": "https://www.diariomendoza.com.ar/entretenimiento/la-orquesta-sinfonica-uncuyo-convoco-musicos-eventuales-temporada-2027-n190656",
+    "imagen": "https://statics.diariomendoza.com.ar/2026/07/6a63f3ffe233f.jpg",
+    "contenido": "La Orquesta Sinfónica de la Universidad Nacional de Cuyo (OSUNCuyo) abrió una convocatoria destinada a jóvenes músicos interesados en integrar sus filas durante la temporada 2027 . El proceso de selección se llevará a cabo mediante audiciones presenciales programadas para el martes 23 y el miércoles 24 de febrero de 2027 , a las 10 , en las instalaciones de la Nave UNCUYO .",
+    "fecha_publicacion": "2026-12-22T20:31:00-03:00",
+    "fecha_creacion": "2026-12-23",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2027-02-23/2027-02-24",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2027-02-24",
+    "fechasActividad": [
+      "2027-02-23",
+      "2027-02-24"
+    ],
+    "resumen": "La Orquesta Sinfónica de la UNCuyo convoca a audiciones presenciales para músicos eventuales durante la temporada 2027.",
+    "status": "CATEGORIZADO",
+    "orden": 18
+  },
+  {
     "titulo": "Quedó inaugurado el IV Salón Expositivo José Scacco en Salas de Arte Libertad",
     "link": "https://www.guaymallen.gob.ar/quedo-inaugurado-el-iv-salon-expositivo-jose-scacco-en-salas-de-arte-libertad/",
     "imagen": "https://www.guaymallen.gob.ar/wp-content/uploads/2026/12/IV-Salon-Expositivo-Jose-Scacco-15.jpeg",
@@ -349,7 +391,7 @@
     ],
     "resumen": "Inauguración del IV Salón Expositivo José Scacco en Salas de Arte Libertad, con obras de artistas mendocinos y entrada gratuita hasta el 31 de enero.",
     "status": "CATEGORIZADO",
-    "orden": 17
+    "orden": 19
   },
   {
     "titulo": "Se inaugura “De barro y silencio”, la muestra de Andrés Casciani y Ángeles Díaz",
@@ -370,7 +412,7 @@
     ],
     "resumen": "Inauguración de la muestra de pinturas e ilustraciones 'De barro y silencio' de Ángeles Díaz y Andrés Casciani en La Bancaria.",
     "status": "CATEGORIZADO",
-    "orden": 18
+    "orden": 20
   },
   {
     "titulo": "La transformación hecha escultura: llegó “Evolución” al espacio de arte del Hilton Mendoza",
@@ -389,7 +431,7 @@
     ],
     "fechaCaducidadActividad": "2027-02-14",
     "status": "CATEGORIZADO",
-    "orden": 19
+    "orden": 21
   },
   {
     "titulo": "Inauguró “Animalurgia”, la muestra de esculturas de Pancho Portnoy",
@@ -410,7 +452,7 @@
     ],
     "resumen": "Inauguró la muestra de esculturas en metal Animalurgia del artista Pancho Portnoy en Maipú.",
     "status": "CATEGORIZADO",
-    "orden": 20
+    "orden": 22
   },
   {
     "titulo": "Animalurgia, la muestra de esculturas en metal de un mendocino que llega a Lunlunta",
@@ -431,7 +473,27 @@
     ],
     "resumen": "Muestra de esculturas en metal Animalurgia del artista mendocino Jacobo Pancho Portnoy en Vash Espacio Cultural.",
     "status": "CATEGORIZADO",
-    "orden": 21
+    "orden": 23
+  },
+  {
+    "titulo": "El Metrotranvía suma seis nuevas estaciones y conecta Mendoza con Benegas",
+    "link": "https://www.godoycruz.gob.ar/metrotranvia-mendoza-estacion-benegas-horarios-recorrido/",
+    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/12/metrotranvia-benegas2.jpeg",
+    "contenido": "El servicio regular del Metrotranvía comenzará a operar en el nuevo tramo entre las estaciones Mendoza y Benegas desde este miércoles 23. De este modo, el transporte público suma cinco kilómetros de vía doble que fortalecen la conectividad urbana en Godoy Cruz\n\nEn esta primera etapa, las formaciones circularán todos los días en el horario de 8 a 21. Asimismo, la frecuencia inicial será de 35 minutos entre cada viaje.\n\nPor otro lado, este esquema provisorio de funcionamiento se mantendrá vigente hasta el próximo 15 de febrero.\n\nNuevas paradas y modalidad de pago\n\nEl flamante recorrido parte desde Pellegrini e incorpora seis paradas estratégicas para los vecinos del departamento . En concreto, las estaciones habilitadas son Chacabuco, Rivadavia, San Vicente, San Martín Sur, Trapiche y Benegas. Gracias a esta extensión, miles de usuarios contarán con una alternativa sustentable y rápida para sus traslados diarios.\n\nRespecto al sistema de cobro, los paradores aún no cuentan con molinetes ni infraestructura inteligente instalada. Por lo tanto, los pasajeros deberán abonar su boleto directamente a bordo de las duplas al momento de subir. Sin embargo, el equipamiento tecnológico se completará durante los próximos meses.\n\nProyección de frecuencias para febrero\n\nUna vez finalizado este período inicial de adaptación, el sistema ferroviario entrará en una fase de optimización operativa. A partir de mediados de febrero, se sumarán nuevas unidades de manera progresiva al circuito. Como resultado, los tiempos de espera disminuirán de forma gradual hasta alcanzar la frecuencia habitual de 10 minutos.\n\nCabe destacar que esta obra representa un avance clave para la movilidad metropolitana y el ordenamiento del tránsito. Además, consolida a Godoy Cruz como un nodo fundamental dentro de la red de transporte público de Mendoza.",
+    "fecha_creacion": "2026-12-22",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2026-12-23/2027-02-15",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2027-02-15",
+    "fechasActividad": [
+      "2026-12-23",
+      "2027-02-15"
+    ],
+    "resumen": "El servicio del Metrotranvía comienza a operar en el nuevo tramo entre Mendoza y Benegas desde este miércoles 23.",
+    "status": "CATEGORIZADO",
+    "orden": 24
   },
   {
     "titulo": "Godoy Cruz acompaña al comercio local con promociones y sorteos en Yrigoyen",
@@ -451,7 +513,28 @@
     ],
     "fechaCaducidadActividad": "2026-12-31",
     "status": "CATEGORIZADO",
-    "orden": 22
+    "orden": 25
+  },
+  {
+    "titulo": "Navidad con los adultos mayores: Godoy Cruz entrega más de 3.000 presentes navideños",
+    "link": "https://www.godoycruz.gob.ar/cajas-navidenas-jubilados-godoy-cruz/",
+    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/12/entrega-de-caja-navidena-jubilados.Costarelli2.jpg",
+    "contenido": "El intendente Diego Costarelli encabezó la distribución de 3.152 unidades que llegarán a 25 Centros de Jubilados y pensionados del Departamento. La iniciativa busca acompañar a las personas mayores y fortalecer el vínculo con las instituciones comunitarias\n\nLa Municipalidad puso en marcha este lunes el operativo de entrega de bolsas con presentes navideños destinations a los Centros de Jubilados y pensionados del Departamento. La propuesta contempla la distribución de 3.152 unidades en 25 instituciones. De manera tal que, el objetivo es acompañar a las personas mayores en las celebraciones de fin de año.\n\nEl intendente Diego Costarelli encabezó el inicio de la iniciativa y compartió un encuentro con vecinos e integrantes de las instituciones beneficiarias. Allí destacó el valor de las personas mayores en la construcción de la identidad comunitaria y la importancia de sostener políticas públicas que promuevan su bienestar y participación.\n\n«Las personas mayores representan la memoria, la experiencia y los valores que sostienen a nuestra comunidad. En Godoy Cruz tenemos la responsabilidad de acompañarlas, escucharlas y generar oportunidades para que sigan participando activamente. Una ciudad que respeta a sus mayores es una ciudad que mira al futuro sin olvidar sus raíces», expresó el jefe comunal.\n\nAcompañamiento y participación durante todo el año\n\nLa entrega de los presentes navideños forma parte de una política de acompañamiento que el Municipio desarrolla de manera sostenida junto a las instituciones que trabajan con personas mayores.\n\nEn este sentido, Godoy Cruz integra el programa Ciudades Amigables con las Personas Mayores, impulsado por la Organización Mundial de la Salud (OMS). Esta iniciativa promueve entornos que favorecen la autonomía, la inclusión y la participación activa, además de contribuir a la protección de los derechos de este sector de la comunidad.\n\nAsí, el trabajo conjunto con los Centros de Jubilados permite fortalecer los espacios de encuentro, integración y contención. Es que, estas instituciones cumplen un papel fundamental en la vida social del Departamento.\n\nTres días de distribución en 25 instituciones\n\nCabe destacar que, el operativo se desarrolla en tres jornadas consecutivas. Por lo que, contempla un cronograma con nueve centros el lunes y ocho instituciones en cada uno de los dos días siguientes.\n\nLunes 21: la primera etapa alcanzó a los centros Segunda Juventud, Clotilde Jacaranda, Eterna Juventud, Barrio Supe Sur, Vivir en Plenitud, Tercera Juventud, Generación Trapiche, Centro de Jubilados y Pensionados Godoy Cruz y Días Felices.\n\nMartes 22: la distribución continuará en Nace una Estrella, Gloria a la Vida, San Bernardo, Rosas de Otoño, Las Orquídeas, 9 de Abril, Corazones Unidos y Teresita Otero.\n\nMiércoles 23: el operativo finalizará en Sueños 3era Edad, 29 de Enero, SUPE H, Los Grandes de Corazón, Reflejos de Luna, El Trébol, Sonrisas Otoñales y Honrar la Vida.\n\nDe esta manera, las 3.152 cajas navideñas llegarán a los 25 Centros de Jubilados y Pensionados del Departamento. La iniciativa busca acompañar en estas fechas especiales a quienes construyeron, con su esfuerzo y experiencia, la historia de la comunidad.",
+    "fecha_creacion": "2026-12-22",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": false,
+    "fecha_actividad": "2026-12-21/2026-12-23",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2026-12-23",
+    "fechasActividad": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "resumen": "La Municipalidad de Godoy Cruz entrega más de 3.000 presentes navideños a 25 Centros de Jubilados del departamento.",
+    "status": "CATEGORIZADO",
+    "orden": 26
   },
   {
     "titulo": "Las escuelas de verano abren sus inscripciones para personas con discapacidad y mayores de 55 años",
@@ -471,7 +554,7 @@
     ],
     "fechaCaducidadActividad": "2027-02-05",
     "status": "CATEGORIZADO",
-    "orden": 23
+    "orden": 27
   },
   {
     "titulo": "Escuelas de verano de Guaymallén: cómo completar la inscripción y qué documentación presentar",
@@ -500,7 +583,7 @@
     ],
     "resumen": "La Municipalidad de Guaymallén detalla cómo completar la inscripción y presentar documentación para las Escuelas de Verano 2026-2027.",
     "status": "CATEGORIZADO",
-    "orden": 24
+    "orden": 28
   },
   {
     "titulo": "Olaya Pescara de Tomba inspira un nuevo concurso de poesía",
@@ -520,7 +603,7 @@
     ],
     "resumen": "Participa en el nuevo concurso de poesía inspirado en la vida de Olaya Pescara de Tomba en Godoy Cruz.",
     "status": "CATEGORIZADO",
-    "orden": 25
+    "orden": 29
   },
   {
     "titulo": "Libros convoca a escritores mendocinos a participar en su Certamen Literario de Poesía 2027",
@@ -541,47 +624,7 @@
     ],
     "resumen": "La editorial LEO Libros convoca a escritores mendocinos a participar en su Certamen Literario de Poesía 2027 hasta el 19 de marzo.",
     "status": "CATEGORIZADO",
-    "orden": 26
-  },
-  {
-    "titulo": "Godoy Cruz rompe barreras y avanza hacia una ciudad Pet Friendly",
-    "link": "https://www.godoycruz.gob.ar/godoy-cruz-rompe-barreras-y-avanza-hacia-una-ciudad-pet-friendly/",
-    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/12/pet-friendly-Costarelli3.jpg",
-    "contenido": "Las mascotas ya forman parte de una nueva manera de vivir la ciudad. Con el programa Amor Animal, el Municipio promueve espacios de encuentro e integración para las familias multiespecie y suma a la emblemática Basílica San Vicente Ferrer a su red Pet Friendly\n\nEl Municipio continúa ampliando las políticas de bienestar animal y promoviendo una convivencia que reconoce a las mascotas como parte de las familias. A través del programa Amor Animal, Godoy Cruz suma nuevos espacios para que vecinos y animales de compañía puedan compartir actividades y disfrutar de la vida comunitaria.\n\nLa iniciativa busca extender esta propuesta a distintos ámbitos de la sociedad. Así, plazas, comercios e instituciones se incorporan progresivamente a una red que promueve el respeto, la inclusión y la tenencia responsable.\n\nLa Basílica San Vicente Ferrer abrió sus puertas a las mascotas\n\nUno de los momentos más significativos fue la declaración oficial de la Basílica San Vicente Ferrer como espacio Pet Friendly. De esta manera, el histórico templo se incorporó a la red de establecimientos que reciben a vecinos acompañados por sus animales de compañía.\n\nDurante el encuentro, el Padre Horacio realizó una bendición especial para las mascotas presentes. Fue una instancia de encuentro que unió a las familias, la comunidad religiosa y las políticas municipales de bienestar animal.\n\nCostarelli destacó la importancia de una ciudad inclusiva\n\nEl intendente Diego Costarelli destacó el alcance de esta iniciativa y el compromiso municipal con el cuidado de los animales.\n\n«Godoy Cruz sigue dando pasos pioneros en Mendoza. Con el programa Amor Animal entendemos que las mascotas son parte fundamental de los hogares. Sumar a una institución tan emblemática como la Basílica San Vicente Ferrer demuestra que podemos construir un departamento más empático, respetuoso e integrado en todos los ámbitos de la vida cotidiana», expresó.\n\nAdemás, remarcó que el compromiso se traduce en servicios gratuitos de vacunación, castración e identificación. También en la apertura de espacios públicos, comercios y templos para compartir la ciudad con las mascotas.\n\nServicios gratuitos y adopciones en la Plaza Mayor\n\nLa jornada «Godoy Cruz, una ciudad Pet Friendly» tuvo como escenario la Plaza Mayor Tomás Godoy Cruz , donde los vecinos participaron de las distintas propuestas.\n\nDurante el encuentro se ofrecieron servicios gratuitos de vacunación antirrábica y desparasitación interna y externa. También se entregaron turnos para castración y se realizaron identificaciones mediante chapitas y microchips para los animales registrados.\n\nAdemás, hubo un espacio destinado a la adopción responsable y actividades recreativas con juegos educativos para niños y niñas. Las propuestas permitieron acercar información sobre el cuidado animal y la importancia de una tenencia consciente.\n\nUn desfile navideño para compartir en familia\n\nEl cierre tuvo un clima festivo con un desfile navideño en el que las familias participaron junto a sus mascotas. También se instaló un rincón fotográfico para guardar recuerdos de una jornada pensada para disfrutar y fortalecer los vínculos con los animales de compañía.\n\nPor otra parte, el Municipio puso en valor el Mapa Pet Friendly, una herramienta digital interactiva que permite identificar plazas, comercios y establecimientos que reciben mascotas en Godoy Cruz.\n\nCon estas acciones, el programa Amor Animal continúa ampliando los espacios de integración y promoviendo una ciudad donde las mascotas también forman parte de la vida cotidiana.",
-    "fecha_creacion": "2026-12-22",
-    "es_actividad": true,
-    "es_garrafa_social": false,
-    "vigente": true,
-    "fecha_actividad": "2026-12-22",
-    "esActividad": true,
-    "fechaCaducidadActividad": "2026-12-22",
-    "fechasActividad": [
-      "2026-12-22"
-    ],
-    "resumen": "Godoy Cruz avanza hacia una ciudad Pet Friendly incorporando la Basílica San Vicente Ferrer y ofreciendo servicios veterinarios gratuitos.",
-    "status": "CATEGORIZADO",
-    "orden": 27
-  },
-  {
-    "titulo": "Navidad con los adultos mayores: Godoy Cruz entrega más de 3.000 presentes navideños",
-    "link": "https://www.godoycruz.gob.ar/cajas-navidenas-jubilados-godoy-cruz/",
-    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/12/entrega-de-caja-navidena-jubilados.Costarelli2.jpg",
-    "contenido": "El intendente Diego Costarelli encabezó la distribución de 3.152 unidades que llegarán a 25 Centros de Jubilados y pensionados del Departamento. La iniciativa busca acompañar a las personas mayores y fortalecer el vínculo con las instituciones comunitarias\n\nLa Municipalidad puso en marcha este lunes el operativo de entrega de bolsas con presentes navideños destinations a los Centros de Jubilados y pensionados del Departamento. La propuesta contempla la distribución de 3.152 unidades en 25 instituciones. De manera tal que, el objetivo es acompañar a las personas mayores en las celebraciones de fin de año.\n\nEl intendente Diego Costarelli encabezó el inicio de la iniciativa y compartió un encuentro con vecinos e integrantes de las instituciones beneficiarias. Allí destacó el valor de las personas mayores en la construcción de la identidad comunitaria y la importancia de sostener políticas públicas que promuevan su bienestar y participación.\n\n«Las personas mayores representan la memoria, la experiencia y los valores que sostienen a nuestra comunidad. En Godoy Cruz tenemos la responsabilidad de acompañarlas, escucharlas y generar oportunidades para que sigan participando activamente. Una ciudad que respeta a sus mayores es una ciudad que mira al futuro sin olvidar sus raíces», expresó el jefe comunal.\n\nAcompañamiento y participación durante todo el año\n\nLa entrega de los presentes navideños forma parte de una política de acompañamiento que el Municipio desarrolla de manera sostenida junto a las instituciones que trabajan con personas mayores.\n\nEn este sentido, Godoy Cruz integra el programa Ciudades Amigables con las Personas Mayores, impulsado por la Organización Mundial de la Salud (OMS). Esta iniciativa promueve entornos que favorecen la autonomía, la inclusión y la participación activa, además de contribuir a la protección de los derechos de este sector de la comunidad.\n\nAsí, el trabajo conjunto con los Centros de Jubilados permite fortalecer los espacios de encuentro, integración y contención. Es que, estas instituciones cumplen un papel fundamental en la vida social del Departamento.\n\nTres días de distribución en 25 instituciones\n\nCabe destacar que, el operativo se desarrolla en tres jornadas consecutivas. Por lo que, contempla un cronograma con nueve centros el lunes y ocho instituciones en cada uno de los dos días siguientes.\n\nLunes 21: la primera etapa alcanzó a los centros Segunda Juventud, Clotilde Jacaranda, Eterna Juventud, Barrio Supe Sur, Vivir en Plenitud, Tercera Juventud, Generación Trapiche, Centro de Jubilados y Pensionados Godoy Cruz y Días Felices.\n\nMartes 22: la distribución continuará en Nace una Estrella, Gloria a la Vida, San Bernardo, Rosas de Otoño, Las Orquídeas, 9 de Abril, Corazones Unidos y Teresita Otero.\n\nMiércoles 23: el operativo finalizará en Sueños 3era Edad, 29 de Enero, SUPE H, Los Grandes de Corazón, Reflejos de Luna, El Trébol, Sonrisas Otoñales y Honrar la Vida.\n\nDe esta manera, las 3.152 cajas navideñas llegarán a los 25 Centros de Jubilados y Pensionados del Departamento. La iniciativa busca acompañar en estas fechas especiales a quienes construyeron, con su esfuerzo y experiencia, la historia de la comunidad.",
-    "fecha_creacion": "2026-12-22",
-    "es_actividad": true,
-    "es_garrafa_social": false,
-    "vigente": false,
-    "fecha_actividad": "2026-12-21/2026-12-23",
-    "esActividad": true,
-    "fechaCaducidadActividad": "2026-12-23",
-    "fechasActividad": [
-      "2026-12-21",
-      "2026-12-22",
-      "2026-12-23"
-    ],
-    "resumen": "La Municipalidad de Godoy Cruz entrega más de 3.000 presentes navideños a 25 Centros de Jubilados del departamento.",
-    "status": "CATEGORIZADO",
-    "orden": 28
+    "orden": 30
   },
   {
     "titulo": "Personas Mayores Convocan a candidatas para la elección de la Reina Departamental de las Personas Mayores 2027 Las inscripciones abrirán el 28 de diciembre y se extenderán hasta el 13 de enero de 2027. Asociaciones, centros de jubilados y clubes de día con sede en la Ciudad de Mendoza podrán postular gratuitamente a sus representantes. diciembre 21, 2026",
@@ -600,46 +643,34 @@
     ],
     "resumen": "Convocatoria a candidatas para la elección de la Reina Departamental de las Personas Mayores 2027 en la Ciudad de Mendoza.",
     "status": "CATEGORIZADO",
-    "orden": 29
+    "orden": 31
   },
   {
-    "titulo": "El Metrotranvía suma seis nuevas estaciones y conecta Mendoza con Benegas",
-    "link": "https://www.godoycruz.gob.ar/metrotranvia-mendoza-estacion-benegas-horarios-recorrido/",
-    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/12/metrotranvia-benegas2.jpeg",
-    "contenido": "El servicio regular del Metrotranvía comenzará a operar en el nuevo tramo entre las estaciones Mendoza y Benegas desde este miércoles 23. De este modo, el transporte público suma cinco kilómetros de vía doble que fortalecen la conectividad urbana en Godoy Cruz\n\nEn esta primera etapa, las formaciones circularán todos los días en el horario de 8 a 21. Asimismo, la frecuencia inicial será de 35 minutos entre cada viaje.\n\nPor otro lado, este esquema provisorio de funcionamiento se mantendrá vigente hasta el próximo 15 de febrero.\n\nNuevas paradas y modalidad de pago\n\nEl flamante recorrido parte desde Pellegrini e incorpora seis paradas estratégicas para los vecinos del departamento . En concreto, las estaciones habilitadas son Chacabuco, Rivadavia, San Vicente, San Martín Sur, Trapiche y Benegas. Gracias a esta extensión, miles de usuarios contarán con una alternativa sustentable y rápida para sus traslados diarios.\n\nRespecto al sistema de cobro, los paradores aún no cuentan con molinetes ni infraestructura inteligente instalada. Por lo tanto, los pasajeros deberán abonar su boleto directamente a bordo de las duplas al momento de subir. Sin embargo, el equipamiento tecnológico se completará durante los próximos meses.\n\nProyección de frecuencias para febrero\n\nUna vez finalizado este período inicial de adaptación, el sistema ferroviario entrará en una fase de optimización operativa. A partir de mediados de febrero, se sumarán nuevas unidades de manera progresiva al circuito. Como resultado, los tiempos de espera disminuirán de forma gradual hasta alcanzar la frecuencia habitual de 10 minutos.\n\nCabe destacar que esta obra representa un avance clave para la movilidad metropolitana y el ordenamiento del tránsito. Además, consolida a Godoy Cruz como un nodo fundamental dentro de la red de transporte público de Mendoza.",
-    "fecha_creacion": "2026-12-22",
+    "titulo": "Destacada Asi funcionarán los servicios municipales en el marco de las fiestas de fin de año La Ciudad informa cómo operarán los distintos espacios y dependencias municipales durante los últimos días de este 2026. diciembre 23, 2026",
+    "link": "https://prensa.ciudaddemendoza.gob.ar/2026/12/23/asi-funcionaran-los-servicios-municipales-en-el-marco-de-las-fiestas-de-fin-de-ano/",
+    "imagen": "https://prensa.ciudaddemendoza.gob.ar/wp-content/uploads/2026/12/IMG_1831-1-2048x1365-1.jpg",
+    "contenido": "La Municipalidad de la Ciudad de Mendoza comunica el esquema de funcionamiento de sus servicios y dependencias con motivo de las celebraciones de Navidad y Año Nuevo .\n\nDurante los jueves 24 y 31, y los días viernes 25 de diciembre y 1 de enero, el edificio de Casa Central permanecerá cerrado y no habrá atención administrativa al público. Sin embargo, el municipio garantizará la prestación de servicios esenciales mediante un esquema de guardias en la mayoría de sus áreas, con el objetivo de asegurar la atención ante cualquier eventualidad y el normal funcionamiento de la Ciudad.\n\nA continuación, se informa el detalle:\n\nCentro emisor de licencias de conducir y Centros de Atención Municipal Jueves 24 y 31, y viernes 25 y 1, cerrado. Línea 147 activa para emergencias de 8 a 18h, para problemas como arbolado, siniestros viales, peligros de derrumbe.\n\nCentros de Salud 24, 25, 31 de diciembre y 1 de enero: Centro de Salud Nº 300 Oñativia realizará guardia de servicios de enfermería las 24 horas y guardia médica de 7.30 a 19 horas.\n\nTanto el Centro de Salud Padre Llorens (Bº San Martín) como el 367 Andino (Bº Andino) y el Área Salud CIC 2 (Bº Soberanía Nacional) permanecerán cerrados durante esos días.\n\nGénero, Mujeres y Diversidad Los servicios y espacios funcionarán a través de las radios de guardia publicadas. Servicio de asesoramiento para las personas que estén atravesando una situación de violencia basada en el género. Números de contacto: 2615092079 – 2615919705 Para situaciones de urgencias de riesgo vital, llamar al 911.\n\nGestión Social Guardia de emergencia del área social: 2614694546 (sólo mensajes escritos). Importante: esta guardia no atiende cortes de agua, de luz, ni caída de árboles o ramas.\n\nParque Deportivo de Montaña 24, 25, 31 de diciembre y 1 de enero: abierto de 8 a 19 horas.\n\nPump Truck 24, 25, 31 de diciembre y 1 de enero: cerrado.\n\nParque Urbano 24, 25, 31 de diciembre y 1 de enero: cerrado.\n\nNatatorios de la Ciudad 24, 25, 31 de diciembre y 1 de enero permanecerán cerrados.\n\nEspacios Culturales MMAMM y Anexo MMAMM: abren sábado y domingo de 16 a 20. Jueves 24 y 31, y viernes 25 y 1, cerrado. Teatro Quintanilla: sin actividad debido a que se están realizando tareas de mantenimiento del teatro. MAF y Ruinas de San Francisco: los sábados 26 de diciembre y 2 de enero, y los domingos 27 y 3: abierto de 15 a 19. Jueves 24 y 31, y viernes 25 y 1, cerrado.\n\nCentros de Atención al Turista Miércoles 24 y 31 de diciembre: los CAT y el Museo Casa de San Martín permanecerán cerrados. El CityBus funcionará medio día, con última salida a las 12.55. Jueves 25 de diciembre y 1 de enero: todos los espacios permanecerán cerrados y el CityBus no prestará servicio.\n\nHigiene Urbana Miércoles 23 y 30. Recolección nocturna normal, servicios de limpieza normal Jueves 24 y 31. Sin recolección nocturna. Servicio de limpieza, guardias permanentes Viernes 25 y 1. Recolección nocturna normal, servicios de limpieza normal Sábados 26 y 2. Sin recolección nocturna. Servicio de limpieza, guardias permanentes Domingos 27 y 3. Recolección nocturna normal, servicios de limpieza normal\n\nComercio Jueves 24 y 31 de diciembre: abierto hasta las 14 horas.\n\nCerrados sin actividad para vecinos – Gimnasios Municipales N° 1, 2, 3, 4, 5, Luis Firpo, Federación Mendocina de Box y Playón B° Sanidad (sólo funciona deporte federado con cita avisada por entrenadores). – Municentros – Jardines maternales – Clubes de día – Talleres sociales – Alfabetización – NIDO – Centros de Integración Comunitaria N° 1, 2, 3 y 4 – ECoS – Salud animal (Móvil veterinario y veterinaria). – Guardia activa de movilidades ante crisis y emergencias sociales.",
+    "fecha_creacion": "2026-12-23",
     "es_actividad": true,
     "es_garrafa_social": false,
     "vigente": true,
-    "fecha_actividad": "2026-12-23/2027-02-15",
+    "fecha_actividad": "2026-12-24/2027-01-02",
     "esActividad": true,
-    "fechaCaducidadActividad": "2027-02-15",
+    "fechaCaducidadActividad": "2027-01-02",
     "fechasActividad": [
-      "2026-12-23",
-      "2027-02-15"
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03"
     ],
-    "resumen": "El servicio del Metrotranvía comienza a operar en el nuevo tramo entre Mendoza y Benegas desde este miércoles 23.",
+    "resumen": "La Ciudad informa el funcionamiento y cronograma de los servicios municipales y dependencias durante las fiestas de fin de año.",
     "status": "CATEGORIZADO",
-    "orden": 30
-  },
-  {
-    "titulo": "Cornejo y Calvente inauguraron la segunda etapa de la renovación integral de calle Mitre",
-    "link": "https://www.guaymallen.gob.ar/cornejo-y-calvente-inauguraron-la-segunda-etapa-de-la-renovacion-integral-de-calle-mitre/",
-    "imagen": "https://www.guaymallen.gob.ar/wp-content/uploads/2026/12/Cornejo-y-Calvente-en-calle-Mitre-8.jpeg",
-    "contenido": "El Gobernador Alfredo Cornejo y el intendente de Guaymallén, Marcos Calvente, inauguraron la segunda etapa de la refuncionalización integral de la calle Mitre , en el tramo comprendido entre Mathus Hoyos y Pedro Molina. Con esta intervención se completa la renovación de una arteria estratégica que nace en la salida del Acceso Sur y constituye una vía alternativa de conexión entre los accesos Sur y Norte, permitiendo vincular Luján de Cuyo con Las Heras.\n\nDe esta manera, quienes circulan desde Luján por el Acceso Sur pueden continuar por calle Mitre hasta llegar al Acceso Norte y dirigirse hacia el aeropuerto sin necesidad de ingresar al Nudo Vial. La obra forma parte del proyecto de recuperación y ordenamiento del espacio público impulsado por la Municipalidad, con financiamiento de fondos propios , y apunta a mejorar la infraestructura urbana, la circulación y la calidad de vida de los vecinos.\n\nDurante la inauguración, Calvente destacó que se trata de una obra muy esperada no solo por los vecinos de la zona y de Guaymallén, sino también por quienes transitan desde distintos puntos de Mendoza. El intendente señaló que esta segunda etapa comprende una extensión de 1,5 kilómetros y complementa la intervención anterior, que incluyó la construcción de un puente sobre el canal Cacique Guaymallén para conectar con Las Heras.\n\nLa inauguración da continuidad a los trabajos realizados por la Municipalidad de Guaymallén sobre esta arteria estratégica del departamento. En septiembre de 2025 se había habilitado la primera etapa, desde Mathus Hoyos hasta Costanera Norte, en la intersección con calle Pescadores.\n\nDe esta manera, calle Mitre estará preparada para absorber mayor cantidad de tráfico vehicular y ese nuevo movimiento también fortalecerá la actividad económica de la zona.\n\nEn este sentido, el jefe comunal hizo hincapié en las características comerciales del sector y en el importante flujo vehicular que registra diariamente. Destacó que la renovación integral de esta arteria tendrá un impacto positivo en toda la zona, tanto para los vecinos como para los comerciantes y quienes circulan habitualmente por el lugar.\n\nLa obra se enmarca en los nuevos lineamientos urbanos establecidos por el Municipio para sus intervenciones integrales , que contemplan no solamente la renovación de las calzadas, sino también la modernización de los servicios, la recuperación del espacio público y la incorporación de infraestructura que favorezca una movilidad más segura y accesible.\n\nEn ese sentido, los trabajos comprendieron la demolición de la calzada existente y la reconstrucción de su estructura, con nueva carpeta de concreto asfáltico modificado, además de la ejecución de cordones, cunetas, banquinas y alcantarillas para optimizar el escurrimiento del agua de lluvia.\n\nTambién se renovaron las redes de agua potable y cloacas , con nuevas cañerías y conexiones domiciliarias, mientras que en los sectores peatonales se reconstruyeron veredas y esquinas, incorporando rampas y ampliaciones para mejorar la accesibilidad. La intervención incluyó nuevos puentes vehiculares y peatonales, apeaderos para el transporte público y una ciclovía sobre la margen oeste de calle Mitre , que permite integrar esta arteria a una movilidad más sustentable.\n\nLa modernización del alumbrado público mediante tecnología LED y la incorporación de forestación, espacios verdes y mobiliario urbano completaron la recuperación del entorno, con mejoras en las condiciones de circulación, visibilidad y permanencia de los vecinos.\n\nAl respecto, Calvente resaltó el carácter integral de la intervención, que abarca tanto aspectos de infraestructura como de urbanismo. Además de la renovación de los servicios esenciales, el intendente destacó la impermeabilización de un canal, la incorporación de nuevas tecnologías de iluminación para reforzar la seguridad y el importante trabajo realizado sobre el arbolado público, que contempló la extracción de ejemplares que representaban un riesgo y la plantación de nuevos árboles.\n\nMás infraestructura y mejores servicios para los vecinos\n\nEn el marco del plan de recuperación integral del espacio público, que comprende además intervenciones en calle Moreno, entre Mitre y Rafael Obligado, y calle Moyano, entre Mitre y Lemos, la Municipalidad de Guaymallén informó importantes avances en materia de infraestructura.\n\nEn las redes sanitarias se completaron 1.960 metros lineales de nuevas cañerías para agua potable y 734,60 metros de red cloacal . Además, se ejecutaron 182 conexiones domiciliarias de agua y 82 de cloacas, con el objetivo de garantizar servicios más eficientes y mejorar las condiciones de funcionamiento del sistema.\n\nEn cuanto a la infraestructura vial, se realizaron 3.954,10 metros cúbicos de excavación y 13.205,13 metros cúbicos de saneamiento y preparación de bases y subbases. La superficie proyectada de intervención con concreto asfáltico y hormigón alcanza los 13.016,57 metros cuadrados .\n\nPor otra parte, se construyeron 5.113,23 metros cuadrados de nuevas veredas y se renovaron 674,75 metros cuadrados de esquinas y apeaderos.\n\nLa ciclovía sobre calle Mitre, desde Pedro Molina hasta Mathus Hoyos, cuenta con 525,50 metros lineales de pavimento de hormigón H21 . A esto se suman 70,37 metros cúbicos de nuevos puentes vehiculares, 763,55 metros lineales de cunetas y alcantarillas revestidas en hormigón y 1.638,11 metros lineales de cordón banquina.\n\nEn materia de alumbrado, se modernizaron 22 luminarias existentes con tecnología LED , nuevas columnas y tendido eléctrico, y se instalaron otras cinco luminarias en calle Mitre, entre Maestros Mendocinos y Moreno, sobre el margen Este.\n\nMás de $2.500 millones de inversión con recursos municipales\n\nEl intendente Marcos Calvente precisó que la intervención demandó una inversión superior a los $2.500 millones, financiada íntegramente con recursos propios de la Municipalidad de Guaymallén .\n\nAsimismo, explicó que esta inauguración constituye una de las últimas entregas del plan bienal de 75 obras , iniciado el año pasado, que comprende distintas intervenciones destinadas a renovar la infraestructura del departamento.\n\nEn cuanto a las próximas inauguraciones, Calvente adelantó que en los próximos días se habilitará calle Urquiza y que, posteriormente, se inaugurarán las obras realizadas en los alrededores de la Terminal de Ómnibus, entre el cierre del año y los primeros días de enero.\n\nLa intervención integral de calle Mitre representa un nuevo avance en la recuperación de la infraestructura urbana de Guaymallén, con una planificación que prioriza la renovación de los servicios esenciales, la accesibilidad y una circulación más segura para peatones, ciclistas y conductores.",
-    "fecha_creacion": "2026-12-22",
-    "es_actividad": true,
-    "es_garrafa_social": false,
-    "vigente": false,
-    "fecha_actividad": "2026-12-22",
-    "esActividad": true,
-    "fechaCaducidadActividad": "2026-12-22",
-    "fechasActividad": [
-      "2026-12-22"
-    ],
-    "resumen": "El Gobernador Alfredo Cornejo y el intendente Marcos Calvente inauguraron la segunda etapa de la renovación de la calle Mitre en Guaymallén.",
-    "status": "CATEGORIZADO",
-    "orden": 31
+    "orden": 32
   },
   {
     "titulo": "La feria emprendedora despliega su creatividad en la Fiesta de la Cerveza",
@@ -656,7 +687,7 @@
     "fechasActividad": [],
     "fechaCaducidadActividad": null,
     "status": "CATEGORIZADO",
-    "orden": 32
+    "orden": 33
   },
   {
     "titulo": "Bardero$ llegará a Mendoza en 2027 con su gira mundial Mala Vida",
@@ -674,7 +705,7 @@
     "fechasActividad": [],
     "fechaCaducidadActividad": null,
     "status": "CATEGORIZADO",
-    "orden": 33
+    "orden": 34
   },
   {
     "titulo": "Tarde de tango y milonga gratis en la Biblioteca Pública General San Martín",
@@ -692,7 +723,7 @@
     "fechasActividad": [],
     "fechaCaducidadActividad": null,
     "status": "CATEGORIZADO",
-    "orden": 34
+    "orden": 35
   },
   {
     "titulo": "Beertruck solidario: la Fiesta de la Cerveza vuelve a colaborar con el Banco de Alimentos",
@@ -709,7 +740,7 @@
     "fechasActividad": [],
     "fechaCaducidadActividad": null,
     "status": "CATEGORIZADO",
-    "orden": 35
+    "orden": 36
   },
   {
     "titulo": "Gobierno La Garrafa en tu Barrio: conocé el cronograma especial para las fiestas y el nuevo valor La Ciudad de Mendoza informa a los vecinos sobre los días, horarios y puntos de venta habilitados para acceder al gas envasado durante Navidad y Año Nuevo. Además, a partir de este fin de semana, la garrafa subsidiada de 10 kilos tendrá un valor de $17.000. diciembre 19, 2026",
@@ -726,7 +757,7 @@
     "fechasActividad": [],
     "resumen": "La Ciudad de Mendoza informa cronograma especial y nuevo valor de $17.000 para la garrafa subsidiada durante las fiestas.",
     "status": "CATEGORIZADO",
-    "orden": 36
+    "orden": 37
   },
   {
     "titulo": "Casiana Torres y Martín Castro despedirán el año en vivo en Luján de Cuyo",
@@ -744,7 +775,7 @@
     "fechasActividad": [],
     "resumen": "Casiana Torres y Martín Castro ofrecerán un concierto de folclore y repertorio cuyano para despedir el año en Luján de Cuyo.",
     "status": "CATEGORIZADO",
-    "orden": 37
+    "orden": 38
   },
   {
     "titulo": "Jardinería: Godoy Cruz suma nuevos vecinos capacitados para el mundo laboral",
@@ -764,7 +795,7 @@
     ],
     "resumen": "La Municipalidad de Godoy Cruz certificó a 27 vecinos que finalizaron el curso de Diseño y Mantenimiento de Jardines.",
     "status": "CATEGORIZADO",
-    "orden": 38
+    "orden": 39
   },
   {
     "titulo": "Cultura Mendoza Negra: una muestra en el MAF invita a recuperar la historia afrodescendiente de la región El Museo del Área Fundacional inaugura este miércoles 2 de diciembre una propuesta museográfica que aborda la esclavitud, el trabajo y los aportes de las poblaciones africanas y afrodescendientes a la cultura cuyana. La apertura es con un conversatorio a cargo de especialistas. noviembre 30, 2026",
@@ -783,7 +814,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-02",
     "status": "CATEGORIZADO",
-    "orden": 39
+    "orden": 40
   },
   {
     "titulo": "El Ballet de San Petersburgo regresa con “El Cascanueces y el Rey de los Ratones”",
@@ -803,7 +834,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-02",
     "status": "CATEGORIZADO",
-    "orden": 40
+    "orden": 41
   },
   {
     "titulo": "El Ascenso Club de Impro presentará una muestra de humor en el Le Parc",
@@ -823,7 +854,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-02",
     "status": "CATEGORIZADO",
-    "orden": 41
+    "orden": 42
   },
   {
     "titulo": "Gobierno Salud animal en los barrios: conocé el cronograma gratuito para diciembre Durante cada miércoles del último mes del año, la Ciudad de Mendoza recorrerá distintos puntos de la capital con vacunación antirrábica y desparasitación para perros y gatos. La propuesta busca facilitar el acceso a la atención preventiva y fomentar el cuidado responsable en toda la comunidad. diciembre 1, 2026",
@@ -842,7 +873,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-02",
     "status": "CATEGORIZADO",
-    "orden": 42
+    "orden": 43
   },
   {
     "titulo": "Asesoría legal gratuita en Godoy Cruz: cuándo y dónde atiende el Móvil Judicial",
@@ -861,7 +892,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-02",
     "status": "CATEGORIZADO",
-    "orden": 43
+    "orden": 44
   },
   {
     "titulo": "Abel Pintos en Mendoza con su \"Buenaventura Tour 2026\"",
@@ -882,7 +913,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-03",
     "status": "CATEGORIZADO",
-    "orden": 44
+    "orden": 45
   },
   {
     "titulo": "Guaymall√©n abre la votaci√≥n para elegir a sus reinas distritales de la Vendimia 2027",
@@ -902,7 +933,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-03",
     "status": "CATEGORIZADO",
-    "orden": 45
+    "orden": 46
   },
   {
     "titulo": "Los Viejos Funcionan: rock & roll, empanadas y vino",
@@ -923,7 +954,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-03",
     "status": "CATEGORIZADO",
-    "orden": 46
+    "orden": 47
   },
   {
     "titulo": "Presentarán el espectáculo Mujeres Argentinas en la Sala Elina Alba",
@@ -943,7 +974,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-03",
     "status": "CATEGORIZADO",
-    "orden": 47
+    "orden": 48
   },
   {
     "titulo": "Lamoladora despide el 2026 con su ritual en formato 360 en Ciudad",
@@ -964,7 +995,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 48
+    "orden": 49
   },
   {
     "titulo": "‚ÄúEvoluci√≥n‚Äù: el Grupo Ensamblados presenta una nueva muestra en el Hotel Hilton Mendoza",
@@ -983,7 +1014,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 49
+    "orden": 50
   },
   {
     "titulo": "“Salvando las distancias”, el estreno teatral que llega a la Nave Cultural",
@@ -1003,7 +1034,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 50
+    "orden": 51
   },
   {
     "titulo": "Anticipate a las fiestas: Se viene un taller de decoración navideña",
@@ -1022,7 +1053,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 51
+    "orden": 52
   },
   {
     "titulo": "El documental sobre la vida del papa Francisco llegará al Cine Teatro Imperial",
@@ -1042,7 +1073,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 52
+    "orden": 53
   },
   {
     "titulo": "Cultura El FLAT 2026 cierra dos meses de arte y tecnología con una jornada de performances y música en vivo Este viernes 4 de diciembre, el Festival Latinoamericano de Arte y Tecnología tendrá su encuentro de cierre en el MMAMM, con clínicas, experiencias inmersivas, conciertos y performances. La propuesta será gratuita, con inscripción previa y reunirá a artistas locales e internacionales. diciembre 2, 2026",
@@ -1061,7 +1092,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 53
+    "orden": 54
   },
   {
     "titulo": "Homenaje gratuito a El hachador de Altos Limpios en la Biblioteca San Martín",
@@ -1081,7 +1112,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 54
+    "orden": 55
   },
   {
     "titulo": "\"Salvando las distancias\" llegará este viernes a la cartelera teatral mendocina",
@@ -1101,7 +1132,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 55
+    "orden": 56
   },
   {
     "titulo": "El elenco Andamios presentará la obra \"Las Fuerzas de la Tierra\" en Ciudad",
@@ -1121,7 +1152,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 56
+    "orden": 57
   },
   {
     "titulo": "Atención y Cercanía La Ciudad invita a participar de una charla gratuita sobre Geobiología en el Coworking Casa Central El encuentro estará a cargo de Philippe Morote, radiestesista y geobiólogo francés. La propuesta permitirá conocer los principales conceptos de esta disciplina y explorar la relación entre los espacios que habitamos y nuestro bienestar. La participación es gratuita, con inscripción previa. diciembre 3, 2026",
@@ -1140,7 +1171,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 57
+    "orden": 58
   },
   {
     "titulo": "Vendimia 2027: se extiende un d√≠a m√°s la votaci√≥n para elegir a las reinas distritales de Guaymall√©n",
@@ -1159,7 +1190,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 58
+    "orden": 59
   },
   {
     "titulo": "El proyecto Dos Copas presentará un espectáculo de boleros",
@@ -1179,7 +1210,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 59
+    "orden": 60
   },
   {
     "titulo": "Fiesta de la Cerveza: cómo llegar, dónde estacionar, qué llevar y cómo comprar anticipadamente",
@@ -1198,7 +1229,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 60
+    "orden": 61
   },
   {
     "titulo": "Hernan Cattaneo cierra la temporada 2026 de Sunsetstrip con dos fechas en Potrerillos",
@@ -1219,7 +1250,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 61
+    "orden": 62
   },
   {
     "titulo": "Barrio Le Parc cierra el a√±o con una gran muestra art√≠stica",
@@ -1238,7 +1269,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 62
+    "orden": 63
   },
   {
     "titulo": "Desarrollo Económico Ya se vive una nueva edición del Outlet de la Ciudad en calle Rivadavia Desde este miércoles 2 y hasta el sábado 5 de diciembre, los comercios del microcentro se suman a la propuesta con descuentos del 30%, 50% y promociones 2x1. Los locales adheridos acompañan la iniciativa con cartelería e imágenes que identifican las ofertas disponibles, invitando a vecinos y turistas a recorrer la zona y aprovechar las oportunidades de compra. diciembre 3, 2026",
@@ -1258,7 +1289,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 63
+    "orden": 64
   },
   {
     "titulo": "Godoy Cruz tendrá un nuevo escenario para las bochas: Boca Juniors inauguró sus canchas sintéticas",
@@ -1277,7 +1308,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 64
+    "orden": 65
   },
   {
     "titulo": "El Flaco Suárez y Daniel Encinas presentarán \"Yo a usted lo conozco\", en Capital",
@@ -1297,7 +1328,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 65
+    "orden": 66
   },
   {
     "titulo": "El Coral Féminas despedirá la temporada 2026 con un concierto gratuito en Capital",
@@ -1317,7 +1348,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 66
+    "orden": 67
   },
   {
     "titulo": "19ª Fiesta Provincial de la Cerveza: cómo funcionará el estacionamiento en el Parque San Vicente",
@@ -1337,7 +1368,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-06",
     "status": "CATEGORIZADO",
-    "orden": 67
+    "orden": 68
   },
   {
     "titulo": "Cultura La Nave Cultural recibirá el III Encuentro de Orquestas Infantiles y Juveniles Unos 145 niños, adolescentes y jóvenes de 4 orquestas de la provincia compartirán este domingo una jornada de formación, intercambio y música. El concierto abierto a toda la comunidad será a las 19, en la Sala 1 de la Nave Cultural, con entrada sin costo. diciembre 1, 2026",
@@ -1356,7 +1387,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-06",
     "status": "CATEGORIZADO",
-    "orden": 68
+    "orden": 69
   },
   {
     "titulo": "“La muerte no les sienta bien” ofrece sus últimas funciones",
@@ -1376,7 +1407,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-06",
     "status": "CATEGORIZADO",
-    "orden": 69
+    "orden": 70
   },
   {
     "titulo": "La obra \"Señales de Humo Negro\" se presentará gratis en la Biblioteca Manuel Belgrano",
@@ -1396,7 +1427,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-06",
     "status": "CATEGORIZADO",
-    "orden": 70
+    "orden": 71
   },
   {
     "titulo": "La Fiesta Provincial de la Cerveza puso primera en el Parque San Vicente",
@@ -1415,7 +1446,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-06",
     "status": "CATEGORIZADO",
-    "orden": 71
+    "orden": 72
   },
   {
     "titulo": "Proyectarán películas góticas gratis en la Biblioteca Manuel Belgrano",
@@ -1435,7 +1466,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-07",
     "status": "CATEGORIZADO",
-    "orden": 72
+    "orden": 73
   },
   {
     "titulo": "Cultura Ya están abiertas las inscripciones online para las candidatas a Reina de la Vendimia de la Ciudad de Mendoza 2027 Hasta el 7 de diciembre, barrios, clubes y organizaciones de la capital podrán presentar a sus postulantes a través de un formulario disponible en la web municipal. El reglamento establece los requisitos y las distintas etapas del proceso de selección. diciembre 1, 2026",
@@ -1454,7 +1485,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-07",
     "status": "CATEGORIZADO",
-    "orden": 73
+    "orden": 74
   },
   {
     "titulo": "Films de culto y una feria gótica en la Biblioteca Manuel Belgrano",
@@ -1473,7 +1504,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-07",
     "status": "CATEGORIZADO",
-    "orden": 74
+    "orden": 75
   },
   {
     "titulo": "Los Totora tocan en Mendoza en LA VIN Malbec Festival",
@@ -1494,7 +1525,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-07",
     "status": "CATEGORIZADO",
-    "orden": 75
+    "orden": 76
   },
   {
     "titulo": "El Parque San Vicente fue una fiesta: más de 20.000 personas bailaron al ritmo de la cumbia",
@@ -1513,7 +1544,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-07",
     "status": "CATEGORIZADO",
-    "orden": 76
+    "orden": 77
   },
   {
     "titulo": "Los himnos de Los Redondos sonarán gratis este lunes en Maipú",
@@ -1533,7 +1564,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-07",
     "status": "CATEGORIZADO",
-    "orden": 77
+    "orden": 78
   },
   {
     "titulo": "Asesoramiento Jurídico El 9 de diciembre se atenderán consultas legales gratuitas en la Ciudad de Mendoza El Centro Móvil de Información Judicial resolverá consultas o dudas este miércoles 9 de diciembre en la plaza Independencia, frente a la Legislatura. El horario de atención será de 9 a 12 horas y se solicita llevar documentación asociada al caso que requiera ser resuelto. diciembre 2, 2026",
@@ -1552,7 +1583,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-09",
     "status": "CATEGORIZADO",
-    "orden": 78
+    "orden": 79
   },
   {
     "titulo": "Guaymall√©n prepara el cierre de a√±o del ciclo Birra and Beats",
@@ -1571,7 +1602,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-09",
     "status": "CATEGORIZADO",
-    "orden": 79
+    "orden": 80
   },
   {
     "titulo": "Cultura Convocatoria para artistas de la Vendimia de la Ciudad de Mendoza 2027 Del 9 al 16 de diciembre estarán abiertas las inscripciones online para participar de las audiciones que definirán el equipo artístico de la Fiesta de la Vendimia de la Capital del próximo año. La convocatoria está dirigida a actores, actrices y bailarines de distintas disciplinas, mayores de 18 años. diciembre 3, 2026",
@@ -1590,7 +1621,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-09",
     "status": "CATEGORIZADO",
-    "orden": 80
+    "orden": 81
   },
   {
     "titulo": "Imperdible: la banda mendocina Anakin ofrecerá un show gratuito en Capital",
@@ -1610,7 +1641,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-09",
     "status": "CATEGORIZADO",
-    "orden": 81
+    "orden": 82
   },
   {
     "titulo": "Olaya Pescara de Tomba: un taller para recuperar su historia a través de la escritura",
@@ -1629,7 +1660,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-10",
     "status": "CATEGORIZADO",
-    "orden": 82
+    "orden": 83
   },
   {
     "titulo": "Gobierno Capacitaciones gratuitas en primeros auxilios para fortalecer la respuesta comunitaria ante emergencias La Ciudad de Mendoza invita a vecinos, vecinas y organizaciones sociales a participar de los encuentros formativos que se dictarán el jueves 10 y viernes 11 de diciembre. La actividad es en el Gimnasio Municipal Nº 3, sin costo y requiere inscripción previa. diciembre 3, 2026",
@@ -1648,7 +1679,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-10",
     "status": "CATEGORIZADO",
-    "orden": 83
+    "orden": 84
   },
   {
     "titulo": "La banda pop mendocina Batos despedirá el año con un show gratuito en Ciudad",
@@ -1668,7 +1699,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-10",
     "status": "CATEGORIZADO",
-    "orden": 84
+    "orden": 85
   },
   {
     "titulo": "Ambiente Nueva capacitación en RCP, DEA y primeros socorros para fortalecer la preparación comunitaria Bomberos Voluntarios de la Ciudad de Mendoza realizará una jornada gratuita para público general. Será el viernes 11 de diciembre en el Microcine Municipal, en el marco del proyecto Menos es más y hay que inscribirse para participar. diciembre 1, 2026",
@@ -1687,7 +1718,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-11",
     "status": "CATEGORIZADO",
-    "orden": 85
+    "orden": 86
   },
   {
     "titulo": "Mendoza será sede del VI Slam Nacional de poesía oral en la Legislatura",
@@ -1707,7 +1738,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-11",
     "status": "CATEGORIZADO",
-    "orden": 86
+    "orden": 87
   },
   {
     "titulo": "El ciclo Vino el Cine proyectará Hombre en llamas en Luján de Cuyo",
@@ -1727,7 +1758,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-11",
     "status": "CATEGORIZADO",
-    "orden": 87
+    "orden": 88
   },
   {
     "titulo": "La Editorial de Filosofía y Letras será distinguida en la Legislatura",
@@ -1747,7 +1778,7 @@
     ],
     "resumen": "La Legislatura de Mendoza declaró de interés la renovación y relanzamiento de la Editorial de la Universidad Nacional de Cuyo.",
     "status": "CATEGORIZADO",
-    "orden": 88
+    "orden": 89
   },
   {
     "titulo": "Se presenta “Reacción en cadena”, las microficciones de Jorge Aguiar",
@@ -1767,7 +1798,7 @@
     ],
     "resumen": "Presentación del libro de microficciones Reacción en cadena del escritor Jorge Aguiar en Mendoza.",
     "status": "CATEGORIZADO",
-    "orden": 89
+    "orden": 90
   },
   {
     "titulo": "Deportes Mendoza Night Trail 2026: aventura nocturna entre senderos y estrellas en el Parque Deportivo de Montaña El sábado 12 de diciembre, la Ciudad de Mendoza será escenario de una competencia de trail running con recorridos de 7 y 15 kilómetros bajo la luz de la luna. La jornada sumará una Expo deportiva, música y entrega de kits con linterna frontal incluida. Las inscripciones están abiertas. diciembre 1, 2026",
@@ -1786,7 +1817,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 90
+    "orden": 91
   },
   {
     "titulo": "Más de 300 artistas interpretarán la “Misa Criolla” en el Santuario de El Challao",
@@ -1806,7 +1837,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 91
+    "orden": 92
   },
   {
     "titulo": "Cultura Música en Movimiento en el MAF: una experiencia musical única con la fuerza de 20 guitarras El sábado 12 de diciembre, el Museo del Área Fundacional será escenario de un concierto que reunirá a más de 20 guitarristas de distintos puntos del mundo. Una propuesta que combina música instrumental, improvisaciones, composiciones originales y movimiento para ofrecer un espectáculo diferente. diciembre 2, 2026",
@@ -1825,7 +1856,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 92
+    "orden": 93
   },
   {
     "titulo": "Guaymall√©n abre la convocatoria de artistas para la fiesta departamental de la Vendimia 2027",
@@ -1844,7 +1875,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 93
+    "orden": 94
   },
   {
     "titulo": "El Cristoforo Colombo presenta “La ciudad y sus muertos”, el libro póstumo de Nadim Calvin",
@@ -1863,7 +1894,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 94
+    "orden": 95
   },
   {
     "titulo": "Gobierno Ciudad Vegetariana vuelve a la Plazoleta Vergara con gastronomía, talleres y un encuentro de “mini chefs” La tercera edición se realizará el sábado 12 de diciembre, de 11 a 20, con propuestas para toda la familia. Habrá stands gastronómicos, actividades, arte, diseño y un encuentro de cocina destinado a niños y niñas. La entrada es sin costo. diciembre 5, 2026",
@@ -1882,7 +1913,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 95
+    "orden": 96
   },
   {
     "titulo": "Mario Araniti presentará su libro Cabos sueltos gratis en Godoy Cruz",
@@ -1902,7 +1933,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 96
+    "orden": 97
   },
   {
     "titulo": "Ciclo Piedranube cierra el año en Mendoza con María Ezquiaga y Jero Flores",
@@ -1923,7 +1954,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 97
+    "orden": 98
   },
   {
     "titulo": "Valentín Suárez Duek presentará su nueva música en Ciudad de Mendoza",
@@ -1943,7 +1974,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 98
+    "orden": 99
   },
   {
     "titulo": "La Mendoza que desapareció bajo los escombros revive en la novela póstuma de Nadim Calvin",
@@ -1963,7 +1994,7 @@
     ],
     "resumen": "Presentación póstuma de la novela \"La ciudad y sus muertos\" de Nadim Calvin en Godoy Cruz.",
     "status": "CATEGORIZADO",
-    "orden": 99
+    "orden": 100
   },
   {
     "titulo": "La banda Piills tocará gratis en la Arístides seguida de una jam abierta",
@@ -1983,7 +2014,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-13",
     "status": "CATEGORIZADO",
-    "orden": 100
+    "orden": 101
   },
   {
     "titulo": "Cultura El Ballet Contemporáneo de la Ciudad celebra 17 años con una obra inspirada en Frida Kahlo El elenco municipal festejará su aniversario con “Frida Kahlo: Raíz y espinas”, una propuesta de danza contemporánea que recorre la vida, las pasiones y la fuerza creadora de la artista mexicana. La función será el domingo 13 de diciembre, a las 21, en el Teatro Mendoza, con entrada sin costo. diciembre 4, 2026",
@@ -2002,7 +2033,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-13",
     "status": "CATEGORIZADO",
-    "orden": 101
+    "orden": 102
   },
   {
     "titulo": "Guaymall√©n presenta ‚ÄúModo Verano‚Äù, una propuesta para disfrutar del deporte, el bienestar y la recreaci√≥n",
@@ -2021,7 +2052,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-14",
     "status": "CATEGORIZADO",
-    "orden": 102
+    "orden": 103
   },
   {
     "titulo": "Verano ‚ÄúRe Copado‚Äù: Guaymall√©n abre las preinscripciones para ni√±os, adolescentes, adultos y personas mayores",
@@ -2041,7 +2072,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-14",
     "status": "CATEGORIZADO",
-    "orden": 103
+    "orden": 104
   },
   {
     "titulo": "“Tu historia en mis maletas”, una honda mirada sobre la adopción",
@@ -2061,7 +2092,7 @@
     ],
     "resumen": "Presentación del libro “Tu historia en mis maletas” de Antonella Denis Cola en la Biblioteca General San Martín.",
     "status": "CATEGORIZADO",
-    "orden": 104
+    "orden": 105
   },
   {
     "titulo": "Llega el Concierto de Navidad 2026: música, celebración y compromiso solidario Park Hyatt Mendoza",
@@ -2082,7 +2113,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-17",
     "status": "CATEGORIZADO",
-    "orden": 105
+    "orden": 106
   },
   {
     "titulo": "La Biblioteca Almafuerte te invita a crear tu propia tarjeta de fin de a√±o",
@@ -2102,7 +2133,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-18",
     "status": "CATEGORIZADO",
-    "orden": 106
+    "orden": 107
   },
   {
     "titulo": "Cultura La Noche de las Librerías convirtió al centro mendocino en un paseo de encuentro con los libros Con la participación de 14 librerías, la propuesta convocó a vecinos y turistas a recorrer distintos espacios del centro de la Ciudad, disfrutar de presentaciones de autores, lecturas, talleres, música y actividades especiales en torno al universo literario. diciembre 21, 2026",
@@ -2121,7 +2152,7 @@
     ],
     "resumen": "La Noche de las Librerías transformó el centro mendocino en un paseo literario con presentaciones, talleres y música.",
     "status": "CATEGORIZADO",
-    "orden": 107
+    "orden": 108
   },
   {
     "titulo": "Desarrollo Económico Ulpiano Suarez encabezó el cierre de los Talleres de Producción Textil del programa Pre Enlace Plus La Ciudad de Mendoza fue anfitriona de la jornada final que reunió a participantes de distintos puntos de la provincia en el NIDO del barrio Flores Olivares. El intendente y la subsecretaria de Empleo y Capacitación, Emilce Vega Espinoza, destacaron el esfuerzo de las emprendedoras y el valor de generar oportunidades concretas de autonomía laboral. diciembre 18, 2026",
@@ -2140,7 +2171,7 @@
     ],
     "resumen": "Ulpiano Suarez encabezó el cierre de los Talleres de Producción Textil del programa Pre Enlace Plus en el barrio Flores Olivares.",
     "status": "CATEGORIZADO",
-    "orden": 108
+    "orden": 109
   },
   {
     "titulo": "Vecinos crearon sus postales de fin de año en la Biblioteca Almafuerte",
@@ -2160,7 +2191,7 @@
     ],
     "resumen": "Vecinos participaron en la Biblioteca Almafuerte creando postales de fin de año personalizadas.",
     "status": "CATEGORIZADO",
-    "orden": 109
+    "orden": 110
   },
   {
     "titulo": "“Jazz bajo las estrellas”: Lilen Graziosi y Sebastián Kusselman despiden el año en Casa Bohemia",
@@ -2180,7 +2211,7 @@
     ],
     "resumen": "Lilen Graziosi y Sebastián Kusselman despiden el año con un show de jazz y cena en Casa Bohemia.",
     "status": "CATEGORIZADO",
-    "orden": 110
+    "orden": 111
   },
   {
     "titulo": "Llega “La Noche de las Librerías” para los amantes de la lectura",
@@ -2200,7 +2231,7 @@
     ],
     "resumen": "Se realizará La Noche de las Librerías en Ciudad con presentaciones de autores, talleres, música, sorteos y degustaciones.",
     "status": "CATEGORIZADO",
-    "orden": 111
+    "orden": 112
   },
   {
     "titulo": "¡La Mona Jiménez llega a Mendoza con \"El baile + grande del universo\"!",
@@ -2221,7 +2252,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-19",
     "status": "CATEGORIZADO",
-    "orden": 112
+    "orden": 113
   },
   {
     "titulo": "Turismo La Ciudad invita a cerrar el 2026 con una experiencia astronómica especial La actividad se realizará el próximo 19 de diciembre y no tiene costo. Los cupos son limitados. diciembre 2, 2026",
@@ -2240,7 +2271,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-19",
     "status": "CATEGORIZADO",
-    "orden": 113
+    "orden": 114
   },
   {
     "titulo": "Turismo Día de Campo San Rafael Aventura: vení a disfrutar la naturaleza en el sur mendocino La cita será el sábado 19 de diciembre, desde las 5.30 horas, con una duración aproximada de 16 horas. diciembre 2, 2026",
@@ -2259,7 +2290,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-19",
     "status": "CATEGORIZADO",
-    "orden": 114
+    "orden": 115
   },
   {
     "titulo": "Roxband despide el año en Mendoza con un tributo imperdible a Roxette en 23 Ríos",
@@ -2280,7 +2311,7 @@
     ],
     "resumen": "Roxband ofreció un tributo a Roxette despidiendo el año en 23 Ríos, Luján de Cuyo.",
     "status": "CATEGORIZADO",
-    "orden": 115
+    "orden": 116
   },
   {
     "titulo": "Daniel Quiroga despide el año con \"Cuentos infantiles para adultos\" en Cálamo & Papiro",
@@ -2301,7 +2332,7 @@
     ],
     "resumen": "El actor Daniel Quiroga despide el año con su unipersonal Cuentos infantiles para adultos en Luján de Cuyo.",
     "status": "CATEGORIZADO",
-    "orden": 116
+    "orden": 117
   },
   {
     "titulo": "Dos obras de “Habitar la Escena” llegan a la Biblioteca Manuel Belgrano",
@@ -2321,7 +2352,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-20",
     "status": "CATEGORIZADO",
-    "orden": 117
+    "orden": 118
   },
   {
     "titulo": "Cultura Comenzó “Navidad en la Ciudad” desde la pérgola de la Peatonal La Ciudad de Mendoza dio inicio a los festejos navideños en el centro mendocino junto a los comercios, Papá Noel y una programación artística que convocó a niños, niñas y familias. También hubo un sorteo de premios y una propuesta solidaria a beneficio del Banco de Alimentos. diciembre 20, 2026",
@@ -2340,7 +2371,7 @@
     ],
     "resumen": "La Ciudad de Mendoza dio inicio a los festejos navideños en la peatonal con música, sorpresas y propuestas solidarias.",
     "status": "CATEGORIZADO",
-    "orden": 118
+    "orden": 119
   },
   {
     "titulo": "El Mercado Navideño de Flor de Feria ofrecerá muchas sorpresas",
@@ -2361,7 +2392,7 @@
     ],
     "resumen": "El Mercado Navideño de Flor de Feria y Despliega Feria se realizó los días 18, 19 y 20 de diciembre en Planta Uno con emprendedores, talleres y gastronomía.",
     "status": "CATEGORIZADO",
-    "orden": 119
+    "orden": 120
   },
   {
     "titulo": "Flor de Feria y Despliega: mercado navideño en Planta Uno",
@@ -2383,7 +2414,7 @@
     ],
     "resumen": "Flor de Feria y Despliega realizaron un mercado navideño en Planta Uno, Godoy Cruz, con emprendedores, talleres y gastronomía.",
     "status": "CATEGORIZADO",
-    "orden": 120
+    "orden": 121
   },
   {
     "titulo": "La Mona Jiménez celebró sus 60 años en la música con una fiesta a puro cuarteto",
@@ -2404,7 +2435,7 @@
     ],
     "resumen": "La Mona Jiménez celebró sus 60 años en la música con un multitudinario show de cuarteto en Las Heras, Mendoza.",
     "status": "CATEGORIZADO",
-    "orden": 121
+    "orden": 122
   },
   {
     "titulo": "Un coro ciudadano de 100 vecinos se sumará al concierto de Navidad de la Fundación Pianoforte",
@@ -2425,7 +2456,7 @@
     ],
     "resumen": "La Fundación Pianoforte realizó su concierto de Navidad en la Escuela Hogar con un coro ciudadano de 100 vecinos.",
     "status": "CATEGORIZADO",
-    "orden": 122
+    "orden": 123
   },
   {
     "titulo": "Intendente Aplausos, medallas y música electrónica: homenaje a quienes cumplen 30 años de servicio en el municipio En el marco del 158° aniversario de la Ciudad de Mendoza, el intendente Ulpiano Suarez encabezó el emotivo acto de reconocimiento a empleados y empleadas con tres décadas de trayectoria. La ceremonia tuvo lugar en el Microcine Municipal y contó con la participación de familiares, funcionarios y la musicalización en vivo de un DJ. diciembre 21, 2026",
@@ -2444,6 +2475,84 @@
     ],
     "resumen": "El intendente Ulpiano Suarez encabezó un emotivo acto de reconocimiento a empleados municipales con 30 años de servicio.",
     "status": "CATEGORIZADO",
-    "orden": 123
+    "orden": 124
+  },
+  {
+    "titulo": "“Voy a dejar de tocar”: la inesperada decisión de Fito Páez en pleno recital en Rosario",
+    "link": "https://www.diariomendoza.com.ar/entretenimiento/voy-dejar-tocar-inesperada-decision-fito-paez-pleno-recital-rosario-n190335",
+    "imagen": "https://statics.diariomendoza.com.ar/2025/03/67e6346bd1d58.jpg",
+    "contenido": "Durante su presentación en el Anfiteatro Municipal Humberto de Nito , en Rosario, Fito Páez sorprendió a los asistentes al anunciar que se retirará temporalmente de los escenarios durante 2027 . El músico explicó que utilizará ese período para dedicarse a estudiar música , componer para orquestas y formarse en dirección sinfónica. \"Me parece que la música es un terreno todavía misterioso para cualquiera de nosotros. Entonces estudiarla, poder dirigir orquestas y componer para ellas me parece algo que no hice y no quiero morir sin dejar una obra hecha en ese terreno\", expresó ante el público.\n\nAnte la reacción inmediata de los espectadores, el rosarino aclaró entre risas que la pausa no será absoluta, ya que sostendrá tres compromisos previamente agendados para abril de 2027 , aunque no precisó en qué ciudades ni salas se realizarán. Asimismo, dejó abierta la expectativa respecto a su vuelta a la actividad en vivo: \"En 2028 no puedo decir nada, pero voy a venir con todo\", adelantó en medio de una ovación.\n\nEl anuncio se produjo al inicio de una serie de tres recitales programados en el Parque Urquiza de su ciudad natal. Las dos funciones restantes se llevarán a cabo este domingo 20 y el martes 22 de diciembre , fecha que reemplaza al show originalmente reprogramado a causa de las tormentas.",
+    "fecha_publicacion": "2026-12-20T21:19:00-03:00",
+    "fecha_creacion": "2026-12-22",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2026-12-20/2026-12-22",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2026-12-22",
+    "fechasActividad": [
+      "2026-12-20",
+      "2026-12-22"
+    ],
+    "resumen": "Fito Páez anunció en Rosario una pausa temporal en sus recitales durante 2027 para dedicarse a estudiar y componer música sinfónica.",
+    "status": "CATEGORIZADO",
+    "orden": 125
+  },
+  {
+    "titulo": "“De la bodega a tu restó” cerró el año con una noche especial, dedicada al vermut",
+    "link": "https://www.guaymallen.gob.ar/de-la-bodega-a-tu-resto-cerro-el-ano-con-una-noche-especial-dedicada-al-vermut/",
+    "imagen": "https://www.guaymallen.gob.ar/wp-content/uploads/2026/12/De-la-Bodega-a-tu-resto-2-scaled.jpg",
+    "contenido": "Con una velada llena de sabores y buena música, el ciclo “De la bodega a tu restó” cerró su temporada 2026 en el Café Bar Hipólito , ubicado en el Paseo Las Cortaderas . El gran protagonista de la noche fue el vermut, una bebida con historia que hoy vuelve a pisar fuerte en la gastronomía local.\n\nEn esta edición especial, Vermut Giovanni —una de las vermuterías referentes de Guaymallén— compartió sus diferentes etiquetas con los asistentes, guiándolos en un recorrido por los aromas, sabores y matices que caracterizan su producción.\n\nPara maridar la experiencia, el bar anfitrión desplegó una carta diseñada exclusivamente para el evento, sumando promociones y platos especiales.\n\nEl evento se completó con música en vivo, de la mano del ensamble de funk de la Escuela de Rock Mario Mátar, que animó el encuentro hasta el final.\n\nDe esta manera, se despidió un nuevo año de una iniciativa que busca seguir tendiendo puentes entre los productores y el sector gastronómico del departamento, potenciando la visibilidad de las elaboraciones locales y sumando propuestas culturales y turísticas para disfrutar en Guaymallén.",
+    "fecha_creacion": "2026-12-22",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": false,
+    "fecha_actividad": "2026-12-22",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2026-12-22",
+    "fechasActividad": [
+      "2026-12-22"
+    ],
+    "resumen": "El ciclo “De la bodega a tu restó” cerró su temporada 2026 con una velada dedicada al vermut en Guaymallén.",
+    "status": "CATEGORIZADO",
+    "orden": 126
+  },
+  {
+    "titulo": "Godoy Cruz rompe barreras y avanza hacia una ciudad Pet Friendly",
+    "link": "https://www.godoycruz.gob.ar/godoy-cruz-rompe-barreras-y-avanza-hacia-una-ciudad-pet-friendly/",
+    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/12/pet-friendly-Costarelli3.jpg",
+    "contenido": "Las mascotas ya forman parte de una nueva manera de vivir la ciudad. Con el programa Amor Animal, el Municipio promueve espacios de encuentro e integración para las familias multiespecie y suma a la emblemática Basílica San Vicente Ferrer a su red Pet Friendly\n\nEl Municipio continúa ampliando las políticas de bienestar animal y promoviendo una convivencia que reconoce a las mascotas como parte de las familias. A través del programa Amor Animal, Godoy Cruz suma nuevos espacios para que vecinos y animales de compañía puedan compartir actividades y disfrutar de la vida comunitaria.\n\nLa iniciativa busca extender esta propuesta a distintos ámbitos de la sociedad. Así, plazas, comercios e instituciones se incorporan progresivamente a una red que promueve el respeto, la inclusión y la tenencia responsable.\n\nLa Basílica San Vicente Ferrer abrió sus puertas a las mascotas\n\nUno de los momentos más significativos fue la declaración oficial de la Basílica San Vicente Ferrer como espacio Pet Friendly. De esta manera, el histórico templo se incorporó a la red de establecimientos que reciben a vecinos acompañados por sus animales de compañía.\n\nDurante el encuentro, el Padre Horacio realizó una bendición especial para las mascotas presentes. Fue una instancia de encuentro que unió a las familias, la comunidad religiosa y las políticas municipales de bienestar animal.\n\nCostarelli destacó la importancia de una ciudad inclusiva\n\nEl intendente Diego Costarelli destacó el alcance de esta iniciativa y el compromiso municipal con el cuidado de los animales.\n\n«Godoy Cruz sigue dando pasos pioneros en Mendoza. Con el programa Amor Animal entendemos que las mascotas son parte fundamental de los hogares. Sumar a una institución tan emblemática como la Basílica San Vicente Ferrer demuestra que podemos construir un departamento más empático, respetuoso e integrado en todos los ámbitos de la vida cotidiana», expresó.\n\nAdemás, remarcó que el compromiso se traduce en servicios gratuitos de vacunación, castración e identificación. También en la apertura de espacios públicos, comercios y templos para compartir la ciudad con las mascotas.\n\nServicios gratuitos y adopciones en la Plaza Mayor\n\nLa jornada «Godoy Cruz, una ciudad Pet Friendly» tuvo como escenario la Plaza Mayor Tomás Godoy Cruz , donde los vecinos participaron de las distintas propuestas.\n\nDurante el encuentro se ofrecieron servicios gratuitos de vacunación antirrábica y desparasitación interna y externa. También se entregaron turnos para castración y se realizaron identificaciones mediante chapitas y microchips para los animales registrados.\n\nAdemás, hubo un espacio destinado a la adopción responsable y actividades recreativas con juegos educativos para niños y niñas. Las propuestas permitieron acercar información sobre el cuidado animal y la importancia de una tenencia consciente.\n\nUn desfile navideño para compartir en familia\n\nEl cierre tuvo un clima festivo con un desfile navideño en el que las familias participaron junto a sus mascotas. También se instaló un rincón fotográfico para guardar recuerdos de una jornada pensada para disfrutar y fortalecer los vínculos con los animales de compañía.\n\nPor otra parte, el Municipio puso en valor el Mapa Pet Friendly, una herramienta digital interactiva que permite identificar plazas, comercios y establecimientos que reciben mascotas en Godoy Cruz.\n\nCon estas acciones, el programa Amor Animal continúa ampliando los espacios de integración y promoviendo una ciudad donde las mascotas también forman parte de la vida cotidiana.",
+    "fecha_creacion": "2026-12-22",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2026-12-22",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2026-12-22",
+    "fechasActividad": [
+      "2026-12-22"
+    ],
+    "resumen": "Godoy Cruz avanza hacia una ciudad Pet Friendly incorporando la Basílica San Vicente Ferrer y ofreciendo servicios veterinarios gratuitos.",
+    "status": "CATEGORIZADO",
+    "orden": 127
+  },
+  {
+    "titulo": "Cornejo y Calvente inauguraron la segunda etapa de la renovación integral de calle Mitre",
+    "link": "https://www.guaymallen.gob.ar/cornejo-y-calvente-inauguraron-la-segunda-etapa-de-la-renovacion-integral-de-calle-mitre/",
+    "imagen": "https://www.guaymallen.gob.ar/wp-content/uploads/2026/12/Cornejo-y-Calvente-en-calle-Mitre-8.jpeg",
+    "contenido": "El Gobernador Alfredo Cornejo y el intendente de Guaymallén, Marcos Calvente, inauguraron la segunda etapa de la refuncionalización integral de la calle Mitre , en el tramo comprendido entre Mathus Hoyos y Pedro Molina. Con esta intervención se completa la renovación de una arteria estratégica que nace en la salida del Acceso Sur y constituye una vía alternativa de conexión entre los accesos Sur y Norte, permitiendo vincular Luján de Cuyo con Las Heras.\n\nDe esta manera, quienes circulan desde Luján por el Acceso Sur pueden continuar por calle Mitre hasta llegar al Acceso Norte y dirigirse hacia el aeropuerto sin necesidad de ingresar al Nudo Vial. La obra forma parte del proyecto de recuperación y ordenamiento del espacio público impulsado por la Municipalidad, con financiamiento de fondos propios , y apunta a mejorar la infraestructura urbana, la circulación y la calidad de vida de los vecinos.\n\nDurante la inauguración, Calvente destacó que se trata de una obra muy esperada no solo por los vecinos de la zona y de Guaymallén, sino también por quienes transitan desde distintos puntos de Mendoza. El intendente señaló que esta segunda etapa comprende una extensión de 1,5 kilómetros y complementa la intervención anterior, que incluyó la construcción de un puente sobre el canal Cacique Guaymallén para conectar con Las Heras.\n\nLa inauguración da continuidad a los trabajos realizados por la Municipalidad de Guaymallén sobre esta arteria estratégica del departamento. En septiembre de 2025 se había habilitado la primera etapa, desde Mathus Hoyos hasta Costanera Norte, en la intersección con calle Pescadores.\n\nDe esta manera, calle Mitre estará preparada para absorber mayor cantidad de tráfico vehicular y ese nuevo movimiento también fortalecerá la actividad económica de la zona.\n\nEn este sentido, el jefe comunal hizo hincapié en las características comerciales del sector y en el importante flujo vehicular que registra diariamente. Destacó que la renovación integral de esta arteria tendrá un impacto positivo en toda la zona, tanto para los vecinos como para los comerciantes y quienes circulan habitualmente por el lugar.\n\nLa obra se enmarca en los nuevos lineamientos urbanos establecidos por el Municipio para sus intervenciones integrales , que contemplan no solamente la renovación de las calzadas, sino también la modernización de los servicios, la recuperación del espacio público y la incorporación de infraestructura que favorezca una movilidad más segura y accesible.\n\nEn ese sentido, los trabajos comprendieron la demolición de la calzada existente y la reconstrucción de su estructura, con nueva carpeta de concreto asfáltico modificado, además de la ejecución de cordones, cunetas, banquinas y alcantarillas para optimizar el escurrimiento del agua de lluvia.\n\nTambién se renovaron las redes de agua potable y cloacas , con nuevas cañerías y conexiones domiciliarias, mientras que en los sectores peatonales se reconstruyeron veredas y esquinas, incorporando rampas y ampliaciones para mejorar la accesibilidad. La intervención incluyó nuevos puentes vehiculares y peatonales, apeaderos para el transporte público y una ciclovía sobre la margen oeste de calle Mitre , que permite integrar esta arteria a una movilidad más sustentable.\n\nLa modernización del alumbrado público mediante tecnología LED y la incorporación de forestación, espacios verdes y mobiliario urbano completaron la recuperación del entorno, con mejoras en las condiciones de circulación, visibilidad y permanencia de los vecinos.\n\nAl respecto, Calvente resaltó el carácter integral de la intervención, que abarca tanto aspectos de infraestructura como de urbanismo. Además de la renovación de los servicios esenciales, el intendente destacó la impermeabilización de un canal, la incorporación de nuevas tecnologías de iluminación para reforzar la seguridad y el importante trabajo realizado sobre el arbolado público, que contempló la extracción de ejemplares que representaban un riesgo y la plantación de nuevos árboles.\n\nMás infraestructura y mejores servicios para los vecinos\n\nEn el marco del plan de recuperación integral del espacio público, que comprende además intervenciones en calle Moreno, entre Mitre y Rafael Obligado, y calle Moyano, entre Mitre y Lemos, la Municipalidad de Guaymallén informó importantes avances en materia de infraestructura.\n\nEn las redes sanitarias se completaron 1.960 metros lineales de nuevas cañerías para agua potable y 734,60 metros de red cloacal . Además, se ejecutaron 182 conexiones domiciliarias de agua y 82 de cloacas, con el objetivo de garantizar servicios más eficientes y mejorar las condiciones de funcionamiento del sistema.\n\nEn cuanto a la infraestructura vial, se realizaron 3.954,10 metros cúbicos de excavación y 13.205,13 metros cúbicos de saneamiento y preparación de bases y subbases. La superficie proyectada de intervención con concreto asfáltico y hormigón alcanza los 13.016,57 metros cuadrados .\n\nPor otra parte, se construyeron 5.113,23 metros cuadrados de nuevas veredas y se renovaron 674,75 metros cuadrados de esquinas y apeaderos.\n\nLa ciclovía sobre calle Mitre, desde Pedro Molina hasta Mathus Hoyos, cuenta con 525,50 metros lineales de pavimento de hormigón H21 . A esto se suman 70,37 metros cúbicos de nuevos puentes vehiculares, 763,55 metros lineales de cunetas y alcantarillas revestidas en hormigón y 1.638,11 metros lineales de cordón banquina.\n\nEn materia de alumbrado, se modernizaron 22 luminarias existentes con tecnología LED , nuevas columnas y tendido eléctrico, y se instalaron otras cinco luminarias en calle Mitre, entre Maestros Mendocinos y Moreno, sobre el margen Este.\n\nMás de $2.500 millones de inversión con recursos municipales\n\nEl intendente Marcos Calvente precisó que la intervención demandó una inversión superior a los $2.500 millones, financiada íntegramente con recursos propios de la Municipalidad de Guaymallén .\n\nAsimismo, explicó que esta inauguración constituye una de las últimas entregas del plan bienal de 75 obras , iniciado el año pasado, que comprende distintas intervenciones destinadas a renovar la infraestructura del departamento.\n\nEn cuanto a las próximas inauguraciones, Calvente adelantó que en los próximos días se habilitará calle Urquiza y que, posteriormente, se inaugurarán las obras realizadas en los alrededores de la Terminal de Ómnibus, entre el cierre del año y los primeros días de enero.\n\nLa intervención integral de calle Mitre representa un nuevo avance en la recuperación de la infraestructura urbana de Guaymallén, con una planificación que prioriza la renovación de los servicios esenciales, la accesibilidad y una circulación más segura para peatones, ciclistas y conductores.",
+    "fecha_creacion": "2026-12-22",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": false,
+    "fecha_actividad": "2026-12-22",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2026-12-22",
+    "fechasActividad": [
+      "2026-12-22"
+    ],
+    "resumen": "El Gobernador Alfredo Cornejo y el intendente Marcos Calvente inauguraron la segunda etapa de la renovación de la calle Mitre en Guaymallén.",
+    "status": "CATEGORIZADO",
+    "orden": 128
   }
 ]
