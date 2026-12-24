@@ -101,6 +101,26 @@
     "orden": 5
   },
   {
+    "titulo": "Alejandro Lerner regresará a Mendoza en 2027 con la gira de Volver a empezar",
+    "link": "https://www.diariomendoza.com.ar/entretenimiento/alejandro-lerner-regresara-mendoza-2027-gira-volver-empezar-n190817",
+    "imagen": "https://statics.diariomendoza.com.ar/2026/12/6b2c566515318.jpeg",
+    "contenido": "El cantautor y compositor argentino Alejandro Lerner regresará a Mendoza el domingo 16 de mayo de 2027 para presentarse en el Arena Maipú Stadium . La cita formará parte de Volver a empezar – World Tour 2027 , una gira internacional que lo llevará por distintos escenarios del país y del mundo para conmemorar los 30 años de uno de los hitos centrales de su discografía.\n\nSegún se adelantó sobre el espectáculo , el concierto propondrá un recorrido musical y emotivo por los temas más emblemáticos de sus más de cinco décadas de carrera, articulando los clásicos que lo consagraron desde comienzos de los años ochenta —como Todo a pulmón , Juntos para siempre o Secretos — con el repertorio que acompaña su presente artístico.\n\nCompuesta en mayo de 1997 para la serie televisiva RRDT , Volver a empezar le valió a Lerner un premio Martín Fierro y terminó dando nombre a la reedición de su álbum de ese año. Distinguido con el Latin Grammy a la Excelencia Musical 2024 y reconocido como Personalidad Emérita de la Cultura en 2025, el músico porteño volverá a encontrarse con el público mendocino en una fecha dedicada a celebrar la vigencia de su obra.",
+    "fecha_publicacion": "2026-12-23T20:19:00-03:00",
+    "fecha_creacion": "2026-12-24",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2027-05-16",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2027-05-16",
+    "fechasActividad": [
+      "2027-05-16"
+    ],
+    "resumen": "Alejandro Lerner se presentará el 16 de mayo de 2027 en el Arena Maipú Stadium con su gira Volver a empezar.",
+    "status": "CATEGORIZADO",
+    "orden": 6
+  },
+  {
     "titulo": "WRRN, PPC y Doze abrirán el 2027 en el ciclo Xfavornoise",
     "link": "https://www.diariomendoza.com.ar/entretenimiento/wrrn-ppc-doze-abriran-2027-ciclo-xfavornoise-n190331",
     "imagen": "https://statics.diariomendoza.com.ar/2026/12/6b286e03e3826.jpg",
@@ -118,7 +138,7 @@
     ],
     "resumen": "La escena independiente mendocina abrirá la agenda 2027 el sábado 2 de enero con el ciclo Xfavornoise en Foxy Live Bar.",
     "status": "CATEGORIZADO",
-    "orden": 6
+    "orden": 7
   },
   {
     "titulo": "Doze estrenó \"Zona de Sombra\" y calienta motores para su debut discográfico",
@@ -138,26 +158,6 @@
       "2027-01-02"
     ],
     "resumen": "La banda Doze estrenó su tema Zona de Sombra y se prepara para tocar en vivo el 2 de enero de 2027.",
-    "status": "CATEGORIZADO",
-    "orden": 7
-  },
-  {
-    "titulo": "Alejandro Lerner regresará a Mendoza en 2027 con la gira de Volver a empezar",
-    "link": "https://www.diariomendoza.com.ar/entretenimiento/alejandro-lerner-regresara-mendoza-2027-gira-volver-empezar-n190817",
-    "imagen": "https://statics.diariomendoza.com.ar/2026/12/6b2c566515318.jpeg",
-    "contenido": "El cantautor y compositor argentino Alejandro Lerner regresará a Mendoza el domingo 16 de mayo de 2027 para presentarse en el Arena Maipú Stadium . La cita formará parte de Volver a empezar – World Tour 2027 , una gira internacional que lo llevará por distintos escenarios del país y del mundo para conmemorar los 30 años de uno de los hitos centrales de su discografía.\n\nSegún se adelantó sobre el espectáculo , el concierto propondrá un recorrido musical y emotivo por los temas más emblemáticos de sus más de cinco décadas de carrera, articulando los clásicos que lo consagraron desde comienzos de los años ochenta —como Todo a pulmón , Juntos para siempre o Secretos — con el repertorio que acompaña su presente artístico.\n\nCompuesta en mayo de 1997 para la serie televisiva RRDT , Volver a empezar le valió a Lerner un premio Martín Fierro y terminó dando nombre a la reedición de su álbum de ese año. Distinguido con el Latin Grammy a la Excelencia Musical 2024 y reconocido como Personalidad Emérita de la Cultura en 2025, el músico porteño volverá a encontrarse con el público mendocino en una fecha dedicada a celebrar la vigencia de su obra.",
-    "fecha_publicacion": "2026-12-23T20:19:00-03:00",
-    "fecha_creacion": "2026-12-24",
-    "es_actividad": true,
-    "es_garrafa_social": false,
-    "vigente": true,
-    "fecha_actividad": "2027-05-16",
-    "esActividad": true,
-    "fechaCaducidadActividad": "2027-05-16",
-    "fechasActividad": [
-      "2027-05-16"
-    ],
-    "resumen": "Alejandro Lerner se presentará el 16 de mayo de 2027 en el Arena Maipú Stadium con su gira Volver a empezar.",
     "status": "CATEGORIZADO",
     "orden": 8
   },
@@ -224,23 +224,23 @@
     "orden": 11
   },
   {
-    "titulo": "Godoy Cruz: Comienzan los castings de la Vendimia Departamental",
-    "link": "https://www.godoycruz.gob.ar/se-abren-las-inscripciones-para-artistas-de-la-vendimia-de-godoy-cruz7/",
-    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/11/Artistas-3-ok-_-web.jpg",
-    "contenido": "Entre el 22 y el 28 de diciembre serán las audiciones para los más de 650 artistas que se inscribieron para ser parte de la Fiesta Máxima del municipio. Dicha celebración se realizará el sábado 6 de febrero en el Espacio Verde Luis Menotti Pescarmona.\n\nLa Vendimia de Godoy Cruz busca a su staff de artistas\n\nEn primer lugar, todos los aspirantes deben ser mayores de 18 años y la convocatoria se llevará a cabo en distintas locaciones de la comuna. También se recomienda consultar las bases y condiciones.\n\nFinalmente, por cualquier duda o consulta, los interesados podrán comunicarse vía mail al correo vendimiagc2027@gmail.com.\n\nDanza y actuación, unidos en un espectáculo imperdible\n\nVendimia de Godoy Cruz: La convocatoria\n\nEn primer lugar, el municipio invita a la comunidad de artistas mendocinos a sumarse a esta nueva edición de la Vendimia.\n\nCiertamente, esta es una celebración que año a a año pone en valor el talento local, la identidad cultural y las tradiciones de nuestro suelo.\n\nEn esta oportunidad, se busca incorporar 10 actores y actrices, 30 bailarines de estilo contemporáneo y 15 parejas de danzas folklóricas.\n\nTambién habrá inscripciones presenciales para artistas con discapacidad.\n\nEn este caso, la selección apunta a encontrar 2 parejas de bailarines folklóricos y 1 actor / actriz. En este último caso, las bases y condiciones se podrán consultar de manera virtual .\n\nEn tanto, la puesta estará bajo la dirección de Vanina Gispert, con guion de Claudia Guzmán, asistencia de dirección de Tamara Garay y coreografía general de Néstor Alberto Giménez.\n\nDías, lugar y horario de cada casting: Lo que hay que saber\n\nActores y actrices de piso\n\nFecha: Martes 22 de diciembre.\n\nLugar: Biblioteca + Mediateca Manuel Belgrano (Antonio Tomba 54, Godoy Cruz).\n\nHorario de acreditaciones: De 19 a 20 horas.\n\nComienzo de audiciones: 19:30 horas.\n\nBailarines/as de danza contemporánea\n\nFecha: Domingo 27 de diciembre.\n\nLugar: Cine Teatro Plaza (Colón 27, Godoy Cruz).\n\nHorario de acreditación: De 8 a 9 horas.\n\nComienzo de audición: 8:30 horas.\n\nBailarines/as de folclore\n\nFecha: Domingo 27 de diciembre.\n\nLugar: Cine Teatro Plaza (Colón 27, Godoy Cruz).\n\nHorario de acreditaciones: De 13:30 a 14:30 horas.\n\nComienzo de audiciones: 14 horas.\n\nBailarines/as de folclore con discapacidad\n\nFecha: Domingo 27 de diciembre.\n\nLugar: Cine Teatro Plaza (Colón 27).\n\nInscripción, acreditación y audiciones presenciales: 15:30.\n\nActor/actriz con discapacidad\n\nFecha:Lunes 28 de diciembre.\n\nLugar: Biblioteca + Mediateca Manuel Belgrano (Antonio Tomba 54, Godoy Cruz).\n\nHorario de acreditaciones: De 18:30 a 19:30 horas.\n\nComienzo de audiciones: 19 horas.",
+    "titulo": "Gabriel Canci emocionó con su quinto Concierto de Navidad solidario que incluyó voces infantiles",
+    "link": "https://www.diariouno.com.ar/espectaculos/gabriel-canci-emociono-su-quinto-concierto-navidad-solidario-que-incluyo-voces-infantiles-n1627374",
+    "imagen": "https://media.diariouno.com.ar/p/b2e8ee5a559ea6436858802c292797e7/adjuntos/298/imagenes/009/865/0009865487/1200x675/smart/concierto-navidad-gabriel-canci.png",
+    "contenido": "A veces la música no solo se escucha sino que abraza el alma y nos recuerda de qué estamos hechos. Eso fue exactamente lo que ocurrió este jueves en el Salón de los Espejos de Park Hyatt Mendoza. En la quinta edición del tradicional Concierto de Navidad, bajo la producción, conducción y actuación de Gabriel Canci, más de 400 personas fueron testigos de una velada inolvidable donde la excelencia artística y la empatía caminaron de la mano. Desde el primer acorde, la propuesta trasmutó en una experiencia inmersiva en 4D que envolvió los sentidos de principio a fin. Una imponente estructura de pantallas LED, iluminación especialmente diseñada y un despliegue sonoro de primer nivel transformaron el salón en un refugio de fantasía. La apertura musical con \\\"El Expreso Polar\\\" marcó el inicio de un viaje directo a la emoción, preparando el terreno para que el propio Gabriel Canci deslumbrara a la platea al interpretar \\\"El sol brillará mañana\\\", del clásico musical \\\"Annie\\\". Conmovido por la respuesta del público, Canci tomó la palabra tras su interpretación para regalar un mensaje de amor y reconciliación. Invitando a los presentes a no perder nunca la ilusión de la magia, dejó una frase que quedó flotando en el aire como el verdadero leitmotiv de la noche: \\\"Lo que pensamos y creemos, lo creamos\\\". El Concierto de Navidad de Canci esta vez fue a beneficio de la Fundación Grupo América que logró recaudar cientos de cajas de leche en polvo para entregar a diferentes comedores de la provincia. Voces sublimes y una conexión vibracional al estilo de Gabriel Canci Uno de los pilares de la noche fue la impecable participación de la Orquesta Barroca de Mendoza, dirigida por el maestro Mariano Peralta. Su majestuosidad acompañó el talento de 3 voces privilegiadas del Teatro Colón: Mariana Mederos, Andrés Coffré y Alberto Jerez. El punto más alto de intensidad llegó con la interpretación de la \\\"Oda a la Alegría\\\", de Ludwig van Beethoven. La potencia lírica fusionada con la fuerza universal de la obra desató una ovación ensordecedora que llevó hasta las lágrimas a gran parte de los presentes en el Park Hyatt Mendoza. La magia también tuvo el rostro de la inocencia y los nuevos talentos. Facundo Salas, ganador de \\\"Luz, Talento… ¡Acción!\\\" -el programa de Gabriel Canci que se ve por El Siete-, brilló sobre el escenario junto a los niños de la Fundación CLAP, dirigidos por Agostina Barroso. Cuando las voces infantiles entonaron \\\"Noche de paz\\\", el Salón de los Espejos entero se sumergió en una ternura indescriptible que le dio el marco ideal a la festividad de Navidad. Como invitado especial, Kaly Gong, acompañado por integrantes de Espacio Silvestre, propuso un momento de introspección única. A través de las frecuencias ancestrales de los gongs, el público fue invitado a conectar con la esencia espiritual de la Navidad, convirtiendo el concierto en una ceremonia sensorial y vibracional. El arte al servicio de quienes más lo necesitan Más allá del brillo escénico y los aplausos, el corazón de este quinto Concierto de Navidad de Gabriel Canci latió al ritmo de la solidaridad. Gracias a la generosidad de cada asistente, la convocatoria logró recaudar cientos de cajas de leche en polvo destinadas a la Fundación Grupo América. Estos aportes serán distribuidos en diferentes comedores y organizaciones sin fines de lucro de toda la provincia, transformando una noche de gala en ayuda concreta para las infancias y familias mendocinas. El acompañamiento institucional y social también se hizo sentir en el Salón de los Espejos del Park Hyatt Mendoza. Estuvieron presentes autoridades provinciales como Tadeo García Zalazar, ministro de Educación, Cultura, Infancias y Dirección General de Escuelas (DGE); Diego Gareca, secretario de Cultura; Gabriela Testa, presidenta del Ente Autárquico de Turismo (Emetur); y Cristina Mengarelli, directora de Promoción Turística. A ellos se sumaron los Reyes Nacionales de la Vendimia para Todos 2026, la querida locutora Lila Levinson y Stella Maris Laborde, Reina Nacional de la Vendimia mandato cumplido de 1974. Un mensaje de esperanza y una cita en Nochebuena El tramo final del encuentro reunió a artistas y espectadores en un mismo espíritu de celebración. Al son de clásicos como \\\"Brindo por la familia\\\" y \\\"Feliz Navidad\\\", se realizó el tradicional brindis entre sonrisas, abrazos y ovaciones de pie. En el cierre, Gabriel Canci volvió a interpelar los corazones llamando a construir \\\"una Argentina mejor\\\" y recordando que \\\"somos un país maravilloso, súper rico en todo\\\". \\\"Que definitivamente podamos salir adelante, podamos evolucionar, podamos crecer. Que nuestro esfuerzo tenga las recompensas necesarias. Que dejemos de lado las diferencias\\\", pregonó el artista a modo de deseo colectivo antes de despedirse. Para quienes no pudieron asistir o deseen revivir la emoción desde sus hogares, la magia de este Concierto de Navidad trascenderá las paredes del Park Hyatt Mendoza. Con una realización televisiva a 7 cámaras, dirigida por Alberto Díez para la empresa Arboit, el espectáculo se emitirá el jueves 24 de diciembre, a las 22.30, por El Siete de Mendoza y a las 23 por América TV, invitando a todo el país a compartir el espíritu navideño con música y en familia.",
+    "fecha_publicacion": "2026-12-18T16:35:00-03:00",
     "fecha_creacion": "2026-12-22",
+    "autor": "Carolina Baroffio",
     "es_actividad": true,
     "es_garrafa_social": false,
-    "vigente": true,
-    "fecha_actividad": "2026-12-22/2026-12-28",
+    "vigente": false,
+    "fecha_actividad": "2026-12-24",
     "esActividad": true,
-    "fechaCaducidadActividad": "2026-12-28",
+    "fechaCaducidadActividad": "2026-12-24",
     "fechasActividad": [
-      "2026-12-22",
-      "2026-12-27",
-      "2026-12-28"
+      "2026-12-24"
     ],
-    "resumen": "Godoy Cruz realiza castings y audiciones entre el 22 y el 28 de diciembre para artistas de la Vendimia Departamental.",
+    "resumen": "Emisión televisiva del quinto Concierto de Navidad solidario de Gabriel Canci en beneficio de la Fundación Grupo América.",
     "status": "CATEGORIZADO",
     "orden": 12
   },
@@ -267,6 +267,27 @@
     "orden": 13
   },
   {
+    "titulo": "Godoy Cruz: Comienzan los castings de la Vendimia Departamental",
+    "link": "https://www.godoycruz.gob.ar/se-abren-las-inscripciones-para-artistas-de-la-vendimia-de-godoy-cruz7/",
+    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/11/Artistas-3-ok-_-web.jpg",
+    "contenido": "Entre el 22 y el 28 de diciembre serán las audiciones para los más de 650 artistas que se inscribieron para ser parte de la Fiesta Máxima del municipio. Dicha celebración se realizará el sábado 6 de febrero en el Espacio Verde Luis Menotti Pescarmona.\n\nLa Vendimia de Godoy Cruz busca a su staff de artistas\n\nEn primer lugar, todos los aspirantes deben ser mayores de 18 años y la convocatoria se llevará a cabo en distintas locaciones de la comuna. También se recomienda consultar las bases y condiciones.\n\nFinalmente, por cualquier duda o consulta, los interesados podrán comunicarse vía mail al correo vendimiagc2027@gmail.com.\n\nDanza y actuación, unidos en un espectáculo imperdible\n\nVendimia de Godoy Cruz: La convocatoria\n\nEn primer lugar, el municipio invita a la comunidad de artistas mendocinos a sumarse a esta nueva edición de la Vendimia.\n\nCiertamente, esta es una celebración que año a a año pone en valor el talento local, la identidad cultural y las tradiciones de nuestro suelo.\n\nEn esta oportunidad, se busca incorporar 10 actores y actrices, 30 bailarines de estilo contemporáneo y 15 parejas de danzas folklóricas.\n\nTambién habrá inscripciones presenciales para artistas con discapacidad.\n\nEn este caso, la selección apunta a encontrar 2 parejas de bailarines folklóricos y 1 actor / actriz. En este último caso, las bases y condiciones se podrán consultar de manera virtual .\n\nEn tanto, la puesta estará bajo la dirección de Vanina Gispert, con guion de Claudia Guzmán, asistencia de dirección de Tamara Garay y coreografía general de Néstor Alberto Giménez.\n\nDías, lugar y horario de cada casting: Lo que hay que saber\n\nActores y actrices de piso\n\nFecha: Martes 22 de diciembre.\n\nLugar: Biblioteca + Mediateca Manuel Belgrano (Antonio Tomba 54, Godoy Cruz).\n\nHorario de acreditaciones: De 19 a 20 horas.\n\nComienzo de audiciones: 19:30 horas.\n\nBailarines/as de danza contemporánea\n\nFecha: Domingo 27 de diciembre.\n\nLugar: Cine Teatro Plaza (Colón 27, Godoy Cruz).\n\nHorario de acreditación: De 8 a 9 horas.\n\nComienzo de audición: 8:30 horas.\n\nBailarines/as de folclore\n\nFecha: Domingo 27 de diciembre.\n\nLugar: Cine Teatro Plaza (Colón 27, Godoy Cruz).\n\nHorario de acreditaciones: De 13:30 a 14:30 horas.\n\nComienzo de audiciones: 14 horas.\n\nBailarines/as de folclore con discapacidad\n\nFecha: Domingo 27 de diciembre.\n\nLugar: Cine Teatro Plaza (Colón 27).\n\nInscripción, acreditación y audiciones presenciales: 15:30.\n\nActor/actriz con discapacidad\n\nFecha:Lunes 28 de diciembre.\n\nLugar: Biblioteca + Mediateca Manuel Belgrano (Antonio Tomba 54, Godoy Cruz).\n\nHorario de acreditaciones: De 18:30 a 19:30 horas.\n\nComienzo de audiciones: 19 horas.",
+    "fecha_creacion": "2026-12-22",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2026-12-22/2026-12-28",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2026-12-28",
+    "fechasActividad": [
+      "2026-12-22",
+      "2026-12-27",
+      "2026-12-28"
+    ],
+    "resumen": "Godoy Cruz realiza castings y audiciones entre el 22 y el 28 de diciembre para artistas de la Vendimia Departamental.",
+    "status": "CATEGORIZADO",
+    "orden": 14
+  },
+  {
     "titulo": "Crianza y emociones: dos espacios para fortalecer los vínculos familiares y el bienestar de las infancias",
     "link": "https://www.godoycruz.gob.ar/acompanamiento-crianzas-infancias-en-calma/",
     "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2025/09/parque-de-los-niños9.jpg",
@@ -290,49 +311,7 @@
     ],
     "resumen": "Godoy Cruz desarrolla programas de acompañamiento a crianzas e infancias en calma para fortalecer vínculos familiares y bienestar emocional.",
     "status": "CATEGORIZADO",
-    "orden": 14
-  },
-  {
-    "titulo": "Gabriel Canci emocionó con su quinto Concierto de Navidad solidario que incluyó voces infantiles",
-    "link": "https://www.diariouno.com.ar/espectaculos/gabriel-canci-emociono-su-quinto-concierto-navidad-solidario-que-incluyo-voces-infantiles-n1627374",
-    "imagen": "https://media.diariouno.com.ar/p/b2e8ee5a559ea6436858802c292797e7/adjuntos/298/imagenes/009/865/0009865487/1200x675/smart/concierto-navidad-gabriel-canci.png",
-    "contenido": "A veces la música no solo se escucha sino que abraza el alma y nos recuerda de qué estamos hechos. Eso fue exactamente lo que ocurrió este jueves en el Salón de los Espejos de Park Hyatt Mendoza. En la quinta edición del tradicional Concierto de Navidad, bajo la producción, conducción y actuación de Gabriel Canci, más de 400 personas fueron testigos de una velada inolvidable donde la excelencia artística y la empatía caminaron de la mano. Desde el primer acorde, la propuesta trasmutó en una experiencia inmersiva en 4D que envolvió los sentidos de principio a fin. Una imponente estructura de pantallas LED, iluminación especialmente diseñada y un despliegue sonoro de primer nivel transformaron el salón en un refugio de fantasía. La apertura musical con \\\"El Expreso Polar\\\" marcó el inicio de un viaje directo a la emoción, preparando el terreno para que el propio Gabriel Canci deslumbrara a la platea al interpretar \\\"El sol brillará mañana\\\", del clásico musical \\\"Annie\\\". Conmovido por la respuesta del público, Canci tomó la palabra tras su interpretación para regalar un mensaje de amor y reconciliación. Invitando a los presentes a no perder nunca la ilusión de la magia, dejó una frase que quedó flotando en el aire como el verdadero leitmotiv de la noche: \\\"Lo que pensamos y creemos, lo creamos\\\". El Concierto de Navidad de Canci esta vez fue a beneficio de la Fundación Grupo América que logró recaudar cientos de cajas de leche en polvo para entregar a diferentes comedores de la provincia. Voces sublimes y una conexión vibracional al estilo de Gabriel Canci Uno de los pilares de la noche fue la impecable participación de la Orquesta Barroca de Mendoza, dirigida por el maestro Mariano Peralta. Su majestuosidad acompañó el talento de 3 voces privilegiadas del Teatro Colón: Mariana Mederos, Andrés Coffré y Alberto Jerez. El punto más alto de intensidad llegó con la interpretación de la \\\"Oda a la Alegría\\\", de Ludwig van Beethoven. La potencia lírica fusionada con la fuerza universal de la obra desató una ovación ensordecedora que llevó hasta las lágrimas a gran parte de los presentes en el Park Hyatt Mendoza. La magia también tuvo el rostro de la inocencia y los nuevos talentos. Facundo Salas, ganador de \\\"Luz, Talento… ¡Acción!\\\" -el programa de Gabriel Canci que se ve por El Siete-, brilló sobre el escenario junto a los niños de la Fundación CLAP, dirigidos por Agostina Barroso. Cuando las voces infantiles entonaron \\\"Noche de paz\\\", el Salón de los Espejos entero se sumergió en una ternura indescriptible que le dio el marco ideal a la festividad de Navidad. Como invitado especial, Kaly Gong, acompañado por integrantes de Espacio Silvestre, propuso un momento de introspección única. A través de las frecuencias ancestrales de los gongs, el público fue invitado a conectar con la esencia espiritual de la Navidad, convirtiendo el concierto en una ceremonia sensorial y vibracional. El arte al servicio de quienes más lo necesitan Más allá del brillo escénico y los aplausos, el corazón de este quinto Concierto de Navidad de Gabriel Canci latió al ritmo de la solidaridad. Gracias a la generosidad de cada asistente, la convocatoria logró recaudar cientos de cajas de leche en polvo destinadas a la Fundación Grupo América. Estos aportes serán distribuidos en diferentes comedores y organizaciones sin fines de lucro de toda la provincia, transformando una noche de gala en ayuda concreta para las infancias y familias mendocinas. El acompañamiento institucional y social también se hizo sentir en el Salón de los Espejos del Park Hyatt Mendoza. Estuvieron presentes autoridades provinciales como Tadeo García Zalazar, ministro de Educación, Cultura, Infancias y Dirección General de Escuelas (DGE); Diego Gareca, secretario de Cultura; Gabriela Testa, presidenta del Ente Autárquico de Turismo (Emetur); y Cristina Mengarelli, directora de Promoción Turística. A ellos se sumaron los Reyes Nacionales de la Vendimia para Todos 2026, la querida locutora Lila Levinson y Stella Maris Laborde, Reina Nacional de la Vendimia mandato cumplido de 1974. Un mensaje de esperanza y una cita en Nochebuena El tramo final del encuentro reunió a artistas y espectadores en un mismo espíritu de celebración. Al son de clásicos como \\\"Brindo por la familia\\\" y \\\"Feliz Navidad\\\", se realizó el tradicional brindis entre sonrisas, abrazos y ovaciones de pie. En el cierre, Gabriel Canci volvió a interpelar los corazones llamando a construir \\\"una Argentina mejor\\\" y recordando que \\\"somos un país maravilloso, súper rico en todo\\\". \\\"Que definitivamente podamos salir adelante, podamos evolucionar, podamos crecer. Que nuestro esfuerzo tenga las recompensas necesarias. Que dejemos de lado las diferencias\\\", pregonó el artista a modo de deseo colectivo antes de despedirse. Para quienes no pudieron asistir o deseen revivir la emoción desde sus hogares, la magia de este Concierto de Navidad trascenderá las paredes del Park Hyatt Mendoza. Con una realización televisiva a 7 cámaras, dirigida por Alberto Díez para la empresa Arboit, el espectáculo se emitirá el jueves 24 de diciembre, a las 22.30, por El Siete de Mendoza y a las 23 por América TV, invitando a todo el país a compartir el espíritu navideño con música y en familia.",
-    "fecha_publicacion": "2026-12-18T16:35:00-03:00",
-    "fecha_creacion": "2026-12-22",
-    "autor": "Carolina Baroffio",
-    "es_actividad": true,
-    "es_garrafa_social": false,
-    "vigente": false,
-    "fecha_actividad": "2026-12-24",
-    "esActividad": true,
-    "fechaCaducidadActividad": "2026-12-24",
-    "fechasActividad": [
-      "2026-12-24"
-    ],
-    "resumen": "Emisión televisiva del quinto Concierto de Navidad solidario de Gabriel Canci en beneficio de la Fundación Grupo América.",
-    "status": "CATEGORIZADO",
     "orden": 15
-  },
-  {
-    "titulo": "La Orquesta Sinfónica de la UNCuyo convocó a músicos eventuales para la temporada 2027",
-    "link": "https://www.diariomendoza.com.ar/entretenimiento/la-orquesta-sinfonica-uncuyo-convoco-musicos-eventuales-temporada-2027-n190656",
-    "imagen": "https://statics.diariomendoza.com.ar/2026/07/6a63f3ffe233f.jpg",
-    "contenido": "La Orquesta Sinfónica de la Universidad Nacional de Cuyo (OSUNCuyo) abrió una convocatoria destinada a jóvenes músicos interesados en integrar sus filas durante la temporada 2027 . El proceso de selección se llevará a cabo mediante audiciones presenciales programadas para el martes 23 y el miércoles 24 de febrero de 2027 , a las 10 , en las instalaciones de la Nave UNCUYO .",
-    "fecha_publicacion": "2026-12-22T20:31:00-03:00",
-    "fecha_creacion": "2026-12-23",
-    "es_actividad": true,
-    "es_garrafa_social": false,
-    "vigente": true,
-    "fecha_actividad": "2027-02-23/2027-02-24",
-    "esActividad": true,
-    "fechaCaducidadActividad": "2027-02-24",
-    "fechasActividad": [
-      "2027-02-23",
-      "2027-02-24"
-    ],
-    "resumen": "La Orquesta Sinfónica de la UNCuyo convoca a audiciones presenciales para músicos eventuales durante la temporada 2027.",
-    "status": "CATEGORIZADO",
-    "orden": 16
   },
   {
     "titulo": "Escuelas de verano de Guaymallén: cómo completar la inscripción y qué documentación presentar",
@@ -361,7 +340,7 @@
     ],
     "resumen": "La Municipalidad de Guaymallén detalla cómo completar la inscripción y presentar documentación para las Escuelas de Verano 2026-2027.",
     "status": "CATEGORIZADO",
-    "orden": 17
+    "orden": 16
   },
   {
     "titulo": "Las escuelas de verano abren sus inscripciones para personas con discapacidad y mayores de 55 años",
@@ -381,7 +360,7 @@
     ],
     "fechaCaducidadActividad": "2027-02-05",
     "status": "CATEGORIZADO",
-    "orden": 18
+    "orden": 17
   },
   {
     "titulo": "Se inaugura “De barro y silencio”, la muestra de Andrés Casciani y Ángeles Díaz",
@@ -402,7 +381,7 @@
     ],
     "resumen": "Inauguración de la muestra de pinturas e ilustraciones 'De barro y silencio' de Ángeles Díaz y Andrés Casciani en La Bancaria.",
     "status": "CATEGORIZADO",
-    "orden": 19
+    "orden": 18
   },
   {
     "titulo": "Quedó inaugurado el IV Salón Expositivo José Scacco en Salas de Arte Libertad",
@@ -422,7 +401,7 @@
     ],
     "resumen": "Inauguración del IV Salón Expositivo José Scacco en Salas de Arte Libertad, con obras de artistas mendocinos y entrada gratuita hasta el 31 de enero.",
     "status": "CATEGORIZADO",
-    "orden": 20
+    "orden": 19
   },
   {
     "titulo": "La transformación hecha escultura: llegó “Evolución” al espacio de arte del Hilton Mendoza",
@@ -441,7 +420,7 @@
     ],
     "fechaCaducidadActividad": "2027-02-14",
     "status": "CATEGORIZADO",
-    "orden": 21
+    "orden": 20
   },
   {
     "titulo": "Inauguró “Animalurgia”, la muestra de esculturas de Pancho Portnoy",
@@ -462,7 +441,7 @@
     ],
     "resumen": "Inauguró la muestra de esculturas en metal Animalurgia del artista Pancho Portnoy en Maipú.",
     "status": "CATEGORIZADO",
-    "orden": 22
+    "orden": 21
   },
   {
     "titulo": "Animalurgia, la muestra de esculturas en metal de un mendocino que llega a Lunlunta",
@@ -483,47 +462,28 @@
     ],
     "resumen": "Muestra de esculturas en metal Animalurgia del artista mendocino Jacobo Pancho Portnoy en Vash Espacio Cultural.",
     "status": "CATEGORIZADO",
-    "orden": 23
+    "orden": 22
   },
   {
-    "titulo": "Godoy Cruz acompaña al comercio local con promociones y sorteos en Yrigoyen",
-    "link": "https://www.godoycruz.gob.ar/godoy-cruz-acompana-al-comercio-local-con-promociones-y-sorteos-en-yrigoyen/",
-    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/10/Yrigoyen-y-San-Martín.jpg",
-    "contenido": "La Municipalidad y los comerciantes de calle Yrigoyen y avenida San Martín lanzan una edición especial de “Yrigoyen, de vereda en vereda” por las fiestas. Del 14 al 31 de diciembre habrá descuentos, ofertas y un sorteo de tres bicicletas y otros premios para quienes realicen compras en los locales adheridos\n\nEl Municipio de Godoy Cruz articula con comerciantes de las calles Yrigoyen y San Martín una propuesta para fortalecer las ventas durante las fiestas. La iniciativa “Yrigoyen, de vereda en vereda” suma promociones especiales, descuentos y premios para quienes elijan comprar en los negocios de la zona.\n\nLa edición especial estará vigente del 14 al 31 de diciembre. Durante ese período, quienes realicen compras en los comercios adheridos recibirán un cupón para participar del sorteo de tres bicicletas Montaigne Bike y otros premios aportados por el Banco Supervielle, que acompaña esta acción conjunta.\n\nEl sorteo se realizará el lunes 4 de enero de 2027, ante una escribana pública municipal.\n\nUna propuesta conjunta para impulsar el comercio local\n\nLa iniciativa busca acompañar a los comerciantes durante las obras que AYSAM realizará en distintos tramos de calle Yrigoyen, incluida la intersección con avenida San Martín.\n\nLos trabajos implicarán interrupciones en la circulación vehicular. Sin embargo, las veredas permanecerán habilitadas para facilitar el acceso de clientes y visitantes a los locales.\n\nEn este contexto, la Municipalidad y los comerciantes ponen en marcha una acción conjunta para sostener el movimiento comercial y reducir el impacto de las obras sobre las ventas.\n\nLa propuesta también busca incentivar los recorridos a pie y acercar beneficios a vecinos y transeúntes.\n\nDescuentos y promociones para las compras de las fiestas\n\nLa edición especial reúne propuestas de distintos rubros. Hay ofertas en indumentaria, fiambrería, pastas frescas, viandas, cafetería, cervecería y artículos de librería.\n\nComercios de calle Yrigoyen\n\nBoutique Orellana (Yrigoyen 12): 30% de descuento en toda la tienda, abonando en efectivo o transferencia.\n\nWatson Tienda de Café (Yrigoyen 52): plato de comida, pan y fruta por $6.500. Hay cinco menús semanales para elegir.\n\nLuz Azul Fiambrería (Yrigoyen 80): 10% de descuento en sándwiches de miga. No acumulable con otras promociones.\n\nBombal Market (Yrigoyen 98): pan dulce Satur a $2.999,99. También ofrece 200 gramos de jamón cocido Cagnoli y 200 gramos de queso barra Punta del Agua por $6.499,99.\n\nLa Bolognesa Pastas Frescas y Viandas (Yrigoyen 102): menú del día, de martes a sábados, desde $8.500. Incluye una empanada y cubiertos.\n\nCafé del Museo (Yrigoyen 130): dos cafés, dos facturas y dos jugos por $7.000; café con tostadas y dip de queso por $5.000; y café con factura por $2.500.\n\nComercios de avenida San Martín\n\nPirca Cervecería Artesanal (San Martín 2040): pancho y cerveza por $13.000; dos pintas más muzzarella por $27.000; o dos pintas con papas rústicas por $25.000.\n\nLibrería El Colegio (San Martín 2040): agendas desde $11.500. También ofrece adornos y guirnaldas para las fiestas\n\nCasa 3 Cafetería (San Martín 2005): café grande con dos medialunas por $4.500; jugo grande con medialuna de jamón y queso por $5.000; café con tostado de jamón y queso por $8.500; y café con tostadas, palta y huevo por $8.500.\n\nAutoservicio San Martín Express (San Martín 2015): tres budines por $4.000, sidra a $2.500 y dos mantecoles por $6.000.\n\nBeneficios también para quienes llegan en vehículo\n\nLa iniciativa contempla además una ventaja para quienes se acerquen a comprar en auto. Los clientes podrán acceder a una tarifa especial en la playa de estacionamiento ubicada en Belgrano 1811.\n\nPara obtener el descuento, deberán presentar el ticket de compra de alguno de los comercios adheridos.\n\nDe esta manera, Godoy Cruz continúa acompañando al comercio local mediante acciones articuladas con el sector privado. La propuesta combina promociones, premios y facilidades para que vecinos y visitantes sigan eligiendo los negocios de la zona durante las obras.",
-    "fecha_creacion": "2026-12-02",
-    "es_actividad": true,
-    "es_garrafa_social": false,
-    "vigente": true,
-    "fecha_actividad": "2026-12-14/2026-12-31",
-    "resumen": "Descuentos y sorteos en comercios de calle Yrigoyen y Av. San Martín del 14 al 31 de diciembre.",
-    "esActividad": true,
-    "fechasActividad": [
-      "2026-12-14",
-      "2026-12-31"
-    ],
-    "fechaCaducidadActividad": "2026-12-31",
-    "status": "CATEGORIZADO",
-    "orden": 24
-  },
-  {
-    "titulo": "Mercado de Reyes 2027: convocatoria abierta para comerciantes de Godoy Cruz",
-    "link": "https://www.godoycruz.gob.ar/mercado-de-reyes-2027-convocatoria-abierta-para-comerciantes-de-godoy-cruz/",
-    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/01/REYES-emprendedores.jpg",
-    "contenido": "La propuesta se realizará el 4 y 5 de enero en el Espacio Verde Luis Menotti Pescarmona. Los comercios interesados podrán inscribirse hasta el martes 29 de diciembre.\n\nLa Municipalidad de Godoy Cruz abrió la convocatoria destinada a comercios del departamento para participar del Mercado de Reyes 2027 . La propuesta se realizará el 4 y 5 de enero en el Espacio Verde Luis Menotti Pescarmona , con el objetivo de fortalecer el comercio local y generar nuevas oportunidades de venta.\n\nLa iniciativa busca poner en valor a los negocios del departamento mediante un espacio especialmente pensado para acompañar y potenciar su actividad. En esta oportunidad, los comerciantes podrán sumarse sin abonar aranceles.\n\nUna propuesta para impulsar las ventas locales\n\nLa participación incluirá un entorno destinado a las familias y potenciales clientes, con la presencia de los Reyes Magos, food trucks, música y servicios generales, como baños y logística.\n\nAdemás, los comercios participantes contarán con difusión institucional y promoción a través de los medios de comunicación y las redes sociales del Municipio. La propuesta también permitirá compartir el espacio con emprendedores de la economía social que ya participan de distintos puntos comerciales del departamento.\n\nLa convocatoria está dirigida a negocios de rubros afines que cuenten con habilitación municipal y no registren deudas exigibles con el Municipio.\n\nCómo participar\n\nLos interesados tendrán tiempo de completar el formulario de inscripción hasta el martes 29 de diciembre a las 10.30. La participación es completamente gratuita.\n\nEl Mercado de Reyes funcionará el lunes 4 de enero, de 19 a 00, y el martes 5 de enero, de 10 a 2 de la madrugada.\n\nPara inscribirse, los comercios deberán completar el siguiente formulario: https://bit.ly/mercadodereyes2027 .\n\nPor consultas, también podrán comunicarse vía WhatsApp con la Dirección de Educación y Capacitación Laboral al 261 306-4922.",
+    "titulo": "La Orquesta Sinfónica de la UNCuyo convocó a músicos eventuales para la temporada 2027",
+    "link": "https://www.diariomendoza.com.ar/entretenimiento/la-orquesta-sinfonica-uncuyo-convoco-musicos-eventuales-temporada-2027-n190656",
+    "imagen": "https://statics.diariomendoza.com.ar/2026/07/6a63f3ffe233f.jpg",
+    "contenido": "La Orquesta Sinfónica de la Universidad Nacional de Cuyo (OSUNCuyo) abrió una convocatoria destinada a jóvenes músicos interesados en integrar sus filas durante la temporada 2027 . El proceso de selección se llevará a cabo mediante audiciones presenciales programadas para el martes 23 y el miércoles 24 de febrero de 2027 , a las 10 , en las instalaciones de la Nave UNCUYO .",
+    "fecha_publicacion": "2026-12-22T20:31:00-03:00",
     "fecha_creacion": "2026-12-23",
     "es_actividad": true,
     "es_garrafa_social": false,
     "vigente": true,
-    "fecha_actividad": "2027-01-04/2027-01-05",
+    "fecha_actividad": "2027-02-23/2027-02-24",
     "esActividad": true,
-    "fechaCaducidadActividad": "2027-01-05",
+    "fechaCaducidadActividad": "2027-02-24",
     "fechasActividad": [
-      "2027-01-04",
-      "2027-01-05"
+      "2027-02-23",
+      "2027-02-24"
     ],
-    "resumen": "Convocatoria abierta para comerciantes de Godoy Cruz para participar en el Mercado de Reyes 2027 los días 4 y 5 de enero.",
+    "resumen": "La Orquesta Sinfónica de la UNCuyo convoca a audiciones presenciales para músicos eventuales durante la temporada 2027.",
     "status": "CATEGORIZADO",
-    "orden": 25
+    "orden": 23
   },
   {
     "titulo": "El Metrotranvía suma seis nuevas estaciones y conecta Mendoza con Benegas",
@@ -543,7 +503,27 @@
     ],
     "resumen": "El servicio del Metrotranvía comienza a operar en el nuevo tramo entre Mendoza y Benegas desde este miércoles 23.",
     "status": "CATEGORIZADO",
-    "orden": 26
+    "orden": 24
+  },
+  {
+    "titulo": "Godoy Cruz acompaña al comercio local con promociones y sorteos en Yrigoyen",
+    "link": "https://www.godoycruz.gob.ar/godoy-cruz-acompana-al-comercio-local-con-promociones-y-sorteos-en-yrigoyen/",
+    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/10/Yrigoyen-y-San-Martín.jpg",
+    "contenido": "La Municipalidad y los comerciantes de calle Yrigoyen y avenida San Martín lanzan una edición especial de “Yrigoyen, de vereda en vereda” por las fiestas. Del 14 al 31 de diciembre habrá descuentos, ofertas y un sorteo de tres bicicletas y otros premios para quienes realicen compras en los locales adheridos\n\nEl Municipio de Godoy Cruz articula con comerciantes de las calles Yrigoyen y San Martín una propuesta para fortalecer las ventas durante las fiestas. La iniciativa “Yrigoyen, de vereda en vereda” suma promociones especiales, descuentos y premios para quienes elijan comprar en los negocios de la zona.\n\nLa edición especial estará vigente del 14 al 31 de diciembre. Durante ese período, quienes realicen compras en los comercios adheridos recibirán un cupón para participar del sorteo de tres bicicletas Montaigne Bike y otros premios aportados por el Banco Supervielle, que acompaña esta acción conjunta.\n\nEl sorteo se realizará el lunes 4 de enero de 2027, ante una escribana pública municipal.\n\nUna propuesta conjunta para impulsar el comercio local\n\nLa iniciativa busca acompañar a los comerciantes durante las obras que AYSAM realizará en distintos tramos de calle Yrigoyen, incluida la intersección con avenida San Martín.\n\nLos trabajos implicarán interrupciones en la circulación vehicular. Sin embargo, las veredas permanecerán habilitadas para facilitar el acceso de clientes y visitantes a los locales.\n\nEn este contexto, la Municipalidad y los comerciantes ponen en marcha una acción conjunta para sostener el movimiento comercial y reducir el impacto de las obras sobre las ventas.\n\nLa propuesta también busca incentivar los recorridos a pie y acercar beneficios a vecinos y transeúntes.\n\nDescuentos y promociones para las compras de las fiestas\n\nLa edición especial reúne propuestas de distintos rubros. Hay ofertas en indumentaria, fiambrería, pastas frescas, viandas, cafetería, cervecería y artículos de librería.\n\nComercios de calle Yrigoyen\n\nBoutique Orellana (Yrigoyen 12): 30% de descuento en toda la tienda, abonando en efectivo o transferencia.\n\nWatson Tienda de Café (Yrigoyen 52): plato de comida, pan y fruta por $6.500. Hay cinco menús semanales para elegir.\n\nLuz Azul Fiambrería (Yrigoyen 80): 10% de descuento en sándwiches de miga. No acumulable con otras promociones.\n\nBombal Market (Yrigoyen 98): pan dulce Satur a $2.999,99. También ofrece 200 gramos de jamón cocido Cagnoli y 200 gramos de queso barra Punta del Agua por $6.499,99.\n\nLa Bolognesa Pastas Frescas y Viandas (Yrigoyen 102): menú del día, de martes a sábados, desde $8.500. Incluye una empanada y cubiertos.\n\nCafé del Museo (Yrigoyen 130): dos cafés, dos facturas y dos jugos por $7.000; café con tostadas y dip de queso por $5.000; y café con factura por $2.500.\n\nComercios de avenida San Martín\n\nPirca Cervecería Artesanal (San Martín 2040): pancho y cerveza por $13.000; dos pintas más muzzarella por $27.000; o dos pintas con papas rústicas por $25.000.\n\nLibrería El Colegio (San Martín 2040): agendas desde $11.500. También ofrece adornos y guirnaldas para las fiestas\n\nCasa 3 Cafetería (San Martín 2005): café grande con dos medialunas por $4.500; jugo grande con medialuna de jamón y queso por $5.000; café con tostado de jamón y queso por $8.500; y café con tostadas, palta y huevo por $8.500.\n\nAutoservicio San Martín Express (San Martín 2015): tres budines por $4.000, sidra a $2.500 y dos mantecoles por $6.000.\n\nBeneficios también para quienes llegan en vehículo\n\nLa iniciativa contempla además una ventaja para quienes se acerquen a comprar en auto. Los clientes podrán acceder a una tarifa especial en la playa de estacionamiento ubicada en Belgrano 1811.\n\nPara obtener el descuento, deberán presentar el ticket de compra de alguno de los comercios adheridos.\n\nDe esta manera, Godoy Cruz continúa acompañando al comercio local mediante acciones articuladas con el sector privado. La propuesta combina promociones, premios y facilidades para que vecinos y visitantes sigan eligiendo los negocios de la zona durante las obras.",
+    "fecha_creacion": "2026-12-02",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2026-12-14/2026-12-31",
+    "resumen": "Descuentos y sorteos en comercios de calle Yrigoyen y Av. San Martín del 14 al 31 de diciembre.",
+    "esActividad": true,
+    "fechasActividad": [
+      "2026-12-14",
+      "2026-12-31"
+    ],
+    "fechaCaducidadActividad": "2026-12-31",
+    "status": "CATEGORIZADO",
+    "orden": 25
   },
   {
     "titulo": "Olaya Pescara de Tomba inspira un nuevo concurso de poesía",
@@ -562,6 +542,26 @@
       "2027-01-31"
     ],
     "resumen": "Participa en el nuevo concurso de poesía inspirado en la vida de Olaya Pescara de Tomba en Godoy Cruz.",
+    "status": "CATEGORIZADO",
+    "orden": 26
+  },
+  {
+    "titulo": "Mercado de Reyes 2027: convocatoria abierta para comerciantes de Godoy Cruz",
+    "link": "https://www.godoycruz.gob.ar/mercado-de-reyes-2027-convocatoria-abierta-para-comerciantes-de-godoy-cruz/",
+    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/01/REYES-emprendedores.jpg",
+    "contenido": "La propuesta se realizará el 4 y 5 de enero en el Espacio Verde Luis Menotti Pescarmona. Los comercios interesados podrán inscribirse hasta el martes 29 de diciembre.\n\nLa Municipalidad de Godoy Cruz abrió la convocatoria destinada a comercios del departamento para participar del Mercado de Reyes 2027 . La propuesta se realizará el 4 y 5 de enero en el Espacio Verde Luis Menotti Pescarmona , con el objetivo de fortalecer el comercio local y generar nuevas oportunidades de venta.\n\nLa iniciativa busca poner en valor a los negocios del departamento mediante un espacio especialmente pensado para acompañar y potenciar su actividad. En esta oportunidad, los comerciantes podrán sumarse sin abonar aranceles.\n\nUna propuesta para impulsar las ventas locales\n\nLa participación incluirá un entorno destinado a las familias y potenciales clientes, con la presencia de los Reyes Magos, food trucks, música y servicios generales, como baños y logística.\n\nAdemás, los comercios participantes contarán con difusión institucional y promoción a través de los medios de comunicación y las redes sociales del Municipio. La propuesta también permitirá compartir el espacio con emprendedores de la economía social que ya participan de distintos puntos comerciales del departamento.\n\nLa convocatoria está dirigida a negocios de rubros afines que cuenten con habilitación municipal y no registren deudas exigibles con el Municipio.\n\nCómo participar\n\nLos interesados tendrán tiempo de completar el formulario de inscripción hasta el martes 29 de diciembre a las 10.30. La participación es completamente gratuita.\n\nEl Mercado de Reyes funcionará el lunes 4 de enero, de 19 a 00, y el martes 5 de enero, de 10 a 2 de la madrugada.\n\nPara inscribirse, los comercios deberán completar el siguiente formulario: https://bit.ly/mercadodereyes2027 .\n\nPor consultas, también podrán comunicarse vía WhatsApp con la Dirección de Educación y Capacitación Laboral al 261 306-4922.",
+    "fecha_creacion": "2026-12-23",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2027-01-04/2027-01-05",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2027-01-05",
+    "fechasActividad": [
+      "2027-01-04",
+      "2027-01-05"
+    ],
+    "resumen": "Convocatoria abierta para comerciantes de Godoy Cruz para participar en el Mercado de Reyes 2027 los días 4 y 5 de enero.",
     "status": "CATEGORIZADO",
     "orden": 27
   },
@@ -633,6 +633,27 @@
     "orden": 30
   },
   {
+    "titulo": "Servicios Públicos La Ciudad de Mendoza indica el cronograma de bacheo de la próxima semana Servicios Públicos del municipio realizará tareas de bacheo con material frío y caliente en distintos sectores del centro mendocino durante la última semana de diciembre. diciembre 24, 2026",
+    "link": "https://prensa.ciudaddemendoza.gob.ar/2026/12/24/la-ciudad-de-mendoza-indica-el-cronograma-de-bacheo-de-la-proxima-semana/",
+    "imagen": "https://prensa.ciudaddemendoza.gob.ar/wp-content/uploads/2026/12/5bd32549-6bfa-6ac7-f363-1ddfd7d0a9f2-scaled.jpg",
+    "contenido": "La Ciudad de Mendoza continúa con su plan permanente de mantenimiento de la trama vial urbana. En esta oportunidad, el municipio llevará adelante una nueva semana de tareas de bacheo programadas entre el lunes 28 y el miércoles 30 de diciembre , con el objetivo de mejorar las condiciones de circulación vehicular y peatonal en arterias clave de la capital.\n\nDe esta manera, se deberá tener en cuenta que algunas tareas pueden ser reprogramadas por la coexistencia de condiciones climáticas adversas . Y que los fines de semana y feriados se trabajará habitualmente con guardias de pedido . Además, se comunicará, el día previo , cuáles serán los cortes de calles y despejes requeridos.\n\nEl cronograma será el siguiente:\n\nTrabajos de bacheo, desde el 28 al 30 de diciembre\n\nBacheo frío\n\n28/12 trabajos sobre calle Ituzaingó al 2625, 2571, 2550, 2518, 2464, 2390, 2351 y 2310.\n\n29/12 trabajos sobre calle J. A. Calle al 890, 699, 299, 36; Rubilar 3264.\n\n30/12 trabajos sobre calle 9 de Julio al 2480, 1845, 1825, 1505 y 1450.\n\nBacheo caliente\n\n28/12 trabajos sobre calle J. Ingenieros, entre calles Democracia y C. W. Lencinas.\n\n29/12 trabajos sobre calle J. Ingenieros, entre calles Democracia y C. W. Lencinas.\n\n30/12 trabajos sobre cruce de calles Lavalle y San Juan.",
+    "fecha_creacion": "2026-12-24",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2026-12-28/2026-12-30",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2026-12-30",
+    "fechasActividad": [
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30"
+    ],
+    "resumen": "La Ciudad de Mendoza anunció el cronograma de tareas de bacheo frío y caliente programadas del 28 al 30 de diciembre.",
+    "status": "CATEGORIZADO",
+    "orden": 31
+  },
+  {
     "titulo": "La feria emprendedora despliega su creatividad en la Fiesta de la Cerveza",
     "link": "https://www.godoycruz.gob.ar/la-feria-emprendedora-despliega-su-creatividad-en-la-fiesta-de-la-cerveza/",
     "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/12/emprendedores10-cerveza.jpg",
@@ -647,7 +668,7 @@
     "fechasActividad": [],
     "fechaCaducidadActividad": null,
     "status": "CATEGORIZADO",
-    "orden": 31
+    "orden": 32
   },
   {
     "titulo": "Bardero$ llegará a Mendoza en 2027 con su gira mundial Mala Vida",
@@ -665,7 +686,7 @@
     "fechasActividad": [],
     "fechaCaducidadActividad": null,
     "status": "CATEGORIZADO",
-    "orden": 32
+    "orden": 33
   },
   {
     "titulo": "Tarde de tango y milonga gratis en la Biblioteca Pública General San Martín",
@@ -683,7 +704,7 @@
     "fechasActividad": [],
     "fechaCaducidadActividad": null,
     "status": "CATEGORIZADO",
-    "orden": 33
+    "orden": 34
   },
   {
     "titulo": "Beertruck solidario: la Fiesta de la Cerveza vuelve a colaborar con el Banco de Alimentos",
@@ -700,7 +721,7 @@
     "fechasActividad": [],
     "fechaCaducidadActividad": null,
     "status": "CATEGORIZADO",
-    "orden": 34
+    "orden": 35
   },
   {
     "titulo": "Gobierno La Garrafa en tu Barrio: conocé el cronograma especial para las fiestas y el nuevo valor La Ciudad de Mendoza informa a los vecinos sobre los días, horarios y puntos de venta habilitados para acceder al gas envasado durante Navidad y Año Nuevo. Además, a partir de este fin de semana, la garrafa subsidiada de 10 kilos tendrá un valor de $17.000. diciembre 19, 2026",
@@ -717,7 +738,7 @@
     "fechasActividad": [],
     "resumen": "La Ciudad de Mendoza informa cronograma especial y nuevo valor de $17.000 para la garrafa subsidiada durante las fiestas.",
     "status": "CATEGORIZADO",
-    "orden": 35
+    "orden": 36
   },
   {
     "titulo": "Casiana Torres y Martín Castro despedirán el año en vivo en Luján de Cuyo",
@@ -735,7 +756,7 @@
     "fechasActividad": [],
     "resumen": "Casiana Torres y Martín Castro ofrecerán un concierto de folclore y repertorio cuyano para despedir el año en Luján de Cuyo.",
     "status": "CATEGORIZADO",
-    "orden": 36
+    "orden": 37
   },
   {
     "titulo": "La cabalgata de los Reyes Magos cumple 50 años y se celebra con todos los mendocinos",
@@ -760,7 +781,7 @@
     ],
     "resumen": "La Cabalgata de los Reyes Magos cumple 50 años en Godoy Cruz con un gran espectáculo y visitas barriales.",
     "status": "CATEGORIZADO",
-    "orden": 37
+    "orden": 38
   },
   {
     "titulo": "Jardinería: Godoy Cruz suma nuevos vecinos capacitados para el mundo laboral",
@@ -780,7 +801,7 @@
     ],
     "resumen": "La Municipalidad de Godoy Cruz certificó a 27 vecinos que finalizaron el curso de Diseño y Mantenimiento de Jardines.",
     "status": "CATEGORIZADO",
-    "orden": 38
+    "orden": 39
   },
   {
     "titulo": "Cultura Mendoza Negra: una muestra en el MAF invita a recuperar la historia afrodescendiente de la región El Museo del Área Fundacional inaugura este miércoles 2 de diciembre una propuesta museográfica que aborda la esclavitud, el trabajo y los aportes de las poblaciones africanas y afrodescendientes a la cultura cuyana. La apertura es con un conversatorio a cargo de especialistas. noviembre 30, 2026",
@@ -799,7 +820,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-02",
     "status": "CATEGORIZADO",
-    "orden": 39
+    "orden": 40
   },
   {
     "titulo": "El Ballet de San Petersburgo regresa con “El Cascanueces y el Rey de los Ratones”",
@@ -819,7 +840,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-02",
     "status": "CATEGORIZADO",
-    "orden": 40
+    "orden": 41
   },
   {
     "titulo": "El Ascenso Club de Impro presentará una muestra de humor en el Le Parc",
@@ -839,7 +860,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-02",
     "status": "CATEGORIZADO",
-    "orden": 41
+    "orden": 42
   },
   {
     "titulo": "Gobierno Salud animal en los barrios: conocé el cronograma gratuito para diciembre Durante cada miércoles del último mes del año, la Ciudad de Mendoza recorrerá distintos puntos de la capital con vacunación antirrábica y desparasitación para perros y gatos. La propuesta busca facilitar el acceso a la atención preventiva y fomentar el cuidado responsable en toda la comunidad. diciembre 1, 2026",
@@ -858,7 +879,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-02",
     "status": "CATEGORIZADO",
-    "orden": 42
+    "orden": 43
   },
   {
     "titulo": "Asesoría legal gratuita en Godoy Cruz: cuándo y dónde atiende el Móvil Judicial",
@@ -877,7 +898,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-02",
     "status": "CATEGORIZADO",
-    "orden": 43
+    "orden": 44
   },
   {
     "titulo": "Abel Pintos en Mendoza con su \"Buenaventura Tour 2026\"",
@@ -898,7 +919,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-03",
     "status": "CATEGORIZADO",
-    "orden": 44
+    "orden": 45
   },
   {
     "titulo": "Guaymall√©n abre la votaci√≥n para elegir a sus reinas distritales de la Vendimia 2027",
@@ -918,7 +939,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-03",
     "status": "CATEGORIZADO",
-    "orden": 45
+    "orden": 46
   },
   {
     "titulo": "Los Viejos Funcionan: rock & roll, empanadas y vino",
@@ -939,7 +960,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-03",
     "status": "CATEGORIZADO",
-    "orden": 46
+    "orden": 47
   },
   {
     "titulo": "Presentarán el espectáculo Mujeres Argentinas en la Sala Elina Alba",
@@ -959,7 +980,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-03",
     "status": "CATEGORIZADO",
-    "orden": 47
+    "orden": 48
   },
   {
     "titulo": "Lamoladora despide el 2026 con su ritual en formato 360 en Ciudad",
@@ -980,7 +1001,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 48
+    "orden": 49
   },
   {
     "titulo": "‚ÄúEvoluci√≥n‚Äù: el Grupo Ensamblados presenta una nueva muestra en el Hotel Hilton Mendoza",
@@ -999,7 +1020,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 49
+    "orden": 50
   },
   {
     "titulo": "“Salvando las distancias”, el estreno teatral que llega a la Nave Cultural",
@@ -1019,7 +1040,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 50
+    "orden": 51
   },
   {
     "titulo": "Anticipate a las fiestas: Se viene un taller de decoración navideña",
@@ -1038,7 +1059,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 51
+    "orden": 52
   },
   {
     "titulo": "El documental sobre la vida del papa Francisco llegará al Cine Teatro Imperial",
@@ -1058,7 +1079,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 52
+    "orden": 53
   },
   {
     "titulo": "Cultura El FLAT 2026 cierra dos meses de arte y tecnología con una jornada de performances y música en vivo Este viernes 4 de diciembre, el Festival Latinoamericano de Arte y Tecnología tendrá su encuentro de cierre en el MMAMM, con clínicas, experiencias inmersivas, conciertos y performances. La propuesta será gratuita, con inscripción previa y reunirá a artistas locales e internacionales. diciembre 2, 2026",
@@ -1077,7 +1098,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 53
+    "orden": 54
   },
   {
     "titulo": "Homenaje gratuito a El hachador de Altos Limpios en la Biblioteca San Martín",
@@ -1097,7 +1118,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 54
+    "orden": 55
   },
   {
     "titulo": "\"Salvando las distancias\" llegará este viernes a la cartelera teatral mendocina",
@@ -1117,7 +1138,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 55
+    "orden": 56
   },
   {
     "titulo": "El elenco Andamios presentará la obra \"Las Fuerzas de la Tierra\" en Ciudad",
@@ -1137,7 +1158,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 56
+    "orden": 57
   },
   {
     "titulo": "Atención y Cercanía La Ciudad invita a participar de una charla gratuita sobre Geobiología en el Coworking Casa Central El encuentro estará a cargo de Philippe Morote, radiestesista y geobiólogo francés. La propuesta permitirá conocer los principales conceptos de esta disciplina y explorar la relación entre los espacios que habitamos y nuestro bienestar. La participación es gratuita, con inscripción previa. diciembre 3, 2026",
@@ -1156,7 +1177,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 57
+    "orden": 58
   },
   {
     "titulo": "Vendimia 2027: se extiende un d√≠a m√°s la votaci√≥n para elegir a las reinas distritales de Guaymall√©n",
@@ -1175,7 +1196,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-04",
     "status": "CATEGORIZADO",
-    "orden": 58
+    "orden": 59
   },
   {
     "titulo": "El proyecto Dos Copas presentará un espectáculo de boleros",
@@ -1195,7 +1216,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 59
+    "orden": 60
   },
   {
     "titulo": "Fiesta de la Cerveza: cómo llegar, dónde estacionar, qué llevar y cómo comprar anticipadamente",
@@ -1214,7 +1235,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 60
+    "orden": 61
   },
   {
     "titulo": "Hernan Cattaneo cierra la temporada 2026 de Sunsetstrip con dos fechas en Potrerillos",
@@ -1235,7 +1256,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 61
+    "orden": 62
   },
   {
     "titulo": "Barrio Le Parc cierra el a√±o con una gran muestra art√≠stica",
@@ -1254,7 +1275,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 62
+    "orden": 63
   },
   {
     "titulo": "Desarrollo Económico Ya se vive una nueva edición del Outlet de la Ciudad en calle Rivadavia Desde este miércoles 2 y hasta el sábado 5 de diciembre, los comercios del microcentro se suman a la propuesta con descuentos del 30%, 50% y promociones 2x1. Los locales adheridos acompañan la iniciativa con cartelería e imágenes que identifican las ofertas disponibles, invitando a vecinos y turistas a recorrer la zona y aprovechar las oportunidades de compra. diciembre 3, 2026",
@@ -1274,7 +1295,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 63
+    "orden": 64
   },
   {
     "titulo": "Godoy Cruz tendrá un nuevo escenario para las bochas: Boca Juniors inauguró sus canchas sintéticas",
@@ -1293,7 +1314,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 64
+    "orden": 65
   },
   {
     "titulo": "El Flaco Suárez y Daniel Encinas presentarán \"Yo a usted lo conozco\", en Capital",
@@ -1313,7 +1334,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 65
+    "orden": 66
   },
   {
     "titulo": "El Coral Féminas despedirá la temporada 2026 con un concierto gratuito en Capital",
@@ -1333,7 +1354,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-05",
     "status": "CATEGORIZADO",
-    "orden": 66
+    "orden": 67
   },
   {
     "titulo": "19ª Fiesta Provincial de la Cerveza: cómo funcionará el estacionamiento en el Parque San Vicente",
@@ -1353,7 +1374,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-06",
     "status": "CATEGORIZADO",
-    "orden": 67
+    "orden": 68
   },
   {
     "titulo": "Cultura La Nave Cultural recibirá el III Encuentro de Orquestas Infantiles y Juveniles Unos 145 niños, adolescentes y jóvenes de 4 orquestas de la provincia compartirán este domingo una jornada de formación, intercambio y música. El concierto abierto a toda la comunidad será a las 19, en la Sala 1 de la Nave Cultural, con entrada sin costo. diciembre 1, 2026",
@@ -1372,7 +1393,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-06",
     "status": "CATEGORIZADO",
-    "orden": 68
+    "orden": 69
   },
   {
     "titulo": "“La muerte no les sienta bien” ofrece sus últimas funciones",
@@ -1392,7 +1413,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-06",
     "status": "CATEGORIZADO",
-    "orden": 69
+    "orden": 70
   },
   {
     "titulo": "La obra \"Señales de Humo Negro\" se presentará gratis en la Biblioteca Manuel Belgrano",
@@ -1412,7 +1433,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-06",
     "status": "CATEGORIZADO",
-    "orden": 70
+    "orden": 71
   },
   {
     "titulo": "La Fiesta Provincial de la Cerveza puso primera en el Parque San Vicente",
@@ -1431,7 +1452,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-06",
     "status": "CATEGORIZADO",
-    "orden": 71
+    "orden": 72
   },
   {
     "titulo": "Proyectarán películas góticas gratis en la Biblioteca Manuel Belgrano",
@@ -1451,7 +1472,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-07",
     "status": "CATEGORIZADO",
-    "orden": 72
+    "orden": 73
   },
   {
     "titulo": "Cultura Ya están abiertas las inscripciones online para las candidatas a Reina de la Vendimia de la Ciudad de Mendoza 2027 Hasta el 7 de diciembre, barrios, clubes y organizaciones de la capital podrán presentar a sus postulantes a través de un formulario disponible en la web municipal. El reglamento establece los requisitos y las distintas etapas del proceso de selección. diciembre 1, 2026",
@@ -1470,7 +1491,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-07",
     "status": "CATEGORIZADO",
-    "orden": 73
+    "orden": 74
   },
   {
     "titulo": "Films de culto y una feria gótica en la Biblioteca Manuel Belgrano",
@@ -1489,7 +1510,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-07",
     "status": "CATEGORIZADO",
-    "orden": 74
+    "orden": 75
   },
   {
     "titulo": "Los Totora tocan en Mendoza en LA VIN Malbec Festival",
@@ -1510,7 +1531,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-07",
     "status": "CATEGORIZADO",
-    "orden": 75
+    "orden": 76
   },
   {
     "titulo": "El Parque San Vicente fue una fiesta: más de 20.000 personas bailaron al ritmo de la cumbia",
@@ -1529,7 +1550,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-07",
     "status": "CATEGORIZADO",
-    "orden": 76
+    "orden": 77
   },
   {
     "titulo": "Los himnos de Los Redondos sonarán gratis este lunes en Maipú",
@@ -1549,7 +1570,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-07",
     "status": "CATEGORIZADO",
-    "orden": 77
+    "orden": 78
   },
   {
     "titulo": "Asesoramiento Jurídico El 9 de diciembre se atenderán consultas legales gratuitas en la Ciudad de Mendoza El Centro Móvil de Información Judicial resolverá consultas o dudas este miércoles 9 de diciembre en la plaza Independencia, frente a la Legislatura. El horario de atención será de 9 a 12 horas y se solicita llevar documentación asociada al caso que requiera ser resuelto. diciembre 2, 2026",
@@ -1568,7 +1589,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-09",
     "status": "CATEGORIZADO",
-    "orden": 78
+    "orden": 79
   },
   {
     "titulo": "Guaymall√©n prepara el cierre de a√±o del ciclo Birra and Beats",
@@ -1587,7 +1608,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-09",
     "status": "CATEGORIZADO",
-    "orden": 79
+    "orden": 80
   },
   {
     "titulo": "Cultura Convocatoria para artistas de la Vendimia de la Ciudad de Mendoza 2027 Del 9 al 16 de diciembre estarán abiertas las inscripciones online para participar de las audiciones que definirán el equipo artístico de la Fiesta de la Vendimia de la Capital del próximo año. La convocatoria está dirigida a actores, actrices y bailarines de distintas disciplinas, mayores de 18 años. diciembre 3, 2026",
@@ -1606,7 +1627,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-09",
     "status": "CATEGORIZADO",
-    "orden": 80
+    "orden": 81
   },
   {
     "titulo": "Imperdible: la banda mendocina Anakin ofrecerá un show gratuito en Capital",
@@ -1626,7 +1647,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-09",
     "status": "CATEGORIZADO",
-    "orden": 81
+    "orden": 82
   },
   {
     "titulo": "Olaya Pescara de Tomba: un taller para recuperar su historia a través de la escritura",
@@ -1645,7 +1666,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-10",
     "status": "CATEGORIZADO",
-    "orden": 82
+    "orden": 83
   },
   {
     "titulo": "Gobierno Capacitaciones gratuitas en primeros auxilios para fortalecer la respuesta comunitaria ante emergencias La Ciudad de Mendoza invita a vecinos, vecinas y organizaciones sociales a participar de los encuentros formativos que se dictarán el jueves 10 y viernes 11 de diciembre. La actividad es en el Gimnasio Municipal Nº 3, sin costo y requiere inscripción previa. diciembre 3, 2026",
@@ -1664,7 +1685,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-10",
     "status": "CATEGORIZADO",
-    "orden": 83
+    "orden": 84
   },
   {
     "titulo": "La banda pop mendocina Batos despedirá el año con un show gratuito en Ciudad",
@@ -1684,7 +1705,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-10",
     "status": "CATEGORIZADO",
-    "orden": 84
+    "orden": 85
   },
   {
     "titulo": "Ambiente Nueva capacitación en RCP, DEA y primeros socorros para fortalecer la preparación comunitaria Bomberos Voluntarios de la Ciudad de Mendoza realizará una jornada gratuita para público general. Será el viernes 11 de diciembre en el Microcine Municipal, en el marco del proyecto Menos es más y hay que inscribirse para participar. diciembre 1, 2026",
@@ -1703,7 +1724,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-11",
     "status": "CATEGORIZADO",
-    "orden": 85
+    "orden": 86
   },
   {
     "titulo": "Mendoza será sede del VI Slam Nacional de poesía oral en la Legislatura",
@@ -1723,7 +1744,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-11",
     "status": "CATEGORIZADO",
-    "orden": 86
+    "orden": 87
   },
   {
     "titulo": "El ciclo Vino el Cine proyectará Hombre en llamas en Luján de Cuyo",
@@ -1743,7 +1764,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-11",
     "status": "CATEGORIZADO",
-    "orden": 87
+    "orden": 88
   },
   {
     "titulo": "La Editorial de Filosofía y Letras será distinguida en la Legislatura",
@@ -1763,7 +1784,7 @@
     ],
     "resumen": "La Legislatura de Mendoza declaró de interés la renovación y relanzamiento de la Editorial de la Universidad Nacional de Cuyo.",
     "status": "CATEGORIZADO",
-    "orden": 88
+    "orden": 89
   },
   {
     "titulo": "Se presenta “Reacción en cadena”, las microficciones de Jorge Aguiar",
@@ -1783,7 +1804,7 @@
     ],
     "resumen": "Presentación del libro de microficciones Reacción en cadena del escritor Jorge Aguiar en Mendoza.",
     "status": "CATEGORIZADO",
-    "orden": 89
+    "orden": 90
   },
   {
     "titulo": "Deportes Mendoza Night Trail 2026: aventura nocturna entre senderos y estrellas en el Parque Deportivo de Montaña El sábado 12 de diciembre, la Ciudad de Mendoza será escenario de una competencia de trail running con recorridos de 7 y 15 kilómetros bajo la luz de la luna. La jornada sumará una Expo deportiva, música y entrega de kits con linterna frontal incluida. Las inscripciones están abiertas. diciembre 1, 2026",
@@ -1802,7 +1823,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 90
+    "orden": 91
   },
   {
     "titulo": "Más de 300 artistas interpretarán la “Misa Criolla” en el Santuario de El Challao",
@@ -1822,7 +1843,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 91
+    "orden": 92
   },
   {
     "titulo": "Cultura Música en Movimiento en el MAF: una experiencia musical única con la fuerza de 20 guitarras El sábado 12 de diciembre, el Museo del Área Fundacional será escenario de un concierto que reunirá a más de 20 guitarristas de distintos puntos del mundo. Una propuesta que combina música instrumental, improvisaciones, composiciones originales y movimiento para ofrecer un espectáculo diferente. diciembre 2, 2026",
@@ -1841,7 +1862,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 92
+    "orden": 93
   },
   {
     "titulo": "Guaymall√©n abre la convocatoria de artistas para la fiesta departamental de la Vendimia 2027",
@@ -1860,7 +1881,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 93
+    "orden": 94
   },
   {
     "titulo": "El Cristoforo Colombo presenta “La ciudad y sus muertos”, el libro póstumo de Nadim Calvin",
@@ -1879,7 +1900,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 94
+    "orden": 95
   },
   {
     "titulo": "Gobierno Ciudad Vegetariana vuelve a la Plazoleta Vergara con gastronomía, talleres y un encuentro de “mini chefs” La tercera edición se realizará el sábado 12 de diciembre, de 11 a 20, con propuestas para toda la familia. Habrá stands gastronómicos, actividades, arte, diseño y un encuentro de cocina destinado a niños y niñas. La entrada es sin costo. diciembre 5, 2026",
@@ -1898,7 +1919,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 95
+    "orden": 96
   },
   {
     "titulo": "Mario Araniti presentará su libro Cabos sueltos gratis en Godoy Cruz",
@@ -1918,7 +1939,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 96
+    "orden": 97
   },
   {
     "titulo": "Ciclo Piedranube cierra el año en Mendoza con María Ezquiaga y Jero Flores",
@@ -1939,7 +1960,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 97
+    "orden": 98
   },
   {
     "titulo": "Valentín Suárez Duek presentará su nueva música en Ciudad de Mendoza",
@@ -1959,7 +1980,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-12",
     "status": "CATEGORIZADO",
-    "orden": 98
+    "orden": 99
   },
   {
     "titulo": "La Mendoza que desapareció bajo los escombros revive en la novela póstuma de Nadim Calvin",
@@ -1979,7 +2000,7 @@
     ],
     "resumen": "Presentación póstuma de la novela \"La ciudad y sus muertos\" de Nadim Calvin en Godoy Cruz.",
     "status": "CATEGORIZADO",
-    "orden": 99
+    "orden": 100
   },
   {
     "titulo": "La banda Piills tocará gratis en la Arístides seguida de una jam abierta",
@@ -1999,7 +2020,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-13",
     "status": "CATEGORIZADO",
-    "orden": 100
+    "orden": 101
   },
   {
     "titulo": "Cultura El Ballet Contemporáneo de la Ciudad celebra 17 años con una obra inspirada en Frida Kahlo El elenco municipal festejará su aniversario con “Frida Kahlo: Raíz y espinas”, una propuesta de danza contemporánea que recorre la vida, las pasiones y la fuerza creadora de la artista mexicana. La función será el domingo 13 de diciembre, a las 21, en el Teatro Mendoza, con entrada sin costo. diciembre 4, 2026",
@@ -2018,7 +2039,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-13",
     "status": "CATEGORIZADO",
-    "orden": 101
+    "orden": 102
   },
   {
     "titulo": "Guaymall√©n presenta ‚ÄúModo Verano‚Äù, una propuesta para disfrutar del deporte, el bienestar y la recreaci√≥n",
@@ -2037,7 +2058,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-14",
     "status": "CATEGORIZADO",
-    "orden": 102
+    "orden": 103
   },
   {
     "titulo": "Verano ‚ÄúRe Copado‚Äù: Guaymall√©n abre las preinscripciones para ni√±os, adolescentes, adultos y personas mayores",
@@ -2057,7 +2078,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-14",
     "status": "CATEGORIZADO",
-    "orden": 103
+    "orden": 104
   },
   {
     "titulo": "“Tu historia en mis maletas”, una honda mirada sobre la adopción",
@@ -2077,7 +2098,7 @@
     ],
     "resumen": "Presentación del libro “Tu historia en mis maletas” de Antonella Denis Cola en la Biblioteca General San Martín.",
     "status": "CATEGORIZADO",
-    "orden": 104
+    "orden": 105
   },
   {
     "titulo": "Llega el Concierto de Navidad 2026: música, celebración y compromiso solidario Park Hyatt Mendoza",
@@ -2098,7 +2119,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-17",
     "status": "CATEGORIZADO",
-    "orden": 105
+    "orden": 106
   },
   {
     "titulo": "La Biblioteca Almafuerte te invita a crear tu propia tarjeta de fin de a√±o",
@@ -2118,7 +2139,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-18",
     "status": "CATEGORIZADO",
-    "orden": 106
+    "orden": 107
   },
   {
     "titulo": "Cultura La Noche de las Librerías convirtió al centro mendocino en un paseo de encuentro con los libros Con la participación de 14 librerías, la propuesta convocó a vecinos y turistas a recorrer distintos espacios del centro de la Ciudad, disfrutar de presentaciones de autores, lecturas, talleres, música y actividades especiales en torno al universo literario. diciembre 21, 2026",
@@ -2137,7 +2158,7 @@
     ],
     "resumen": "La Noche de las Librerías transformó el centro mendocino en un paseo literario con presentaciones, talleres y música.",
     "status": "CATEGORIZADO",
-    "orden": 107
+    "orden": 108
   },
   {
     "titulo": "Desarrollo Económico Ulpiano Suarez encabezó el cierre de los Talleres de Producción Textil del programa Pre Enlace Plus La Ciudad de Mendoza fue anfitriona de la jornada final que reunió a participantes de distintos puntos de la provincia en el NIDO del barrio Flores Olivares. El intendente y la subsecretaria de Empleo y Capacitación, Emilce Vega Espinoza, destacaron el esfuerzo de las emprendedoras y el valor de generar oportunidades concretas de autonomía laboral. diciembre 18, 2026",
@@ -2156,7 +2177,7 @@
     ],
     "resumen": "Ulpiano Suarez encabezó el cierre de los Talleres de Producción Textil del programa Pre Enlace Plus en el barrio Flores Olivares.",
     "status": "CATEGORIZADO",
-    "orden": 108
+    "orden": 109
   },
   {
     "titulo": "Vecinos crearon sus postales de fin de año en la Biblioteca Almafuerte",
@@ -2176,7 +2197,7 @@
     ],
     "resumen": "Vecinos participaron en la Biblioteca Almafuerte creando postales de fin de año personalizadas.",
     "status": "CATEGORIZADO",
-    "orden": 109
+    "orden": 110
   },
   {
     "titulo": "“Jazz bajo las estrellas”: Lilen Graziosi y Sebastián Kusselman despiden el año en Casa Bohemia",
@@ -2196,7 +2217,7 @@
     ],
     "resumen": "Lilen Graziosi y Sebastián Kusselman despiden el año con un show de jazz y cena en Casa Bohemia.",
     "status": "CATEGORIZADO",
-    "orden": 110
+    "orden": 111
   },
   {
     "titulo": "Llega “La Noche de las Librerías” para los amantes de la lectura",
@@ -2216,7 +2237,7 @@
     ],
     "resumen": "Se realizará La Noche de las Librerías en Ciudad con presentaciones de autores, talleres, música, sorteos y degustaciones.",
     "status": "CATEGORIZADO",
-    "orden": 111
+    "orden": 112
   },
   {
     "titulo": "¡La Mona Jiménez llega a Mendoza con \"El baile + grande del universo\"!",
@@ -2237,7 +2258,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-19",
     "status": "CATEGORIZADO",
-    "orden": 112
+    "orden": 113
   },
   {
     "titulo": "Turismo La Ciudad invita a cerrar el 2026 con una experiencia astronómica especial La actividad se realizará el próximo 19 de diciembre y no tiene costo. Los cupos son limitados. diciembre 2, 2026",
@@ -2256,7 +2277,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-19",
     "status": "CATEGORIZADO",
-    "orden": 113
+    "orden": 114
   },
   {
     "titulo": "Turismo Día de Campo San Rafael Aventura: vení a disfrutar la naturaleza en el sur mendocino La cita será el sábado 19 de diciembre, desde las 5.30 horas, con una duración aproximada de 16 horas. diciembre 2, 2026",
@@ -2275,7 +2296,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-19",
     "status": "CATEGORIZADO",
-    "orden": 114
+    "orden": 115
   },
   {
     "titulo": "Roxband despide el año en Mendoza con un tributo imperdible a Roxette en 23 Ríos",
@@ -2296,7 +2317,7 @@
     ],
     "resumen": "Roxband ofreció un tributo a Roxette despidiendo el año en 23 Ríos, Luján de Cuyo.",
     "status": "CATEGORIZADO",
-    "orden": 115
+    "orden": 116
   },
   {
     "titulo": "Daniel Quiroga despide el año con \"Cuentos infantiles para adultos\" en Cálamo & Papiro",
@@ -2317,7 +2338,7 @@
     ],
     "resumen": "El actor Daniel Quiroga despide el año con su unipersonal Cuentos infantiles para adultos en Luján de Cuyo.",
     "status": "CATEGORIZADO",
-    "orden": 116
+    "orden": 117
   },
   {
     "titulo": "Dos obras de “Habitar la Escena” llegan a la Biblioteca Manuel Belgrano",
@@ -2337,7 +2358,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-20",
     "status": "CATEGORIZADO",
-    "orden": 117
+    "orden": 118
   },
   {
     "titulo": "Cultura Comenzó “Navidad en la Ciudad” desde la pérgola de la Peatonal La Ciudad de Mendoza dio inicio a los festejos navideños en el centro mendocino junto a los comercios, Papá Noel y una programación artística que convocó a niños, niñas y familias. También hubo un sorteo de premios y una propuesta solidaria a beneficio del Banco de Alimentos. diciembre 20, 2026",
@@ -2356,7 +2377,7 @@
     ],
     "resumen": "La Ciudad de Mendoza dio inicio a los festejos navideños en la peatonal con música, sorpresas y propuestas solidarias.",
     "status": "CATEGORIZADO",
-    "orden": 118
+    "orden": 119
   },
   {
     "titulo": "El Mercado Navideño de Flor de Feria ofrecerá muchas sorpresas",
@@ -2377,7 +2398,7 @@
     ],
     "resumen": "El Mercado Navideño de Flor de Feria y Despliega Feria se realizó los días 18, 19 y 20 de diciembre en Planta Uno con emprendedores, talleres y gastronomía.",
     "status": "CATEGORIZADO",
-    "orden": 119
+    "orden": 120
   },
   {
     "titulo": "Flor de Feria y Despliega: mercado navideño en Planta Uno",
@@ -2399,7 +2420,7 @@
     ],
     "resumen": "Flor de Feria y Despliega realizaron un mercado navideño en Planta Uno, Godoy Cruz, con emprendedores, talleres y gastronomía.",
     "status": "CATEGORIZADO",
-    "orden": 120
+    "orden": 121
   },
   {
     "titulo": "La Mona Jiménez celebró sus 60 años en la música con una fiesta a puro cuarteto",
@@ -2420,7 +2441,7 @@
     ],
     "resumen": "La Mona Jiménez celebró sus 60 años en la música con un multitudinario show de cuarteto en Las Heras, Mendoza.",
     "status": "CATEGORIZADO",
-    "orden": 121
+    "orden": 122
   },
   {
     "titulo": "Un coro ciudadano de 100 vecinos se sumará al concierto de Navidad de la Fundación Pianoforte",
@@ -2441,7 +2462,7 @@
     ],
     "resumen": "La Fundación Pianoforte realizó su concierto de Navidad en la Escuela Hogar con un coro ciudadano de 100 vecinos.",
     "status": "CATEGORIZADO",
-    "orden": 122
+    "orden": 123
   },
   {
     "titulo": "Intendente Aplausos, medallas y música electrónica: homenaje a quienes cumplen 30 años de servicio en el municipio En el marco del 158° aniversario de la Ciudad de Mendoza, el intendente Ulpiano Suarez encabezó el emotivo acto de reconocimiento a empleados y empleadas con tres décadas de trayectoria. La ceremonia tuvo lugar en el Microcine Municipal y contó con la participación de familiares, funcionarios y la musicalización en vivo de un DJ. diciembre 21, 2026",
@@ -2460,7 +2481,7 @@
     ],
     "resumen": "El intendente Ulpiano Suarez encabezó un emotivo acto de reconocimiento a empleados municipales con 30 años de servicio.",
     "status": "CATEGORIZADO",
-    "orden": 123
+    "orden": 124
   },
   {
     "titulo": "“Voy a dejar de tocar”: la inesperada decisión de Fito Páez en pleno recital en Rosario",
@@ -2481,7 +2502,7 @@
     ],
     "resumen": "Fito Páez anunció en Rosario una pausa temporal en sus recitales durante 2027 para dedicarse a estudiar y componer música sinfónica.",
     "status": "CATEGORIZADO",
-    "orden": 124
+    "orden": 125
   },
   {
     "titulo": "“De la bodega a tu restó” cerró el año con una noche especial, dedicada al vermut",
@@ -2500,7 +2521,7 @@
     ],
     "resumen": "El ciclo “De la bodega a tu restó” cerró su temporada 2026 con una velada dedicada al vermut en Guaymallén.",
     "status": "CATEGORIZADO",
-    "orden": 125
+    "orden": 126
   },
   {
     "titulo": "Godoy Cruz rompe barreras y avanza hacia una ciudad Pet Friendly",
@@ -2519,7 +2540,7 @@
     ],
     "resumen": "Godoy Cruz avanza hacia una ciudad Pet Friendly incorporando la Basílica San Vicente Ferrer y ofreciendo servicios veterinarios gratuitos.",
     "status": "CATEGORIZADO",
-    "orden": 126
+    "orden": 127
   },
   {
     "titulo": "Cornejo y Calvente inauguraron la segunda etapa de la renovación integral de calle Mitre",
@@ -2538,7 +2559,7 @@
     ],
     "resumen": "El Gobernador Alfredo Cornejo y el intendente Marcos Calvente inauguraron la segunda etapa de la renovación de la calle Mitre en Guaymallén.",
     "status": "CATEGORIZADO",
-    "orden": 127
+    "orden": 128
   },
   {
     "titulo": "El Combo Timbero tocará gratis este miércoles en Godoy Cruz",
@@ -2558,7 +2579,7 @@
     ],
     "resumen": "El Combo Timbero tocará gratis este miércoles en La Cañada Bar, Godoy Cruz, ofreciendo un show de ritmo caribeño.",
     "status": "CATEGORIZADO",
-    "orden": 128
+    "orden": 129
   },
   {
     "titulo": "Dulce Navidad Emprendedora: Papá Noel llega a la plaza con regalos, juegos y sorpresas",
@@ -2578,7 +2599,7 @@
     ],
     "resumen": "Godoy Cruz celebra la segunda edición de Dulce Navidad Emprendedora con feria, música, talleres y la visita de Papá Noel.",
     "status": "CATEGORIZADO",
-    "orden": 129
+    "orden": 130
   },
   {
     "titulo": "Calle Libertad será peatonal, entre Godoy Cruz y Bandera de Los Andes",
@@ -2597,7 +2618,7 @@
     ],
     "resumen": "La calle Libertad será peatonal el 23 de diciembre para estimular las ventas navideñas y ofrecer espectáculos en vivo.",
     "status": "CATEGORIZADO",
-    "orden": 130
+    "orden": 131
   },
   {
     "titulo": "El fútbol barrial de Godoy Cruz cerró el año con una gran celebración",
@@ -2616,7 +2637,7 @@
     ],
     "resumen": "El fútbol barrial de Godoy Cruz cerró la temporada 2026 con un gran encuentro en el Club Andes Talleres.",
     "status": "CATEGORIZADO",
-    "orden": 131
+    "orden": 132
   },
   {
     "titulo": "Costarelli visitó Dulce Navidad Emprendedora y destacó el trabajo de los productores locales",
@@ -2635,7 +2656,7 @@
     ],
     "resumen": "El intendente Diego Costarelli visitó la feria Dulce Navidad Emprendedora en la Plaza Godoy Cruz.",
     "status": "CATEGORIZADO",
-    "orden": 132
+    "orden": 133
   },
   {
     "titulo": "Emprendedores La Feria del Regalo lleva adelante una nueva edición en el Parque Central Con 150 emprendimientos y una amplia variedad de productos locales, esta propuesta es ideal para realizar las compras de fin de año. Se extenderá hasta el 23 de diciembre. diciembre 21, 2026",
@@ -2656,7 +2677,7 @@
     ],
     "resumen": "La Feria del Regalo se realiza en el Parque Central con 150 emprendedores locales hasta el 23 de diciembre.",
     "status": "CATEGORIZADO",
-    "orden": 133
+    "orden": 134
   },
   {
     "titulo": "Navidad con los adultos mayores: Godoy Cruz entrega más de 3.000 presentes navideños",
@@ -2677,6 +2698,6 @@
     ],
     "resumen": "La Municipalidad de Godoy Cruz entrega más de 3.000 presentes navideños a 25 Centros de Jubilados del departamento.",
     "status": "CATEGORIZADO",
-    "orden": 134
+    "orden": 135
   }
 ]
