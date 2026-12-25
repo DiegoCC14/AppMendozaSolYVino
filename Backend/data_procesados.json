@@ -656,7 +656,7 @@
     ],
     "fechaCaducidadActividad": "2027-02-05",
     "status": "CATEGORIZADO",
-    "orden": 21
+    "orden": 26
   },
   {
     "titulo": "Godoy Cruz acompaña al comercio local con promociones y sorteos en Yrigoyen",
@@ -676,7 +676,7 @@
     ],
     "fechaCaducidadActividad": "2026-12-31",
     "status": "CATEGORIZADO",
-    "orden": 30
+    "orden": 29
   },
   {
     "titulo": "Asesoría legal gratuita en Godoy Cruz: cuándo y dónde atiende el Móvil Judicial",
@@ -2623,7 +2623,7 @@
     ],
     "fechaCaducidadActividad": "2027-02-14",
     "status": "CATEGORIZADO",
-    "orden": 24
+    "orden": 23
   },
   {
     "titulo": "Beertruck solidario: la Fiesta de la Cerveza vuelve a colaborar con el Banco de Alimentos",
@@ -2912,7 +2912,7 @@
     ],
     "resumen": "Inauguración del IV Salón Expositivo José Scacco en Salas de Arte Libertad, con obras de artistas mendocinos y entrada gratuita hasta el 31 de enero.",
     "status": "CATEGORIZADO",
-    "orden": 23
+    "orden": 22
   },
   {
     "titulo": "Guaymallén realizó más de 35 mil prestaciones veterinarias gratuitas durante 2026",
@@ -3097,7 +3097,7 @@
     ],
     "resumen": "Godoy Cruz desarrolla programas de acompañamiento a crianzas e infancias en calma para fortalecer vínculos familiares y bienestar emocional.",
     "status": "CATEGORIZADO",
-    "orden": 15
+    "orden": 16
   },
   {
     "titulo": "Seis décadas de cultura: Godoy Cruz celebró el aniversario de su Biblioteca Manuel Belgrano",
@@ -3230,7 +3230,7 @@
     ],
     "resumen": "Inauguró la muestra de esculturas en metal Animalurgia del artista Pancho Portnoy en Maipú.",
     "status": "CATEGORIZADO",
-    "orden": 25
+    "orden": 24
   },
   {
     "titulo": "Flor de Feria y Despliega: mercado navideño en Planta Uno",
@@ -3354,7 +3354,7 @@
     ],
     "resumen": "Muestra de esculturas en metal Animalurgia del artista mendocino Jacobo Pancho Portnoy en Vash Espacio Cultural.",
     "status": "CATEGORIZADO",
-    "orden": 26
+    "orden": 25
   },
   {
     "titulo": "La Mendoza que desapareció bajo los escombros revive en la novela póstuma de Nadim Calvin",
@@ -3688,7 +3688,7 @@
     ],
     "resumen": "El Teatro Griego Frank Romero Day albergó diversos espectáculos masivos durante 2026, consolidándose como un polo cultural estratégico en Mendoza.",
     "status": "CATEGORIZADO",
-    "orden": 16
+    "orden": 17
   },
   {
     "titulo": "Un coro ciudadano de 100 vecinos se sumará al concierto de Navidad de la Fundación Pianoforte",
@@ -4041,7 +4041,7 @@
     ],
     "resumen": "Inauguración de la muestra de pinturas e ilustraciones 'De barro y silencio' de Ángeles Díaz y Andrés Casciani en La Bancaria.",
     "status": "CATEGORIZADO",
-    "orden": 22
+    "orden": 21
   },
   {
     "titulo": "Gobierno Más de 10.300 prestaciones veterinarias gratuitas durante 2026: el balance de Salud Animal de la Ciudad A través del Centro Veterinario, el Móvil Veterinario y los operativos barriales, la Municipalidad de Mendoza concretó 6.000 atenciones y asistió a 4.877 animales únicos entre enero y diciembre. La desparasitación, la vacunación antirrábica y las castraciones encabezaron los servicios brindados. diciembre 22, 2026",
@@ -4095,7 +4095,7 @@
     ],
     "resumen": "El servicio del Metrotranvía comienza a operar en el nuevo tramo entre Mendoza y Benegas desde este miércoles 23.",
     "status": "CATEGORIZADO",
-    "orden": 29
+    "orden": 30
   },
   {
     "titulo": "Destacada Asi funcionarán los servicios municipales en el marco de las fiestas de fin de año La Ciudad informa cómo operarán los distintos espacios y dependencias municipales durante los últimos días de este 2026. diciembre 23, 2026",
@@ -4219,7 +4219,7 @@
     ],
     "resumen": "El Teatro Quintanilla albergará en enero y febrero de 2027 el ciclo estival Cosecha de risas con humor local.",
     "status": "CATEGORIZADO",
-    "orden": 18
+    "orden": 15
   },
   {
     "titulo": "Clint Eastwood murió a los 96 años tras una legendaria carrera en Hollywood",
@@ -4466,7 +4466,7 @@
     ],
     "resumen": "Alfredo Sepúlveda celebrará 60 años de trayectoria musical con un espectáculo integral en San Rafael.",
     "status": "CATEGORIZADO",
-    "orden": 17
+    "orden": 18
   },
   {
     "titulo": "Prefiero Nadar, Guardiatriste, El Héroe Interior y Llon despedirán el año en Godoy Cruz",
@@ -4715,6 +4715,96 @@
     "fechaCaducidadActividad": null,
     "fechasActividad": [],
     "resumen": "Guaymallén decomisó cerca de 800 kilos de pirotecnia ilegal durante los operativos de control de Navidad.",
+    "status": "CATEGORIZADO",
+    "orden": 0
+  },
+  {
+    "titulo": "Godoy Cruz refuerza los controles y ya decomisó más de $2.250.000 en pirotecnia ilegal",
+    "link": "https://www.godoycruz.gob.ar/godoy-cruz-refuerza-los-controles-y-ya-decomiso-mas-de-2-250-000-en-pirotecnia-ilegal/",
+    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/12/pirotecnia.jpg",
+    "contenido": "En el marco de los operativos permanentes de inspección, el Municipio sumó nuevos secuestros y actas de infracción en los barrios La Esperanza y La Estanzuela, que se agregan al procedimiento realizado el fin de semana en La Gloria\n\nLa Municipalidad de Godoy Cruz continúa desplegando operativos sostenidos de inspección y control en todo el departamento para erradicar la comercialización ilegal de pirotecnia. En los últimos días, el trabajo de los equipos territoriales arrojó como resultado nuevos decomisos por un valor superior a $1.100.000, sumando así más de $2.250.000 en mercadería incautada en lo que va de la semana.\n\nProcedimientos recientes:\n\nBarrio La Esperanza (miércoles 23/12): Durante un control de rutina, se identificó a una persona comercializando pirotecnia en la vía pública. Se labró el acta correspondiente y se secuestró mercadería valuada en más de $700.000, que incluía: 39 baterías, 36 cañitas, 23 huevos de dragón, 20 unidades de 6 tiros, 12 cajas de fósforo-petardos, 10 volcanes, 10 petardos flower, 6 unidades de 30 tiros, 5 petardos gimnasia, 2 de 10 tiros y 1 torta de 48 tiros.\n\nBarrio La Estanzuela (jueves 24/12): Los operativos se extendieron durante toda la jornada del 24. En uno de los procedimientos se labró acta y se incautó pirotecnia por un valor estimado de más de $400.000, compuesta por: 219 fósforo-petardos, 65 cajas de chasquibum, 30 petardos diablo, 21 cañitas, 11 huevitos de dragón, 10 abejitas, 9 paquetes de estrellitas, 8 petardos y 4 unidades de 20 tiros.\n\nAdemás, durante la misma jornada se labraron actas en otros puntos tras constatar la venta ilegal; en uno de los casos no se logró concretar el secuestro debido a que el infractor se dio a la fuga con la mercadería.\n\nEstos nuevos hallazgos se suman al operativo realizado el domingo pasado en el Barrio La Gloria, donde se identificó a un vendedor, se labró el acta y se decomisaron elementos exhibidos por un valor superior a $1.150.000.\n\nUna política de cuidado sostenida\n\nDesde la Comuna se recuerda que la venta y el uso de pirotecnia están prohibidos y sancionados por la normativa vigente. No se trata únicamente de una infracción legal, sino de una acción que representa un riesgo concreto para la integridad física de los vecinos, la salud de las personas con hipersensibilidad auditiva y el bienestar de los animales.\n\nEstos controles no responden a fechas puntuales ni a hechos aislados: el Municipio sostiene una presencia activa y permanente en los barrios para hacer cumplir la ordenanza y garantizar una convivencia segura.",
+    "fecha_creacion": "2026-12-25",
+    "es_actividad": false,
+    "es_garrafa_social": false,
+    "vigente": null,
+    "fecha_actividad": null,
+    "esActividad": false,
+    "fechaCaducidadActividad": null,
+    "fechasActividad": [],
+    "resumen": "",
+    "status": "CATEGORIZADO",
+    "orden": 0
+  },
+  {
+    "titulo": "Cuentos navideños para compartir y emocionarse",
+    "link": "https://www.elsol.com.ar/cultura/cuentos-navidenos-para-compartir-y-emocionarse/",
+    "imagen": "https://i0.wp.com/www.elsol.com.ar/wp-content/uploads/2026/12/Triptico-navideno-de-deseos-y-recuerdos.png?fit=1200%2C800&ssl=1",
+    "contenido": "Nochebuena y Navidad tienen sus propios relatos: historias de infancia, de encuentros esperados, de pequeñas ilusiones y de ausencias que se hacen presentes alrededor de la mesa. Tres escritores mendocinos comparten cuentos que, desde distintas miradas, recuperan el espíritu de esta celebración y exploran algunos de los sentimientos que despierta. Omar Ochi , Viviana Baldo y Nelson Pizarro invitan a detenerse en esas escenas cotidianas donde, más allá de los regalos y los brindis, lo verdaderamente importante suele estar en los afectos, los recuerdos y los gestos que perduran.\n\nCazador de estrellas\n\n«En esta Navidad sólo pido tres deseos: amor, felicidad y una Ferrari». Esa fue mi carta a Papá Noel o, mejor dicho, a mi padre, quien se disfrazaba de héroe y magia para alegrar mis días de diciembre.\n\nIntentaba alimentar mi inocencia y hacerme sonreír. Se pasaba largas horas “trabajando” lejos de casa. Caída la noche, regresaba a nuestro humilde hogar y decía frases como “Hoy me fue excelente”, “Hice tres ventas en un minuto”, “Le vendí un televisor de veintinueve pulgadas a dos tuertos” o “Me dieron un adelanto y podremos cenar unas pizzas mientras vemos la última película de Vin Diesel “. Sin embargo, y pese a sus buenas intenciones, no le creí una palabra.\n\nSiempre supe que, después de perder su empleo en la tienda de electrodomésticos, no volvió a conseguir trabajo. No llegué a saber cuáles fueron sus verdaderas ocupaciones y formas de invertir el tiempo durante las horas de ausencia, pero de algo estoy seguro: le pedía dinero a sus amigos para sustentar nuestra choza, que día a día se derrumbaba en pobreza y deudas de alquiler.\n\nPese a mis sospechas y confirmaciones (me crie en la calle y escuché rumores de los que nadie se salva, mucho menos un hombre que aprendió a mentir en voz alta), decidí callarme y seguirle el juego, pues de otra manera mi infancia no hubiese gozado de ciertos regalos y milagros. Sí. Un padre, por más pobre que sea, tiene milagros en su galera invisible.\n\nEn fin: anoté mis tres deseos, de los que solo me interesaba uno, y dejé la carta en la cama de papá.\n\n“¿Me comprará la Ferrari? Parece imposible, pero nadie nos cobra un centavo por soñar”, pensé.\n\nSalí a jugar con mis amigos del barrio, sin saber que en un parpadeo las primeras semanas de diciembre volarían a la velocidad de las cosas queridas y llegaríamos, finalmente, al día 24.\n\nMe levanté a las doce. Almorcé la tarta que papá dejó en el microondas y caminé por las calles de la ciudad.\n\n“¿Me dará la Ferrari? No creo. La última Navidad le pedí una Playstation y me trajo una Argostation “.\n\nEl tiempo se fue entre caminatas e ideas que me conducían a la misma conclusión: papá no comprará ningún regalo.\n\nDebo confesarlo: no pude evitar la tristeza. Sin embargo, erguí la frente y avancé por aquella ciudad aburrida. Llegué al centro comercial Las ilusiones y me dediqué a mirar los espejismos que el dinero no podía comprar (en realidad sí, pero los precios eran muy elevados).\n\nMiré una vidriera y vi soldados de plástico, trineos eléctricos, un Papá Noel robótico, un peluche made in China y, para mi alegría, una Ferrari de juguete. ¡Ahí estaba! ¡El coche rojo y casi inalcanzable!\n\nAl observarlo, deseé jugar al asalto más peligroso de mi vida. ¿Por qué no? Valía la pena. Ya podía imaginar el robo.\n\nRespiré hondo, inicié la cuenta regresiva: diez, nueve, ocho… tres, dos, uno… Rompí el vidrio. Tomé la Ferrari con mis pequeñas manos y empecé a correr. En la fuga, escuché el sonido de alarmas, gente aterrada, insultos de comerciantes, sirenas de policía.\n\nCorrí desesperado. Esquivé carteles, personas y palabras. Doblé una esquina y no tardé en advertir que dos hombres me perseguían con armas. ¿Por qué lo hacían? ¿No percibían mi pobreza y la necesidad de jugar con el auto de mis sueños?\n\nCorrí como flecha y no lograban alcanzarme. Estuve a punto de triunfar en mis cinco minutos de bandido. No obstante, escuché un llanto en la vereda de enfrente. Un llanto de niño… Un niño con gorro de cumpleaños y las manos vacías. Me distraje mirando tal imagen conmovedora y, cuando menos lo esperaba, sentí un golpe en la cabeza.\n\n—¡Eso duele! —exclamé.\n\n—¡Correte, nene! ¡¡Correte!! —dijo aquel policía cuyo golpe me devolvió a la realidad. Luego se alejó a gran velocidad (al parecer perseguía a un verdadero bandido).\n\nDespués de imaginar mi posible asalto, contemplé la Ferrari por última vez. Seguía del otro lado de la vidriera.\n\nMe marché sin arriesgarme a cometer locuras. Me senté en un banco de la Plaza Norte. Dejé escapar un llanto. Las lágrimas me impedían observar con claridad la belleza del crepúsculo. Fue la última vez que lloré en mi infancia. Minutos después, me puse de pie y caminé rumbo a casa con los bolsillos vacíos, sobándome la cabeza.\n\nEsa noche crucé la puerta de entrada y, antes de llegar al comedor (allí papá me esperaba con la mesa servida), decidí entrar a mi habitación y quitarme la remera sudada.\n\nCuando abrí el ropero para buscar otras ropas, encontré un regalo. Debía abrirlo después de las doce, y no dominé mis ansias. Rompí la envoltura y lo vi… ¡El auto rojo! ¡Mi regalo de Navidad! Lo observé detenidamente. No era una Ferrari sino un Fiat. No se asemejaba al coche que había pedido, pero se parecía a eso que llamamos amor y felicidad.\n\nOmar Ochi – Del libro Cazadores de estrellas (2016 y 2025) . Es autor de 24 obras publicadas. Ha sido ganador del Certamen Literario Vendimia en tres ocasiones, además de otros prestigiosos certámenes.\n\nEl Conductor\n\nCada Navidad se repetía el ritual familiar: la cena abundante, los adornos, el pino con la estrella torcida, el brindis exagerado y… la eterna discusión por decidir quién manejaría para llevar a los demás a sus domicilios. La cena siempre era en casa de los abuelos, amplia, inmensa, con espacio para todos. Hasta allí viajaban hijos, nietos, primos y sobrinos para quienes ese lugar era un arca llena de recuerdos y un poco de nostalgia. Desde hacía años, don Ángel frenaba el ring levantando la mano: — Soy yo. Seco y determinante. En ese momento la discusión se desplomaba de inmediato, como si su voz fuera lo que todos esperaban. Él recogía las llaves, tomaba un vaso de agua antes de salir y llevaba a cada uno de regreso a casa. Lo que nadie sospechaba es que don Ángel disfrutaba esos viajes nocturnos. Le gustaban las calles silenciosas después del ruido, las luces intermitentes de los semáforos trasnochados, el monótono sonido del motor que adormecía sus pensamientos en aquellas navidades de su infancia infinita donde se supo feliz. Disfrutaba bajar un poco la ventanilla y sentir que tenía un momento sólo para él. Era su ritual secreto. Su verdadera Navidad. Pero ese año todo se desacomodó. Su enfermedad lo debilitó bastante y los médicos no recomendaban que manejara. Ese 24 de diciembre, la discusión familiar le pareció ajena. Se quedó sentado hasta el final de la noche, escuchando cómo debatían los demás. Se sentía extraño como si su sillón estuviera apartado del mundo.\n\nViviana Baldo . Es autora de más de una decena de obras y directora de Letras Proyecto Editorial .\n\nSalud al cielo\n\nA las ocho todavía había sol. Mi viejo regaba el patio para bajar el calor y el olor a tierra mojada se mezclaba con el humo de la leña que recién prendía. Yo armaba la mesa bajo el parral, y saqué cinco sillas, no seis.\n\nDespués, sin decir nada, traje la sexta.\n\nEra la del abuelo. Tenía el almohadón de siempre, aplastado de tantos años, con la forma exacta de él. La puse en su lugar, en la esquina, desde donde él siempre controlaba todo: la parrilla, el portón, quién llegaba y quién no. Mi mamá pasó con la ensalada, miró la silla, me miró a mí y siguió de largo. Me tocó el hombro apenas. Eso fue todo.\n\nLos tíos llegaron de a poco, con el calor pegado a la ropa. La tía Marta traía la ensalada rusa y ya venía discutiendo que con arvejas, que sin arvejas, que el abuelo la hacía con arvejas y punto. Se hizo un silencio cortito. Mi tío Raúl lo tapó con un chiste malo sobre el pan dulce y el maní con chocolate. “Costumbres de afuera”, decía, y era el primero en comérselos. Nos reímos todos para no mirar la punta de la mesa.\n\nYo me senté con el celular, como siempre. Hacía que miraba cosas. Pero el abuelo me había enseñado a prender el fuego, a leer la brasa, a no apurar la carne. “Al asado se lo escucha”, decía. Esa noche lo escuché yo solo, desde la reposera, y por primera vez el chisporroteo me sonó a una voz.\n\nCenamos tarde, como se cena acá. Había chorizos, vacío, la ensalada de la discordia y una radio vieja donde sonaba cuarteto. Alguien sirvió vino. Alguien pasó el pan. Cada tanto, sin ponerse de acuerdo, a alguien se le iba la mirada a la silla de la punta, como quien chequea que la puerta siga cerrada. Nadie se sentó en ella. Nadie dijo “pobre”. Mi prima chiquita, que no entiende todavía de ausencias, le puso adelante un pedazo de pan y se fue corriendo. Mi mamá lo dejó ahí.\n\nA las doce menos diez, la tía Marta se acordó de la sidra. Mi viejo la abrió con ese miedo de siempre al corcho, y ahí sí, todos de pie, los vasos en alto, las caras coloradas por el calor y algunas por el vino.\n\n—¡Feliz Navidad! —dijimos.\n\nY enseguida, bajito, como pasa siempre en mi familia, alguien agregó: “Por los que no están”. Los vasos subieron un poco más y todos miramos para arriba, hacia las hojas del parral. Yo no dije nada. No me salía. Tomé aire, bajé el vaso, agarré la copa que había quedado sin dueño, la llené hasta la mitad y la dejé frente a la silla de la punta. Después, acomodé el almohadón. Un poquito, nomás. Como lo acomodaba él antes de sentarse.\n\nMi mamá me abrazó por la espalda. Nadie habló. Y en el silencio, levanté mi vaso una vez más, miré el cielo y dije bajito: “Salud al cielo”.\n\nNelson Pizarro . Es profesor y autor de las novelas Secreto y Roto.\n\nMÁS NOTICIAS:",
+    "fecha_publicacion": "2026-12-24T16:38:06-03:00",
+    "fecha_creacion": "2026-12-25",
+    "es_actividad": false,
+    "es_garrafa_social": false,
+    "vigente": null,
+    "fecha_actividad": null,
+    "esActividad": false,
+    "fechaCaducidadActividad": null,
+    "fechasActividad": [],
+    "resumen": "Tres escritores mendocinos comparten cuentos navideños que exploran la infancia, los afectos y los recuerdos alrededor de la celebración.",
+    "status": "CATEGORIZADO",
+    "orden": 0
+  },
+  {
+    "titulo": "Día de la Tonada: un homenaje a la música que lleva el alma de Cuyo",
+    "link": "https://www.elsol.com.ar/cultura/dia-de-la-tonada-un-homenaje-a-la-musica-que-lleva-el-alma-de-cuyo/",
+    "imagen": "https://i0.wp.com/www.elsol.com.ar/wp-content/uploads/2026/12/images-41.jpg?fit=447%2C447&ssl=1",
+    "contenido": "La tonada es mucho más que un género musical: es una manera de contar la historia, expresar los sentimientos y transmitir la identidad de una región. En sus melodías, acompañadas por el inconfundible sonido de las guitarras, conviven el paisaje, las costumbres, los afectos y la memoria de los pueblos cuyanos.\n\nCada 23 de diciembre se celebra el Día de la Tonada , una fecha que rinde homenaje al nacimiento de Hilario Cuadros , ocurrido en 1902 en Guaymallén. Su nombre está estrechamente ligado a la historia de la música popular de Mendoza y a la proyección del cancionero cuyano más allá de las fronteras provinciales.\n\nA lo largo de su trayectoria, Cuadros creó e interpretó canciones que se incorporaron al repertorio tradicional de la región, entre ellas Cochero e’ plaza , Los sesenta granaderos , La monjita , Flor de Guaymallén , El niño y el canario , Bandera de los Andes y Virgen de la Carrodilla . Sus composiciones recuperaron episodios de la historia argentina, tradiciones religiosas, personajes populares y escenas de la vida cotidiana.\n\nLos Trovadores de Cuyo\n\nFundado por Hilario Cuadros a fines de la década de 1920, Los Trovadores de Cuyo fue uno de los conjuntos fundamentales para la difusión de la música regional. Con su estilo particular, el grupo contribuyó a proyectar la tonada y otras expresiones del folclore cuyano hacia distintos escenarios del país.\n\nLa obra de Cuadros se convirtió así en un puente entre generaciones. Sus canciones, transmitidas de padres a hijos y recreadas por numerosos intérpretes, permanecen vigentes en peñas, festivales, encuentros populares y celebraciones tradicionales.\n\nCon sus versos, sus melodías y el protagonismo de las guitarras, la tonada tiene una personalidad propia dentro del folclore argentino. Es una canción que suele encontrar en el amor, la nostalgia, el paisaje, la amistad y las costumbres populares sus principales motivos de inspiración.\n\nTambién tiene una particular forma de encuentro: el cogollo, ese verso que se dedica especialmente a alguien durante la interpretación, constituye una de sus expresiones más características y representa el espíritu de hospitalidad y cercanía que distingue a esta tradición.\n\nEn Mendoza, la tonada ocupa un lugar central en el patrimonio cultural. Su celebración también permite reconocer a los músicos, cantores, compositores e investigadores que, con su trabajo, sostienen la continuidad de este legado.\n\nCada Día de la Tonada en diciembre, entonces, la evocación de Hilario Cuadros invita a volver a esas canciones que forman parte de la memoria colectiva. Mientras haya una guitarra y una voz dispuesta a cantarla, la tonada seguirá encontrando nuevas formas de permanecer viva.\n\nMÁS NOTICIAS:",
+    "fecha_publicacion": "2026-12-24T07:09:14-03:00",
+    "fecha_creacion": "2026-12-25",
+    "es_actividad": false,
+    "es_garrafa_social": false,
+    "vigente": null,
+    "fecha_actividad": null,
+    "esActividad": false,
+    "fechaCaducidadActividad": null,
+    "fechasActividad": [],
+    "resumen": "",
+    "status": "CATEGORIZADO",
+    "orden": 0
+  },
+  {
+    "titulo": "“Mamálvinas”: historias de lo que la guerra nos dejó",
+    "link": "https://www.elsol.com.ar/cultura/mamalvinas-historias-de-lo-que-la-guerra-nos-dejo/",
+    "imagen": "https://i0.wp.com/www.elsol.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-09.52.22.jpeg?fit=675%2C1200&ssl=1",
+    "contenido": "En doce relatos atravesados por el frío, la niebla, las cartas y los fantasmas, Mamálvinas ( Estornino , 2026), el libro del mendocino Fabián Amad , manifiesta las secuelas de la guerra más allá del combate. Con una mirada íntima y profundamente humana, el autor recupera voces de madres, veteranos, hermanos y nietos para hablar del trauma, la culpa, el silencio, la memoria y la necesidad de despedirse sin olvidar. Este libro convierte la experiencia de Malvinas en territorio narrativo y mantiene viva una pregunta colectiva que todavía nos atraviesa.\n\n“El libro sigue la línea de Crónicas de la Tremenda , con la que gané el 2020 el certamen Vendimia, que es un libro de cuentos sobre los desconocidos, sobre los nadies, que colaboraron con la campaña sanmartiniana del Cruce de los Andes. En este caso, es un libro sobre todas las pérdidas de Malvinas. Malvinas no terminó con la última bala, siguió en el dolor, en el duelo de los que quedaron, de las madres, de las esposas, de los hijos, hasta de los mismos combatientes” , comenta el autor.\n\n¿Qué queda de una guerra cuando cesa el combate? Las historias de Mamálvinas nos ayudan a mirarnos con profundidad e invitan a que no dejemos pasar la herida de la guerra con indiferencia.\n\n“Hay dos o tres cuentos que son sobre los combatientes. Pero, fundamentalmente, los relatos expresan los entornos de los que lucharon y no volvieron, o volvieron mal. Es un libro muy emotivo, que habla sobre el duelo y la esperanza. He tratado de plasmar en él todo eso que no se conoce en los libros de historia, del dolor propio, del dolor interior de cada uno. Y sacarlo a la luz, que se conozca y se valore de otra manera” , concluye Fabián Amad.\n\nSobre el autor\n\nSergio Fabián Amad es arquitecto. Ganó el Certamen Internacional Cuentos del desierto, con el cuento “El hacedor de lluvia”, editorial Equinoxio (2018). Luego, en 2020, ganó el Certamen Vendimia en categoría Cuento por su obra Crónicas de la Tremenda . Además, ha sido distinguido con el Tercer premio del “Premio Provincia del Chaco 2022” y el Tercer premio en el 5ª Concurso de Microcuentos “MALVINAS”, organizado por la ASC La Fabrica Cultural de la provincia de Chaco en 2023. Su relato “Noche Adentro” fue seleccionado por el concurso internacional de cuentos “Yo te cuento Buenos Aires”, auspiciado por la Legislatura de la Ciudad de Buenos Aires, para ser parte de la edición de Diamante, que celebra los 20 años del concurso. Este año, obtuvo el Primer premio de “Jarilla y salitre” – Microcuentos en la SADE de General Alvear. Participó en numerosas antologías con cuentos diversos.\n\nUno de los relatos: Mamálvinas\n\nMamángustia ordena por décima vez el cuarto. Repasa con el lampazo debajo de la cama y quita una arruga inexistente en la frazada. Coloca dos platos en la mesa, después de asegurarse de que el puchero esté a la temperatura adecuada. Antes de sentarse a comer, va hacia el frente y confirma que la puerta de entrada se encuentre sin llave. Una nunca sabe. Tal vez Matías vuelva sin aviso. Tal vez solo sea una pesadilla.\n\nLa soledad le pesa. Espía por los visillos, le da de comer a las gallinas mirando sobre su hombro. Barre la vereda sin perder de vista la esquina y la tarde viene y la abraza y la consuela y la mantiene ahí, de pie, como a cualquier madre que espera.\n\nMamánostalgia no puede evitar que la atropellen los días y la espanten las noches. El amarillo de los fresnos ya no la seduce. ¡Este otoño es tan distinto! Algún escalofrío delata que los pasos de su hijo no están para pisar las hojas mustias. ¿Por qué será que la ausencia de crujidos duele tanto?\n\nMamásimpleza mira los noticieros y no entiende esta guerra. Y no entiende por qué su hijo ni por qué su patria. Vivir era tan simple como limpiar casas ajenas y tomar la media tarde con tostadas y manteca. Algo debe estar mal en el mundo para que las cosas sencillas dejen de suceder y lo espantoso se presente como necesario.\n\nY lo espantoso está allí… en el vasto territorio de su desamparo.\n\nMamáinstinto se estruja el vientre: es junio, es mediodía; afuera llueve. Le duele ahí, en las entrañas donde lo gestó. Los espíritus susurran en su oído y ellos le revelan que su Matías se ha ido. Escruta la oscura claridad y entiende que en la soledad de la isla Soledad, su hijo ha muerto. Ella, que no creció sin dolor, sabe en ese momento lo que es el dolor. Olvida el aroma de los duraznos y viaja a un país extraño, desconocido, sin siquiera salir de su casa. Desesperada junta las manos, mira al cielo como le enseñara su abuela, suplica de rodillas en el gastado piso de mosaicos. El silencio de las horas es la impar respuesta que recibe.\n\nLa luz de la tarde la adormece. Busca el refugio de su cama. Fría, desolada. Ya no llueve. Agotada duerme hasta que vuelve el día. El sol que penetra la ventana promete mantenerla con vida, sin importarle que ella se niegue a esa oferta.\n\nMamálágrimas llora a solas, llora a escondidas en el rincón donde su pequeño cuerpo se cobija, un rincón donde nadie la ve. Por vez primera, no sabe qué hacer con sus horas. Sus padres muertos, su marido desaparecido: solo sabe ser mamá de Matías, como en los últimos dieciocho años. No entiende otra cosa que vivir por él. Acurrucada, recuerda esos meses de espera. Lo maravilloso que le pasó en la vida. Sentir cómo su niño está dentro de su sangre y pasa por su corazón cada minuto. Se queda en ella, por más que su útero se deshinche y esa personita llore por fin en sus brazos. Verlo crecer, decir su primer «mamá», su guardapolvo blanco, el orgullo de que termine el secundario, contemplarlo de lejos pasear con su noviecita por la plaza. Después, el telegrama; después, el beso a las apuradas. Después…\n\nMamádesconsuelo no sabe cómo seguir adelante. Cómo levantarse y no deambular entre la silenciosa violencia de sus cenizas. Extraña su andar por el pasillo, 2 sus abrazos. Para expulsar la inutilidad de sus manos ateridas, se va refugiando en pequeños gestos que le ayuden a sobrevivir. Zurce los manteles, poda sus pesadillas, amasa el pan y deja leudar sus suspiros, lava la ropa, conduce a las enredaderas en su viaje inmóvil por la medianera. Cuando sopla viento del sur, aguza su oído para ver si le trae alguna voz. Nada alcanza para ahuyentar su oscuridad, por más que busque la luz dorada de la tarde.\n\nMamátormenta ordena su constelación de objetos rotos. Les busca un sentido. Enciende una vela a la Virgen y luego la apaga porque su espanto niega la fe. No quiere vivir entre fantasmas y sabe que la forma de desterrarlos es con la mirada. Demanda que sus ojos sean testigos de lo que dictan sus entrañas. Aprendió hace años a semblantear la muerte. Sabe que para exorcizarla necesita imperiosamente ver la tumba, tocar la lápida. No existe más salida que la de ir hasta el yermo donde le han dicho que descansa su hijo. Pide y suplica en vano; su pobreza le cierra accesos y su amor de madre la hace golpear puertas imposibles. En algún momento se rendirá, en algún año muy lejano o quizá allá, en la otra vida. Ahora no. Hoy no. Enfrenta coroneles, ministros, funcionarios. Muestra su puño pequeño, amenaza, grita. Pocas cosas detienen el avance arrasador de una madre.\n\nLas oficinas la miran de reojo y la burocracia se esconde cuando ella aparece. Para que su furia escampe le conceden su deseo.\n\nMamácicatriz busca su gastado abrigo y sube al avión aferrada a un pequeño bolso. Le sudan las manos y el corazón se espanta. El mar, las islas. El viaje desde el aeropuerto al cementerio le aplasta el alma. El gris que circunda las cruces blancas tiene el mismo tono que sus ojos y se mixtura con el cielo.\n\n¿Es así el país de la muerte?\n\nBusca ansiosa el nombre en las losas de granito negro. No lo encuentra. En varias de las tumbas está grabado “Soldado argentino, solo conocido por Dios”. Elige una cualquiera. Se extiende plena en la grava. Quiere ser toda lágrimas para filtrarse en la tierra y abrazar a su hijo, arroparlo y que el hambre y el frío no duelan más. Alguien la toma del brazo, la levanta, la abraza. Solo otra madre como ella puede entenderla. Saben que hay heridas que cierran y no sanan.\n\nMamátristeza vuelve a sus ritos cotidianos, ya no vive bajo la mirada imaginaria de personas ausentes. Lo único que busca la muerte es comernos el alma, fragmentándola en tantos pedacitos como personas amadas hayamos perdido. Ella intenta entonces dibujar el mundo a su manera, concibe nuevas cartas de navegación y las hilvana con el hilo de la vida cotidiana. Visita a sus vecinas, le protesta al almacenero y por las noches abre las ventanas para que entre la brisa de los grillos. Ella no olvida: la guerra sigue allí, dentro del periódico en el que envuelven las costeletas o en el televisor a las nueve de la noche; sin embargo, hay una entereza que impide que el daño penetre más en ella. Sus lágrimas quedaron en el sur custodiando una tumba de grava.\n\nMamárutina quiere volverse de piedra. La memoria no lo permite. Demasiado amor de madre sin uso le ha quedado dentro. Han pasado cinco años desde la guerra. El mundo ha cambiado. Lo siente en el cielo. Lo siente en el aire, lo huele en el aire. Desde que volvió de las islas solo pone un plato en la mesa, sin embargo, no puede evitar seguir espiando hacia la esquina mientras barre la vereda. Falta su Matías. Sabe que él no puede venir hasta ella. Pero ella puede ir donde está él.\n\nEstá tan acostumbrada a vivir que se queda por ahora. Aunque el vivir la trate con furiosa indiferencia, ella desea la vida como si fuera agua.\n\nMamáentereza, corazón de mariposa, acude al llamado de sutiles golpes en la puerta. La joven la mira y ella sonríe al recordar sus ojos. El tiempo ha caminado por su rostro, pero la reconoce. —Hola, doña Josefina —dice la muchacha. Detrás de su figura asoma un niño vergonzoso aferrado a las polleras. Parecido a su Matías, apenas más delgado.\n\nElla sabe que los sueños y la sangre viajan lejos. El dolor le enseñó que, aunque la muerte siempre gana, la vida nunca se rinde.\n\nYa no hay hambre. Ya no hay frío.\n\nMamáternura, aguantando apenas la emoción, se arrodilla y abraza al hijo de su hijo.\n\nMÁS NOTICIAS:",
+    "fecha_publicacion": "2026-12-23T07:26:53-03:00",
+    "fecha_creacion": "2026-12-25",
+    "es_actividad": false,
+    "es_garrafa_social": false,
+    "vigente": null,
+    "fecha_actividad": null,
+    "esActividad": false,
+    "fechaCaducidadActividad": null,
+    "fechasActividad": [],
+    "resumen": "El autor mendocino Fabián Amad presenta Mamálvinas, un libro de relatos sobre las secuelas y el dolor de la guerra más allá del combate.",
+    "status": "CATEGORIZADO",
+    "orden": 0
+  },
+  {
+    "titulo": "Cristian \"Pity\" Álvarez fue internado en terapia intensiva: \"Está mal\", aseguró su abogado",
+    "link": "https://www.diariouno.com.ar/espectaculos/cristian-pity-alvarez-fue-internado-terapia-intensiva-esta-mal-aseguro-su-abogado-n1629559",
+    "imagen": "https://media.diariouno.com.ar/p/61080927e5cda5abaa6fc43e8d03f244/adjuntos/298/imagenes/009/752/0009752159/1200x675/smart/pity-alvarez.jpg",
+    "contenido": "El músico Cristian \\\"Pity\\\" Álvarez, condenado a 12 años de prisión por el homicidio de un vecino en Villa Lugano, se descompensó este viernes 25 de diciembre y quedó internado en terapia intensiva en el Hospital Tornú. Según informó la agencia Noticias Argentinas (NA), el ex líder de Viejas Locas e Intoxicados se encontraba alojado en la clínica psiquiátrica Solar Colonial, en la localidad bonaerense de Castelar, cuando sufrió el cuadro. En diálogo con NA, Sebastián Queijeiro, uno de los abogados defensores del artista, confirmó la gravedad del episodio y precisó que el cantante atraviesa un \\\"cuadro hipertensivo muy profundo\\\". El letrado también explicó que evalúan trasladarlo a otra institución, aunque encuentran trabas recurrentes para concretar la derivación. \\\"Es muy triste la situación. Queremos derivarlo pero tenemos el problema de siempre, nadie me lo quiere aceptar porque tiene sobrepeso y abstinencia. Toma la misma medicación que consumía Maradona para el corazón. Está mal\\\", se lamentó Queijeiro. La condena y un juicio marcado por incidentes El pasado viernes 20 de noviembre, el Tribunal Oral en lo Criminal y Correccional N.º 29 de la Ciudad de Buenos Aires -integrado por los jueces Gustavo Goerner (presidente), Juan Ramos Padilla y Hugo Navarro- condenó a Álvarez a 12 años de prisión tras declararlo penalmente responsable del delito de homicidio agravado por el uso de arma de fuego. La Justicia lo halló culpable del homicidio de Cristian Maximiliano Díaz, asesinado de cuatro disparos el 12 de julio de 2018 en el complejo habitacional Cardenal Samoré, en el barrio porteño de Villa Lugano. Tras el ataque, Álvarez huyó del lugar, descartó el arma en una alcantarilla y se dirigió al boliche Pinar de Rocha, en Ramos Mejía (partido de La Matanza). El debate oral y público también estuvo atravesado por distintos incidentes protagonizados por el músico: durante las audiencias se quedó dormido, roncó, sufrió descompensaciones e incluso llegó a consumir cocaína al momento de declarar. En ese mismo período chocó un vehículo en una estación de servicio, fue derivado a dos hospitales porteños y la Justicia terminó ordenando su internación contra su voluntad en el nosocomio de Morón. Fuente: Noticias Argentinas.",
+    "fecha_publicacion": "2026-12-25T16:38:34-03:00",
+    "fecha_creacion": "2026-12-25",
+    "autor": "Gonzalo Ponce",
+    "es_actividad": false,
+    "es_garrafa_social": false,
+    "vigente": null,
+    "fecha_actividad": null,
+    "esActividad": false,
+    "fechaCaducidadActividad": null,
+    "fechasActividad": [],
+    "resumen": "El músico Cristian Pity Álvarez fue internado en terapia intensiva tras sufrir un cuadro hipertensivo profundo.",
     "status": "CATEGORIZADO",
     "orden": 0
   }

@@ -283,6 +283,27 @@
     "orden": 14
   },
   {
+    "titulo": "Cosecha de risas llegará al Teatro Quintanilla en enero y febrero de 2027",
+    "link": "https://www.diariomendoza.com.ar/entretenimiento/cosecha-risas-llegara-teatro-quintanilla-enero-febrero-2027-n190650",
+    "imagen": "https://statics.diariomendoza.com.ar/2025/06/685330bb93de8.jpg",
+    "contenido": "Durante los meses de enero y febrero de 2027 , el Teatro Quintanilla será sede de \"Cosecha de risas en la Ciudad\" , un ciclo estival dedicado íntegramente al humor y la comedia local. La propuesta buscará convertir a la sala municipal en un punto de encuentro veraniego para disfrutar del teatro y celebrar el talento de artistas mendocinos.\n\nteatro quintanilla\n\nLa temporada estará compuesta por diez encuentros con diferentes formatos y espectáculos pensados para todo tipo de públicos. Si bien aún restan conocerse las fechas exactas y la grilla completa de comediantes y elencos participantes, desde la organización adelantaron que el eje de la programación será la celebración del humor en vivo durante el receso de verano.\n\nDe este modo, la tradicional sala ubicada en el subsuelo de la plaza Independencia renovará su cartelera durante la temporada estival con una apuesta centrada en la producción escénica de la provincia. Se espera que en las próximas semanas se confirmen los días, horarios y nombres que integrarán cada una de las funciones.",
+    "fecha_publicacion": "2026-12-22T20:18:00-03:00",
+    "fecha_creacion": "2026-12-23",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2027-01-01/2027-02-28",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2027-02-28",
+    "fechasActividad": [
+      "2027-01-01",
+      "2027-02-28"
+    ],
+    "resumen": "El Teatro Quintanilla albergará en enero y febrero de 2027 el ciclo estival Cosecha de risas con humor local.",
+    "status": "CATEGORIZADO",
+    "orden": 15
+  },
+  {
     "titulo": "Crianza y emociones: dos espacios para fortalecer los vínculos familiares y el bienestar de las infancias",
     "link": "https://www.godoycruz.gob.ar/acompanamiento-crianzas-infancias-en-calma/",
     "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2025/09/parque-de-los-niños9.jpg",
@@ -306,7 +327,7 @@
     ],
     "resumen": "Godoy Cruz desarrolla programas de acompañamiento a crianzas e infancias en calma para fortalecer vínculos familiares y bienestar emocional.",
     "status": "CATEGORIZADO",
-    "orden": 15
+    "orden": 16
   },
   {
     "titulo": "El Frank Romero Day convocó a 156.000 personas en 2026 y se consolidó como polo de espectáculos masivos",
@@ -327,7 +348,7 @@
     ],
     "resumen": "El Teatro Griego Frank Romero Day albergó diversos espectáculos masivos durante 2026, consolidándose como un polo cultural estratégico en Mendoza.",
     "status": "CATEGORIZADO",
-    "orden": 16
+    "orden": 17
   },
   {
     "titulo": "Alfredo Sepúlveda celebrará 60 años de trayectoria en San Rafael",
@@ -346,27 +367,6 @@
       "2027-01-23"
     ],
     "resumen": "Alfredo Sepúlveda celebrará 60 años de trayectoria musical con un espectáculo integral en San Rafael.",
-    "status": "CATEGORIZADO",
-    "orden": 17
-  },
-  {
-    "titulo": "Cosecha de risas llegará al Teatro Quintanilla en enero y febrero de 2027",
-    "link": "https://www.diariomendoza.com.ar/entretenimiento/cosecha-risas-llegara-teatro-quintanilla-enero-febrero-2027-n190650",
-    "imagen": "https://statics.diariomendoza.com.ar/2025/06/685330bb93de8.jpg",
-    "contenido": "Durante los meses de enero y febrero de 2027 , el Teatro Quintanilla será sede de \"Cosecha de risas en la Ciudad\" , un ciclo estival dedicado íntegramente al humor y la comedia local. La propuesta buscará convertir a la sala municipal en un punto de encuentro veraniego para disfrutar del teatro y celebrar el talento de artistas mendocinos.\n\nteatro quintanilla\n\nLa temporada estará compuesta por diez encuentros con diferentes formatos y espectáculos pensados para todo tipo de públicos. Si bien aún restan conocerse las fechas exactas y la grilla completa de comediantes y elencos participantes, desde la organización adelantaron que el eje de la programación será la celebración del humor en vivo durante el receso de verano.\n\nDe este modo, la tradicional sala ubicada en el subsuelo de la plaza Independencia renovará su cartelera durante la temporada estival con una apuesta centrada en la producción escénica de la provincia. Se espera que en las próximas semanas se confirmen los días, horarios y nombres que integrarán cada una de las funciones.",
-    "fecha_publicacion": "2026-12-22T20:18:00-03:00",
-    "fecha_creacion": "2026-12-23",
-    "es_actividad": true,
-    "es_garrafa_social": false,
-    "vigente": true,
-    "fecha_actividad": "2027-01-01/2027-02-28",
-    "esActividad": true,
-    "fechaCaducidadActividad": "2027-02-28",
-    "fechasActividad": [
-      "2027-01-01",
-      "2027-02-28"
-    ],
-    "resumen": "El Teatro Quintanilla albergará en enero y febrero de 2027 el ciclo estival Cosecha de risas con humor local.",
     "status": "CATEGORIZADO",
     "orden": 18
   },
@@ -422,26 +422,6 @@
     "orden": 20
   },
   {
-    "titulo": "Las escuelas de verano abren sus inscripciones para personas con discapacidad y mayores de 55 años",
-    "link": "https://www.godoycruz.gob.ar/las-escuelas-de-verano-abren-sus-inscripciones-para-personas-con-discapacidad-y-mayores-de-55-anos/",
-    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/01/escuela-de-personas-mayores2.jpg",
-    "contenido": "Godoy Cruz abre las inscripciones para las escuelas de verano 2026-2027 destinadas a personas con discapacidad y mayores de 55 años. Las actividades comenzarán el 14 de diciembre y se extenderán hasta el 5 de febrero, en distintos polis y clubes del Departamento\n\nEl Municipio prepara una nueva temporada de escuelas de verano. La propuesta incluye actividades recreativas, deportivas y acuáticas para personas con discapacidad y mayores de 55 años.\n\nCabe destacar que, las actividades se desarrollarán del 14 de diciembre al 5 de febrero de 2027. Además, tendrán distintas sedes y modalidades de inscripción, según cada grupo.\n\nEscuelas de verano para personas con discapacidad\n\nLa propuesta inclusiva está destinada a niños, jóvenes y adultos a partir de los 6 años. Contempla actividades deportivas, recreativas y acuáticas adaptadas a las necesidades de cada participante.\n\nPara participar, es necesario contar con el Certificado Único de Discapacidad (C UD) vigente y tener control de esfínteres, sin utilizar pañal.\n\nLas actividades se distribuirán de acuerdo con las edades:\n\nDe 6 a 12 años: Poli social y deportivo Biritos.\n\nDe 13 a 18 años: Poli social y deportivo La Gloria.\n\nMayores de 18 años: Poli social y deportivo La Gloria.\n\nInscripciones y documentación\n\nLas inscripciones serán presenciales los días 24 y 25 de noviembre, de 9 a 16, en Hiper Libertad (Joaquín V. González 450).\n\nLos interesados deberán presentar:\n\nFotocopia del DNI del participante.\n\nFotocopia del DNI del adulto responsable.\n\nFotocopia del CUD vigente.\n\nUna foto carnet.\n\nActividades de verano para mayores de 55 años\n\nEs importante resaltar que, las personas mayores de 55 años también podrán participar de las escuelas de verano.\n\nLa temporada incluirá actividades terrestres y de natación . Asimismo, contará con el tradicional «tercer tiempo» , un espacio pensado para compartir, socializar y disfrutar de encuentros grupales.\n\nLas sedes habilitadas serán:\n\nPoli social y deportivo Biritos.\n\nPoli social y deportivo La Gloria.\n\nClub Vialidad.\n\nClub Talleres.\n\nClub IMPSA.\n\n¿Cuándo son las inscripciones?\n\nPara este grupo, las inscripciones online estarán habilitadas los días 3 y 4 de diciembre en este enlace\n\nPor otra parte, quienes necesiten ingresar a la lista de espera podrán hacerlo presencialmente los días 10 y 11 de diciembre. La atención será de 9 a 13 en el CAPeM, ubicado en Derqui y Mármol.\n\nTeléfonos para consultas\n\nPara obtener más información sobre las escuelas de verano, se encuentran disponibles las siguientes vías de contacto:\n\nDirección de Políticas Inclusivas: 442 9351.\n\nCAPeM: 4133239.",
-    "fecha_creacion": "2026-12-02",
-    "es_actividad": true,
-    "es_garrafa_social": false,
-    "vigente": true,
-    "fecha_actividad": "2026-12-14/2027-02-05",
-    "resumen": "Inscripciones para escuelas de verano para personas con discapacidad y mayores de 55 años. Actividades del 14 de diciembre al 5 de febrero.",
-    "esActividad": true,
-    "fechasActividad": [
-      "2026-12-14",
-      "2027-02-05"
-    ],
-    "fechaCaducidadActividad": "2027-02-05",
-    "status": "CATEGORIZADO",
-    "orden": 21
-  },
-  {
     "titulo": "Se inaugura “De barro y silencio”, la muestra de Andrés Casciani y Ángeles Díaz",
     "link": "https://www.elsol.com.ar/cultura/se-inaugura-de-barro-y-silencio-la-muestra-de-andres-casciani-y-angeles-diaz/",
     "imagen": "https://i0.wp.com/www.elsol.com.ar/wp-content/uploads/2026/12/INSTAGRAM-De-Barro-y-Silencio-scaled.jpeg?fit=960%2C1200&ssl=1",
@@ -460,7 +440,7 @@
     ],
     "resumen": "Inauguración de la muestra de pinturas e ilustraciones 'De barro y silencio' de Ángeles Díaz y Andrés Casciani en La Bancaria.",
     "status": "CATEGORIZADO",
-    "orden": 22
+    "orden": 21
   },
   {
     "titulo": "Quedó inaugurado el IV Salón Expositivo José Scacco en Salas de Arte Libertad",
@@ -480,7 +460,7 @@
     ],
     "resumen": "Inauguración del IV Salón Expositivo José Scacco en Salas de Arte Libertad, con obras de artistas mendocinos y entrada gratuita hasta el 31 de enero.",
     "status": "CATEGORIZADO",
-    "orden": 23
+    "orden": 22
   },
   {
     "titulo": "La transformación hecha escultura: llegó “Evolución” al espacio de arte del Hilton Mendoza",
@@ -499,7 +479,7 @@
     ],
     "fechaCaducidadActividad": "2027-02-14",
     "status": "CATEGORIZADO",
-    "orden": 24
+    "orden": 23
   },
   {
     "titulo": "Inauguró “Animalurgia”, la muestra de esculturas de Pancho Portnoy",
@@ -520,7 +500,7 @@
     ],
     "resumen": "Inauguró la muestra de esculturas en metal Animalurgia del artista Pancho Portnoy en Maipú.",
     "status": "CATEGORIZADO",
-    "orden": 25
+    "orden": 24
   },
   {
     "titulo": "Animalurgia, la muestra de esculturas en metal de un mendocino que llega a Lunlunta",
@@ -540,6 +520,26 @@
       "2027-02-17"
     ],
     "resumen": "Muestra de esculturas en metal Animalurgia del artista mendocino Jacobo Pancho Portnoy en Vash Espacio Cultural.",
+    "status": "CATEGORIZADO",
+    "orden": 25
+  },
+  {
+    "titulo": "Las escuelas de verano abren sus inscripciones para personas con discapacidad y mayores de 55 años",
+    "link": "https://www.godoycruz.gob.ar/las-escuelas-de-verano-abren-sus-inscripciones-para-personas-con-discapacidad-y-mayores-de-55-anos/",
+    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/01/escuela-de-personas-mayores2.jpg",
+    "contenido": "Godoy Cruz abre las inscripciones para las escuelas de verano 2026-2027 destinadas a personas con discapacidad y mayores de 55 años. Las actividades comenzarán el 14 de diciembre y se extenderán hasta el 5 de febrero, en distintos polis y clubes del Departamento\n\nEl Municipio prepara una nueva temporada de escuelas de verano. La propuesta incluye actividades recreativas, deportivas y acuáticas para personas con discapacidad y mayores de 55 años.\n\nCabe destacar que, las actividades se desarrollarán del 14 de diciembre al 5 de febrero de 2027. Además, tendrán distintas sedes y modalidades de inscripción, según cada grupo.\n\nEscuelas de verano para personas con discapacidad\n\nLa propuesta inclusiva está destinada a niños, jóvenes y adultos a partir de los 6 años. Contempla actividades deportivas, recreativas y acuáticas adaptadas a las necesidades de cada participante.\n\nPara participar, es necesario contar con el Certificado Único de Discapacidad (C UD) vigente y tener control de esfínteres, sin utilizar pañal.\n\nLas actividades se distribuirán de acuerdo con las edades:\n\nDe 6 a 12 años: Poli social y deportivo Biritos.\n\nDe 13 a 18 años: Poli social y deportivo La Gloria.\n\nMayores de 18 años: Poli social y deportivo La Gloria.\n\nInscripciones y documentación\n\nLas inscripciones serán presenciales los días 24 y 25 de noviembre, de 9 a 16, en Hiper Libertad (Joaquín V. González 450).\n\nLos interesados deberán presentar:\n\nFotocopia del DNI del participante.\n\nFotocopia del DNI del adulto responsable.\n\nFotocopia del CUD vigente.\n\nUna foto carnet.\n\nActividades de verano para mayores de 55 años\n\nEs importante resaltar que, las personas mayores de 55 años también podrán participar de las escuelas de verano.\n\nLa temporada incluirá actividades terrestres y de natación . Asimismo, contará con el tradicional «tercer tiempo» , un espacio pensado para compartir, socializar y disfrutar de encuentros grupales.\n\nLas sedes habilitadas serán:\n\nPoli social y deportivo Biritos.\n\nPoli social y deportivo La Gloria.\n\nClub Vialidad.\n\nClub Talleres.\n\nClub IMPSA.\n\n¿Cuándo son las inscripciones?\n\nPara este grupo, las inscripciones online estarán habilitadas los días 3 y 4 de diciembre en este enlace\n\nPor otra parte, quienes necesiten ingresar a la lista de espera podrán hacerlo presencialmente los días 10 y 11 de diciembre. La atención será de 9 a 13 en el CAPeM, ubicado en Derqui y Mármol.\n\nTeléfonos para consultas\n\nPara obtener más información sobre las escuelas de verano, se encuentran disponibles las siguientes vías de contacto:\n\nDirección de Políticas Inclusivas: 442 9351.\n\nCAPeM: 4133239.",
+    "fecha_creacion": "2026-12-02",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2026-12-14/2027-02-05",
+    "resumen": "Inscripciones para escuelas de verano para personas con discapacidad y mayores de 55 años. Actividades del 14 de diciembre al 5 de febrero.",
+    "esActividad": true,
+    "fechasActividad": [
+      "2026-12-14",
+      "2027-02-05"
+    ],
+    "fechaCaducidadActividad": "2027-02-05",
     "status": "CATEGORIZADO",
     "orden": 26
   },
@@ -585,26 +585,6 @@
     "orden": 28
   },
   {
-    "titulo": "El Metrotranvía suma seis nuevas estaciones y conecta Mendoza con Benegas",
-    "link": "https://www.godoycruz.gob.ar/metrotranvia-mendoza-estacion-benegas-horarios-recorrido/",
-    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/12/metrotranvia-benegas2.jpeg",
-    "contenido": "El servicio regular del Metrotranvía comenzará a operar en el nuevo tramo entre las estaciones Mendoza y Benegas desde este miércoles 23. De este modo, el transporte público suma cinco kilómetros de vía doble que fortalecen la conectividad urbana en Godoy Cruz\n\nEn esta primera etapa, las formaciones circularán todos los días en el horario de 8 a 21. Asimismo, la frecuencia inicial será de 35 minutos entre cada viaje.\n\nPor otro lado, este esquema provisorio de funcionamiento se mantendrá vigente hasta el próximo 15 de febrero.\n\nNuevas paradas y modalidad de pago\n\nEl flamante recorrido parte desde Pellegrini e incorpora seis paradas estratégicas para los vecinos del departamento . En concreto, las estaciones habilitadas son Chacabuco, Rivadavia, San Vicente, San Martín Sur, Trapiche y Benegas. Gracias a esta extensión, miles de usuarios contarán con una alternativa sustentable y rápida para sus traslados diarios.\n\nRespecto al sistema de cobro, los paradores aún no cuentan con molinetes ni infraestructura inteligente instalada. Por lo tanto, los pasajeros deberán abonar su boleto directamente a bordo de las duplas al momento de subir. Sin embargo, el equipamiento tecnológico se completará durante los próximos meses.\n\nProyección de frecuencias para febrero\n\nUna vez finalizado este período inicial de adaptación, el sistema ferroviario entrará en una fase de optimización operativa. A partir de mediados de febrero, se sumarán nuevas unidades de manera progresiva al circuito. Como resultado, los tiempos de espera disminuirán de forma gradual hasta alcanzar la frecuencia habitual de 10 minutos.\n\nCabe destacar que esta obra representa un avance clave para la movilidad metropolitana y el ordenamiento del tránsito. Además, consolida a Godoy Cruz como un nodo fundamental dentro de la red de transporte público de Mendoza.",
-    "fecha_creacion": "2026-12-22",
-    "es_actividad": true,
-    "es_garrafa_social": false,
-    "vigente": true,
-    "fecha_actividad": "2026-12-23/2027-02-15",
-    "esActividad": true,
-    "fechaCaducidadActividad": "2027-02-15",
-    "fechasActividad": [
-      "2026-12-23",
-      "2027-02-15"
-    ],
-    "resumen": "El servicio del Metrotranvía comienza a operar en el nuevo tramo entre Mendoza y Benegas desde este miércoles 23.",
-    "status": "CATEGORIZADO",
-    "orden": 29
-  },
-  {
     "titulo": "Godoy Cruz acompaña al comercio local con promociones y sorteos en Yrigoyen",
     "link": "https://www.godoycruz.gob.ar/godoy-cruz-acompana-al-comercio-local-con-promociones-y-sorteos-en-yrigoyen/",
     "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/10/Yrigoyen-y-San-Martín.jpg",
@@ -621,6 +601,26 @@
       "2026-12-31"
     ],
     "fechaCaducidadActividad": "2026-12-31",
+    "status": "CATEGORIZADO",
+    "orden": 29
+  },
+  {
+    "titulo": "El Metrotranvía suma seis nuevas estaciones y conecta Mendoza con Benegas",
+    "link": "https://www.godoycruz.gob.ar/metrotranvia-mendoza-estacion-benegas-horarios-recorrido/",
+    "imagen": "https://www.godoycruz.gob.ar/wp-content/uploads/2026/12/metrotranvia-benegas2.jpeg",
+    "contenido": "El servicio regular del Metrotranvía comenzará a operar en el nuevo tramo entre las estaciones Mendoza y Benegas desde este miércoles 23. De este modo, el transporte público suma cinco kilómetros de vía doble que fortalecen la conectividad urbana en Godoy Cruz\n\nEn esta primera etapa, las formaciones circularán todos los días en el horario de 8 a 21. Asimismo, la frecuencia inicial será de 35 minutos entre cada viaje.\n\nPor otro lado, este esquema provisorio de funcionamiento se mantendrá vigente hasta el próximo 15 de febrero.\n\nNuevas paradas y modalidad de pago\n\nEl flamante recorrido parte desde Pellegrini e incorpora seis paradas estratégicas para los vecinos del departamento . En concreto, las estaciones habilitadas son Chacabuco, Rivadavia, San Vicente, San Martín Sur, Trapiche y Benegas. Gracias a esta extensión, miles de usuarios contarán con una alternativa sustentable y rápida para sus traslados diarios.\n\nRespecto al sistema de cobro, los paradores aún no cuentan con molinetes ni infraestructura inteligente instalada. Por lo tanto, los pasajeros deberán abonar su boleto directamente a bordo de las duplas al momento de subir. Sin embargo, el equipamiento tecnológico se completará durante los próximos meses.\n\nProyección de frecuencias para febrero\n\nUna vez finalizado este período inicial de adaptación, el sistema ferroviario entrará en una fase de optimización operativa. A partir de mediados de febrero, se sumarán nuevas unidades de manera progresiva al circuito. Como resultado, los tiempos de espera disminuirán de forma gradual hasta alcanzar la frecuencia habitual de 10 minutos.\n\nCabe destacar que esta obra representa un avance clave para la movilidad metropolitana y el ordenamiento del tránsito. Además, consolida a Godoy Cruz como un nodo fundamental dentro de la red de transporte público de Mendoza.",
+    "fecha_creacion": "2026-12-22",
+    "es_actividad": true,
+    "es_garrafa_social": false,
+    "vigente": true,
+    "fecha_actividad": "2026-12-23/2027-02-15",
+    "esActividad": true,
+    "fechaCaducidadActividad": "2027-02-15",
+    "fechasActividad": [
+      "2026-12-23",
+      "2027-02-15"
+    ],
+    "resumen": "El servicio del Metrotranvía comienza a operar en el nuevo tramo entre Mendoza y Benegas desde este miércoles 23.",
     "status": "CATEGORIZADO",
     "orden": 30
   },
