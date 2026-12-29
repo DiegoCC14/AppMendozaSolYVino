@@ -5504,7 +5504,8 @@
     "esActividad": true,
     "fechaCaducidadActividad": "2027-02-28",
     "fechasActividad": [
-      "2027-01-02"
+      "2027-01-02",
+      "2027-02-28"
     ],
     "resumen": "Se estrenará la obra teatral Farsantes en el Cine Teatro Imperial de Maipú, con funciones durante enero y febrero de 2027.",
     "status": "CATEGORIZADO",
@@ -5525,7 +5526,8 @@
     "esActividad": true,
     "fechaCaducidadActividad": "2027-02-28",
     "fechasActividad": [
-      "2027-01-02"
+      "2027-01-02",
+      "2027-02-28"
     ],
     "resumen": "La comedia Farsantes llega al Cine Teatro Imperial de Maipú con el Turco Naim durante enero y febrero.",
     "status": "CATEGORIZADO",
