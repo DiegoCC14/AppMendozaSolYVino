@@ -1238,7 +1238,7 @@
     ],
     "fechaCaducidadActividad": "2027-03-31",
     "status": "CATEGORIZADO",
-    "orden": 26
+    "orden": 27
   },
   {
     "titulo": "Gobierno Capacitaciones gratuitas en primeros auxilios para fortalecer la respuesta comunitaria ante emergencias La Ciudad de Mendoza invita a vecinos, vecinas y organizaciones sociales a participar de los encuentros formativos que se dictarán el jueves 10 y viernes 11 de diciembre. La actividad es en el Gimnasio Municipal Nº 3, sin costo y requiere inscripción previa. diciembre 3, 2026",
@@ -3097,7 +3097,7 @@
     ],
     "resumen": "Godoy Cruz desarrolla programas de acompañamiento a crianzas e infancias en calma para fortalecer vínculos familiares y bienestar emocional.",
     "status": "CATEGORIZADO",
-    "orden": 33
+    "orden": 31
   },
   {
     "titulo": "Seis décadas de cultura: Godoy Cruz celebró el aniversario de su Biblioteca Manuel Belgrano",
@@ -3510,7 +3510,7 @@
     ],
     "resumen": "La escena independiente mendocina abrirá la agenda 2027 el sábado 2 de enero con el ciclo Xfavornoise en Foxy Live Bar.",
     "status": "CATEGORIZADO",
-    "orden": 4
+    "orden": 5
   },
   {
     "titulo": "La invitación, una de las grandes candidatas rumbo al Oscar 2027, desembarcó en el streaming",
@@ -4198,7 +4198,7 @@
     ],
     "resumen": "La Orquesta Sinfónica de la UNCuyo convoca a audiciones presenciales para músicos eventuales durante la temporada 2027.",
     "status": "CATEGORIZADO",
-    "orden": 39
+    "orden": 40
   },
   {
     "titulo": "Cosecha de risas llegará al Teatro Quintanilla en enero y febrero de 2027",
@@ -4391,7 +4391,7 @@
     ],
     "resumen": "Convocatoria abierta para comerciantes de Godoy Cruz para participar en el Mercado de Reyes 2027 los días 4 y 5 de enero.",
     "status": "CATEGORIZADO",
-    "orden": 48
+    "orden": 47
   },
   {
     "titulo": "Costarelli visitó Dulce Navidad Emprendedora y destacó el trabajo de los productores locales",
@@ -4466,7 +4466,7 @@
     ],
     "resumen": "Alfredo Sepúlveda celebrará 60 años de trayectoria musical con un espectáculo integral en San Rafael.",
     "status": "CATEGORIZADO",
-    "orden": 29
+    "orden": 30
   },
   {
     "titulo": "Prefiero Nadar, Guardiatriste, El Héroe Interior y Llon despedirán el año en Godoy Cruz",
@@ -4524,7 +4524,7 @@
     ],
     "resumen": "Alejandro Lerner se presentará el 16 de mayo de 2027 en el Arena Maipú Stadium con su gira Volver a empezar.",
     "status": "CATEGORIZADO",
-    "orden": 6
+    "orden": 9
   },
   {
     "titulo": "Servicios Públicos La Ciudad de Mendoza indica el cronograma de bacheo de la próxima semana Servicios Públicos del municipio realizará tareas de bacheo con material frío y caliente en distintos sectores del centro mendocino durante la última semana de diciembre. diciembre 24, 2026",
@@ -4641,7 +4641,7 @@
     ],
     "resumen": "El cantautor español Ismael Serrano se presentará en Mendoza para celebrar sus treinta años de carrera musical.",
     "status": "CATEGORIZADO",
-    "orden": 17
+    "orden": 18
   },
   {
     "titulo": "Qué dijo la crítica sobre la temporada final de Emily in Paris en Netflix",
@@ -4911,7 +4911,7 @@
     ],
     "resumen": "La obra musical Drácula II - Resurrección, dirigida por Pepe Cibrián Campoy, se presentará en Rivadavia.",
     "status": "CATEGORIZADO",
-    "orden": 31
+    "orden": 23
   },
   {
     "titulo": "Stone Willys despedirá el 2026 con un tributo a The Rolling Stones",
@@ -4951,7 +4951,7 @@
     ],
     "resumen": "La banda Arde la Sangre se presentará en Mendoza para mostrar su disco Desesperada [mente].",
     "status": "CATEGORIZADO",
-    "orden": 5
+    "orden": 6
   },
   {
     "titulo": "Sabbracadabra despedirá el 2026 con un homenaje a Black Sabbath",
@@ -5240,7 +5240,7 @@
     ],
     "resumen": "Godoy Cruz ofrece actividades gratuitas de verano para personas mayores y con discapacidad, incluyendo deportes, gimnasia y talleres recreativos.",
     "status": "CATEGORIZADO",
-    "orden": 47
+    "orden": 48
   },
   {
     "titulo": "Quince mujeres buscan convertirse en la nueva Reina de los Adultos Mayores 2027",
@@ -5279,7 +5279,7 @@
     ],
     "resumen": "Talleres de verano gratuitos de arcilla, dibujo, pintura y canto para niños y adolescentes en el EIC de Godoy Cruz.",
     "status": "CATEGORIZADO",
-    "orden": 32
+    "orden": 33
   },
   {
     "titulo": "Llega el Aquelarre Gotero: arte, música y teatro para celebrar la cultura independiente",
@@ -5452,7 +5452,7 @@
     ],
     "resumen": "La banda mendocina Bokanegra presentará un tributo en vivo a Soda Stereo en Chipica Bar de Guaymallén.",
     "status": "CATEGORIZADO",
-    "orden": 8
+    "orden": 10
   },
   {
     "titulo": "Netflix abrirá el 2027 con El gemelo, el thriller protagonizado por Jamie Dornan",
@@ -5584,7 +5584,7 @@
     ],
     "resumen": "Disfruta de la Dino Experience y la Edición Gamer en el Espacio Arizu a partir del 6 de enero.",
     "status": "CATEGORIZADO",
-    "orden": 18
+    "orden": 17
   },
   {
     "titulo": "La Vendimia de Godoy Cruz ya tiene a sus artistas",
@@ -5697,7 +5697,7 @@
     ],
     "resumen": "La banda Los Caballeros del Zodiado ofrecerá un recital gratuito de cumbia en La Cañada Bar.",
     "status": "CATEGORIZADO",
-    "orden": 10
+    "orden": 8
   },
   {
     "titulo": "Netflix sumó a su catálogo uno de los mayores éxitos de Tom Cruise",
@@ -5773,7 +5773,7 @@
     ],
     "resumen": "La banda Pequeños Beats presentará Beatles para niños en el Espacio Cultural Julio Le Parc el próximo 6 de febrero.",
     "status": "CATEGORIZADO",
-    "orden": 30
+    "orden": 32
   },
   {
     "titulo": "Viejos Vinagres celebrará el legado de Sumo este viernes en Mendoza",
@@ -5836,7 +5836,7 @@
     ],
     "resumen": "El Cementerio de la Ciudad ofrecerá visitas guiadas nocturnas gratuitas sobre crímenes, tragedias y gobernadores durante enero.",
     "status": "CATEGORIZADO",
-    "orden": 40
+    "orden": 39
   },
   {
     "titulo": "Guaymall√©n renueva el asfalto de las calles Roca, Higuerita y Mendoza, del distrito Buena Nueva",
@@ -5964,7 +5964,7 @@
     ],
     "resumen": "La Ciudad de Mendoza realizará la Media Maratón 2027 el domingo 4 de abril con circuitos de 10K y 21K.",
     "status": "CATEGORIZADO",
-    "orden": 9
+    "orden": 4
   },
   {
     "titulo": "Astroturismo: una noche para descubrir el universo entre vinos y estrellas",
@@ -5984,7 +5984,7 @@
     ],
     "resumen": "Disfruta de una experiencia de astroturismo con vinos, gastronomía y observación del cielo nocturno en Club Tapiz, Maipú.",
     "status": "CATEGORIZADO",
-    "orden": 23
+    "orden": 26
   },
   {
     "titulo": "El verano mendocino se lee: dos clubes de lectura para vivir la pasión por los libros",
@@ -6100,7 +6100,7 @@
     ],
     "resumen": "San Rafael inaugurará el calendario cultural de enero con una peña folclórica en Finca Suter el próximo 10 de enero.",
     "status": "CATEGORIZADO",
-    "orden": 27
+    "orden": 29
   },
   {
     "titulo": "Bendita Úrsula tocará los clásicos de Los Redondos en Ciudad",
@@ -6366,7 +6366,9 @@
       "2027-02-13",
       "2027-02-14",
       "2027-02-26",
-      "2027-02-27"
+      "2027-02-27",
+      "2027-01-01",
+      "2027-02-28"
     ],
     "resumen": "La Ciudad de Mendoza presenta su ciclo Verano en la Ciudad 2027 con música, teatro, humor y talleres infantiles durante enero y febrero.",
     "status": "CATEGORIZADO",
@@ -6446,5 +6448,24 @@
     "resumen": "El DJ Solomun hizo bailar a 8.000 personas en el Teatro Griego Frank Romero Day para recibir el 2027.",
     "status": "CATEGORIZADO",
     "orden": 185
+  },
+  {
+    "titulo": "Bombazo de Año Nuevo: Mauro Icardi le propuso casamiento a la China Suárez en Nueva York",
+    "link": "https://www.diariouno.com.ar/espectaculos/bombazo-ano-nuevo-mauro-icardi-le-propuso-casamiento-la-china-suarez-nueva-york-n1631530",
+    "imagen": "https://media.diariouno.com.ar/p/8814611e44311b1736652dfa39761be3/adjuntos/298/imagenes/009/871/0009871625/1200x675/smart/mauro-icardi-china-suarez.jpg",
+    "contenido": "Mauro Icardi y la China Suárez sorprendieron a sus seguidores en el primer día de 2027 con una noticia que muchos esperaban desde hacía meses. En medio de los festejos de Año Nuevo en Nueva York, el futbolista decidió dar un paso más en su relación con la actriz y le propuso casamiento. La pareja compartió las fotografías del romántico momento a través de Instagram y confirmó su compromiso. Así fue la romántica propuesta de casamiento de Mauro Icardi a la China Suárez La pareja eligió la Gran Manzana para despedir el 2026 y recibir el nuevo año lejos de la Argentina. Sin embargo, el viaje escondía una sorpresa que el delantero rosarino tenía preparada para la actriz. En las imágenes que publicaron en conjunto en Instagram, se puede ver a Icardi arrodillado frente a la China Suárez, con un estuche rojo abierto entre sus manos. La actriz, visiblemente sorprendida, se llevó una mano a la boca al descubrir la propuesta. Detrás de ellos se observan los globos que decoraban el lugar de la celebración y un amplio ventanal desde el que se distinguen las luces de Nueva York. “SHE SAID YES!!!!!!!!!!”, escribieron los protagonistas junto a las fotografías, que rápidamente comenzaron a circular entre sus seguidores. El impactante anillo de compromiso que Mauro Icardi eligió para la China Suárez Otro de los detalles que llamó la atención de los fanáticos fue la joya que el futbolista eligió para sellar su compromiso con la madre de su próximo hijo. El anillo pertenece a la reconocida firma Cartier y cuenta con una piedra verde de forma ovalada, rodeada de pequeñas piedras de tonalidad clara que también se extienden por el aro. En una de las fotografías, la China Suárez muestra la joya mientras acerca su mano al moño de Icardi. Además, la pareja compartió una imagen del anillo dentro de su elegante estuche. La propuesta matrimonial llega en un momento muy especial para ambos, dado que en diciembre anunciaron que esperan su primer hijo en común. Los planes de casamiento no eran una novedad entre los integrantes de la pareja. De hecho, en noviembre de 2025, Icardi había reconocido públicamente sus intenciones de casarse con la actriz una vez que se resolviera su divorcio de Wanda Nara. Ahora, con el compromiso confirmado, Mauro Icardi y la China Suárez comienzan el 2027 con dos grandes acontecimientos en el horizonte: su boda y la llegada de su bebé. Por el momento, no dieron a conocer la fecha de la ceremonia.",
+    "fecha_publicacion": "2027-01-01T14:44:00-03:00",
+    "fecha_creacion": "2027-01-01",
+    "autor": "Walter Vasquez",
+    "es_actividad": false,
+    "es_garrafa_social": false,
+    "vigente": null,
+    "fecha_actividad": null,
+    "esActividad": false,
+    "fechaCaducidadActividad": null,
+    "fechasActividad": [],
+    "resumen": "",
+    "status": "CATEGORIZADO",
+    "orden": 0
   }
 ]
